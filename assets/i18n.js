@@ -61,25 +61,33 @@
   function findLang(code) {
     if (!code) return null;
     var c = String(code).toLowerCase();
-    for (var i = 0; i < LANGS.length; i++) {
-      if (LANGS[i].code.toLowerCase() === c ||
-          LANGS[i].htmlLang.toLowerCase() === c) {
-        return LANGS[i];
-      }
-    }
+    if (!c) return null;
 
-    var alias = ALIASES[c];
-    if (alias) {
-      for (var j = 0; j < LANGS.length; j++) {
-        if (LANGS[j].code === alias) return LANGS[j];
-      }
-    }
+    // Resolve from the most specific tag to the least specific one, dropping
+    // trailing subtags each round:
+    //   "zh-Hant-HK"     -> "zh-hant" (alias)  => zh-TW
+    //   "zh-Hans-CN"     -> "zh-hans" (alias)  => zh
+    //   "en-GB-oxendict" -> "en-gb" -> "en"    => en
+    //   "es-419"         -> "es"               => es
+    // This keeps every previously supported tag working and covers script +
+    // region combinations without an exhaustive alias table.
+    var parts = c.split('-');
+    for (var n = parts.length; n > 0; n--) {
+      var tag = parts.slice(0, n).join('-');
+      if (!tag || tag.charAt(0) === '-') continue;
 
-    // Fall back to the base tag: "en-GB" -> "en", "es-MX" -> "es".
-    var base = c.split('-')[0];
-    if (base !== c) {
-      for (var k = 0; k < LANGS.length; k++) {
-        if (LANGS[k].code.toLowerCase() === base) return LANGS[k];
+      for (var i = 0; i < LANGS.length; i++) {
+        if (LANGS[i].code.toLowerCase() === tag ||
+            LANGS[i].htmlLang.toLowerCase() === tag) {
+          return LANGS[i];
+        }
+      }
+
+      var alias = ALIASES[tag];
+      if (alias) {
+        for (var j = 0; j < LANGS.length; j++) {
+          if (LANGS[j].code === alias) return LANGS[j];
+        }
       }
     }
     return null;
