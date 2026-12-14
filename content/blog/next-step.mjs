@@ -4,6 +4,7 @@ export default {
   dateModified: '2026-12-14',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Tasks & Habits', zh: '任务与习惯' },
+  related: ['pick-three', 'read-your-data'],
   title: {
     en: 'One Thing Today Is Still Enough',
     zh: '今天只做一件事，也来得及'

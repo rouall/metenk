@@ -29,6 +29,11 @@ Long-form articles are currently published in English and Simplified Chinese. Ea
 - [Articles index](https://metenk.com/blog/): Essays on focus, timers, and getting things done, written by the MeTenk team.
 - [You're Not Out of Time. You're Selling It Off in Pieces.](https://metenk.com/blog/start-cheap.html): Attention residue, interruption recovery, and why a 25-minute boundary works better than more willpower. (中文: [你不是没时间，你是把时间切碎了卖掉了](https://metenk.com/zh/blog/start-cheap.html))
 - [One Thing Today Is Still Enough](https://metenk.com/blog/next-step.html): Why big tasks stall, how to shrink work into a next step, and how small visible progress sustains motivation. (中文: [今天只做一件事，也来得及](https://metenk.com/zh/blog/next-step.html))
+- [Stop Copying 25/5: How to Actually Use the Pomodoro Technique](https://metenk.com/blog/pomodoro-guide.html): Where 25 minutes came from, how to set the right length, how to handle interruptions, and how many rounds a day make sense. (中文: [别再照搬 25/5 了：番茄工作法完整实操指南](https://metenk.com/zh/blog/pomodoro-guide.html))
+- [The Five Minutes After the Bell](https://metenk.com/blog/pomodoro-break.html): Why breaks shouldn't be spent on messages, what actually restores attention, and how to make rest part of the method. (中文: [铃响之后那 5 分钟，才是番茄钟的分水岭](https://metenk.com/zh/blog/pomodoro-break.html))
+- [Pick Three: Turn Your To-Do List Into a Plan](https://metenk.com/blog/pick-three.html): A to-do list is a warehouse, not a route. Three habits for choosing today's three tasks and attaching them to focus rounds. (中文: [每天只选三件：待办清单怎么从仓库变成路线](https://metenk.com/zh/blog/pick-three.html))
+- [Stop Grading Your Day by Feel: How to Read Your Focus Data](https://metenk.com/blog/read-your-data.html): Why memory and busyness mislead you, and how to use focus records as a mirror instead of a performance review. (中文: [今天做了什么，别靠感觉：专注记录的正确用法](https://metenk.com/zh/blog/read-your-data.html))
+- [Three Questions to Ask Before Choosing a Focus Tool](https://metenk.com/blog/choose-a-focus-tool.html): Startup friction, where your data lives, and whether the timer and tasks live together. (中文: [选专注工具前，先问这三个问题](https://metenk.com/zh/blog/choose-a-focus-tool.html))
 
 ## Contact
 

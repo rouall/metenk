@@ -8,10 +8,23 @@
 
 import startCheap from './start-cheap.mjs';
 import nextStep from './next-step.mjs';
+import pomodoroGuide from './pomodoro-guide.mjs';
+import pomodoroBreak from './pomodoro-break.mjs';
+import pickThree from './pick-three.mjs';
+import readYourData from './read-your-data.mjs';
+import chooseFocusTool from './choose-a-focus-tool.mjs';
 
 export const SITE = 'https://metenk.com';
 
-export const ARTICLES = [startCheap, nextStep];
+export const ARTICLES = [
+  startCheap,
+  nextStep,
+  pomodoroGuide,
+  pomodoroBreak,
+  pickThree,
+  readYourData,
+  chooseFocusTool
+];
 
 export const BLOG_LOCALES = [
   {

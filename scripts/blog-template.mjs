@@ -297,7 +297,9 @@ export function renderArticle({ locale, article }) {
     path: blogArticleUrl(item, article.slug)
   }));
   const other = otherLocales(locale)[0];
-  const related = ARTICLES.find((item) => item.slug !== article.slug);
+  const related = (article.related || [])
+    .map((slug) => ARTICLES.find((item) => item.slug === slug))
+    .filter(Boolean);
   const title = `${article.title[code]} | MeTenk`;
 
   const faqHtml = article.faq[code]
@@ -323,14 +325,22 @@ export function renderArticle({ locale, article }) {
     metaParts.splice(2, 0, `${esc(ui.updated)} ${esc(formatDate(article.dateModified, locale))}`);
   }
 
-  const relatedHtml = related
+  const relatedCards = related
+    .map(
+      (item) => `            <a class="related-card" href="${blogArticleUrl(locale, item.slug)}">
+              <p class="related-label">${esc(item.category[code])}</p>
+              <h2 class="related-title">${esc(item.title[code])}</h2>
+              <p class="related-desc">${esc(item.description[code])}</p>
+            </a>`
+    )
+    .join('\n');
+
+  const relatedHtml = related.length
     ? `        <section class="related" aria-label="${esc(ui.relatedLabel)}">
           <p class="related-label">${esc(ui.relatedLabel)}</p>
-          <a class="related-card" href="${blogArticleUrl(locale, related.slug)}">
-            <p class="related-label">${esc(related.category[code])}</p>
-            <h2 class="related-title">${esc(related.title[code])}</h2>
-            <p class="related-desc">${esc(related.description[code])}</p>
-          </a>
+          <div class="related-list">
+${relatedCards}
+          </div>
         </section>`
     : '';
 

@@ -17,7 +17,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import { bake } from './html-baker.mjs';
-import { blogSitemapEntries } from '../content/blog/index.mjs';
+import { BLOG_LOCALES, blogIndexUrl, blogSitemapEntries } from '../content/blog/index.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://metenk.com';
@@ -154,6 +154,21 @@ function headBlock(lang, pageKey) {
 
   lines.push('  <!-- i18n:head:end -->');
   return lines.join('\n');
+}
+
+/* The homepage footer links to the blog only for languages that actually have
+ * one; other languages drop the marked block instead of linking to a page in
+ * the wrong language. */
+const BLOG_ENTRY_RE = /[ \t]*<!-- blog-entry:start -->[\s\S]*?<!-- blog-entry:end -->[ \t]*\r?\n?/g;
+
+function applyBlogEntry(html, lang) {
+  const blogLocale = BLOG_LOCALES.find((item) => item.code === lang.code);
+  // The English root page is both source and output, so keep the markers in
+  // the rendered block — otherwise the next build could no longer find it.
+  if (!blogLocale) return html.replace(BLOG_ENTRY_RE, '');
+  return html.replace(BLOG_ENTRY_RE, (block) =>
+    block.replace(/href="[^"]*"/, `href="${blogIndexUrl(blogLocale)}"`)
+  );
 }
 
 function injectHead(html, lang, pageKey) {
@@ -360,6 +375,7 @@ for (const page of PAGES) {
       rewriteUrl: rewriter
     });
 
+    html = applyBlogEntry(html, lang);
     html = patchJsonLd(html, lang, dict);
     html = injectHead(html, lang, page.key);
 

@@ -59,6 +59,7 @@ window.METENK_I18N = {
     linkClockMax: 'Clock Max',
     linkPrivacy: 'Privacy Policy',
     linkAbout: 'About',
+    linkArticles: 'Articles',
     linkCoffee: 'Coffee',
 
     copyright: '© 2026 Metenk. Crafting every product with heart.'
@@ -118,6 +119,7 @@ window.METENK_I18N = {
     linkClockMax: 'Clock Max',
     linkPrivacy: '隐私政策',
     linkAbout: '关于我们',
+    linkArticles: '文章',
     linkCoffee: '请我喝咖啡',
 
     copyright: '© 2026 Metenk. 用心打造每一款产品'
@@ -177,6 +179,7 @@ window.METENK_I18N = {
     linkClockMax: 'Clock Max',
     linkPrivacy: 'Política de privacidad',
     linkAbout: 'Acerca de',
+    linkArticles: 'Artículos',
     linkCoffee: 'Café',
 
     copyright: '© 2026 Metenk. Cada producto, hecho con cariño.'
@@ -236,6 +239,7 @@ window.METENK_I18N = {
     linkClockMax: 'Clock Max',
     linkPrivacy: 'Política de privacidade',
     linkAbout: 'Sobre',
+    linkArticles: 'Artigos',
     linkCoffee: 'Café',
 
     copyright: '© 2026 Metenk. Cada produto, feito com carinho.'
@@ -295,6 +299,7 @@ window.METENK_I18N = {
     linkClockMax: 'Clock Max',
     linkPrivacy: 'プライバシーポリシー',
     linkAbout: '私たちについて',
+    linkArticles: '記事',
     linkCoffee: 'コーヒーをおごる',
 
     copyright: '© 2026 Metenk. すべての製品を心を込めて。'
@@ -354,6 +359,7 @@ window.METENK_I18N = {
     linkClockMax: 'Clock Max',
     linkPrivacy: '隱私權政策',
     linkAbout: '關於我們',
+    linkArticles: '文章',
     linkCoffee: '請我喝咖啡',
 
     copyright: '© 2026 Metenk. 用心打造每一款產品'
