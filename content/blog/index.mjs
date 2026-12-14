@@ -13,17 +13,21 @@ import pomodoroBreak from './pomodoro-break.mjs';
 import pickThree from './pick-three.mjs';
 import readYourData from './read-your-data.mjs';
 import chooseFocusTool from './choose-a-focus-tool.mjs';
+import multitaskingMyth from './multitasking-myth.mjs';
+import whyWeProcrastinate from './why-we-procrastinate.mjs';
 
 export const SITE = 'https://metenk.com';
 
 const ARTICLES_RAW = [
-  startCheap,
-  nextStep,
+  multitaskingMyth,
+  whyWeProcrastinate,
   pomodoroGuide,
   pomodoroBreak,
   pickThree,
   readYourData,
-  chooseFocusTool
+  chooseFocusTool,
+  startCheap,
+  nextStep
 ];
 
 /** Newest first; same-day articles keep their registry order (stable sort). */

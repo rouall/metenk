@@ -644,6 +644,42 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/"/>
   </url>
   <url>
+    <loc>https://metenk.com/blog/multitasking-myth.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/multitasking-myth.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/multitasking-myth.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/multitasking-myth.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/multitasking-myth.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/multitasking-myth.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/multitasking-myth.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/multitasking-myth.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/blog/why-we-procrastinate.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/why-we-procrastinate.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/why-we-procrastinate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/why-we-procrastinate.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/why-we-procrastinate.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/why-we-procrastinate.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/why-we-procrastinate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/why-we-procrastinate.html"/>
+  </url>
+  <url>
     <loc>https://metenk.com/blog/pomodoro-guide.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
