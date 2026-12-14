@@ -625,4 +625,58 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://metenk.com/ja/pickcolor-privacy-policy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/pickcolor-privacy-policy.html"/>
   </url>
+  <url>
+    <loc>https://metenk.com/blog/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/blog/start-cheap.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/start-cheap.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/start-cheap.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/start-cheap.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/start-cheap.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/start-cheap.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/start-cheap.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/start-cheap.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/blog/next-step.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/next-step.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/next-step.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/next-step.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/next-step.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/next-step.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/next-step.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/next-step.html"/>
+  </url>
 </urlset>

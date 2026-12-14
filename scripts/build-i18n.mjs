@@ -17,6 +17,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import { bake } from './html-baker.mjs';
+import { blogSitemapEntries } from '../content/blog/index.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://metenk.com';
@@ -317,6 +318,18 @@ function buildSitemap() {
       lines.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE + pageUrl(LANGS[0], page.key)}"/>`);
       lines.push('  </url>');
     }
+  }
+
+  for (const entry of blogSitemapEntries()) {
+    lines.push('  <url>');
+    lines.push(`    <loc>${entry.loc}</loc>`);
+    lines.push(`    <lastmod>${entry.lastmod}</lastmod>`);
+    lines.push(`    <changefreq>${entry.changefreq}</changefreq>`);
+    lines.push(`    <priority>${entry.priority}</priority>`);
+    for (const alt of entry.alternates) {
+      lines.push(`    <xhtml:link rel="alternate" hreflang="${alt.hreflang}" href="${alt.href}"/>`);
+    }
+    lines.push('  </url>');
   }
 
   lines.push('</urlset>');

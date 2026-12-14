@@ -1,0 +1,531 @@
+/*!
+ * MeTenk blog HTML renderer.
+ * ---------------------------------------------------------------------------
+ * Kept separate from build-blog.mjs so page markup (head, schema, layout)
+ * and filesystem/build concerns stay easy to read and change independently.
+ */
+
+import {
+  SITE,
+  ARTICLES,
+  BLOG_LOCALES,
+  blogIndexUrl,
+  blogArticleUrl
+} from '../content/blog/index.mjs';
+
+const STORES = {
+  chrome: {
+    label: 'Chrome',
+    url: 'https://chromewebstore.google.com/detail/baefifnjmlmfcdkmbkdbjiijlpggkoic?utm_source=item-share-cb',
+    icon: '/resource/chromeicon.png'
+  },
+  edge: {
+    label: 'Edge',
+    url: 'https://microsoftedge.microsoft.com/addons/detail/dakmmioineojmhdipnflmmchhfachngc',
+    icon: '/resource/edge_browser_logo_icon_152998.png'
+  },
+  firefox: {
+    label: 'Firefox',
+    url: {
+      en: 'https://addons.mozilla.org/en-US/firefox/addon/metenk-todo-focus-timer/',
+      zh: 'https://addons.mozilla.org/zh-CN/firefox/addon/metenk-todo-focus-timer/'
+    },
+    icon: '/resource/firefox_browser_logo_icon_152991.png'
+  }
+};
+
+const UI = {
+  en: {
+    author: 'MeTenk Team',
+    by: 'By',
+    published: 'Published',
+    updated: 'Updated',
+    minRead: (m) => `${m} min read`,
+    keyPoints: 'Key points',
+    faqTitle: 'Frequently asked questions',
+    relatedLabel: 'Read next',
+    ctaKicker: 'Try it today',
+    ctaTitle: "Put today's twenty-five minutes in a timer",
+    ctaText:
+      'MeTenk is a free browser extension that keeps a Pomodoro timer, to-do list, and focus statistics in one place. Your data stays in your browser — no account required.',
+    installFor: 'Install for',
+    seeAll: 'See all features',
+    home: 'Home',
+    blog: 'Articles',
+    blogTitle: 'Articles — Focus, Timers, and Getting Things Done | MeTenk',
+    blogEyebrow: 'MeTenk Articles',
+    blogHeading: 'Short reads on focus, timers, and getting things done',
+    blogLead:
+      'Practical essays on attention, task management, and the small systems that help you finish what you start — written by the team behind MeTenk.',
+    readArticle: 'Read article',
+    breadcrumb: 'Breadcrumb',
+    langSwitchLabel: 'Read in Chinese',
+    primaryNav: 'Primary',
+    footerNav: 'Footer'
+  },
+  zh: {
+    author: 'MeTenk 团队',
+    by: '作者',
+    published: '发布于',
+    updated: '更新于',
+    minRead: (m) => `约 ${m} 分钟读完`,
+    keyPoints: '要点',
+    faqTitle: '常见问题',
+    relatedLabel: '接着读',
+    ctaKicker: '现在试试',
+    ctaTitle: '把今天的二十五分钟，放进一个计时器里',
+    ctaText:
+      'MeTenk 是免费的浏览器扩展：番茄钟、待办清单和专注统计都在一个地方。数据只保存在你自己的浏览器里，不需要注册账号。',
+    installFor: '安装到',
+    seeAll: '了解全部功能',
+    home: '首页',
+    blog: '文章',
+    blogTitle: '文章 — 专注、计时与把事做成 | MeTenk',
+    blogEyebrow: 'MeTenk 文章',
+    blogHeading: '关于专注、计时与把事做成',
+    blogLead:
+      '写给总被分心、总觉得事情太大的你。不喊口号，只讲能落地的节奏——由 MeTenk 团队撰写。',
+    readArticle: '阅读文章',
+    breadcrumb: '面包屑导航',
+    langSwitchLabel: 'Read in English',
+    primaryNav: '主导航',
+    footerNav: '页脚'
+  }
+};
+
+const MONTHS_EN = [
+  'January', 'February', 'March', 'April', 'May', 'June',
+  'July', 'August', 'September', 'October', 'November', 'December'
+];
+
+export function esc(value) {
+  return String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function formatDate(iso, locale) {
+  const [y, m, d] = iso.split('-').map(Number);
+  if (locale.code === 'zh') return `${y} 年 ${m} 月 ${d} 日`;
+  return `${MONTHS_EN[m - 1]} ${d}, ${y}`;
+}
+
+function jsonLdScript(data) {
+  const body = JSON.stringify(data, null, 2).replace(/</g, '\\u003c');
+  return `<script type="application/ld+json">\n${body}\n  </script>`;
+}
+
+function otherLocales(locale) {
+  return BLOG_LOCALES.filter((item) => item.code !== locale.code);
+}
+
+function headTags({ locale, title, description, canonicalPath, alternates, ogType, article }) {
+  const ui = UI[locale.code];
+  const lines = [];
+  lines.push(`  <title>${esc(title)}</title>`);
+  lines.push(`  <meta name="description" content="${esc(description)}">`);
+  lines.push(`  <meta name="robots" content="index, follow">`);
+  lines.push(`  <link rel="icon" type="image/png" href="/favicon.png">`);
+  lines.push(`  <link rel="canonical" href="${SITE}${canonicalPath}">`);
+  for (const alt of alternates) {
+    lines.push(`  <link rel="alternate" hreflang="${alt.hreflang}" href="${SITE}${alt.path}">`);
+  }
+  lines.push(`  <link rel="alternate" hreflang="x-default" href="${SITE}${alternates[0].path}">`);
+  lines.push(`  <meta property="og:type" content="${ogType}">`);
+  lines.push(`  <meta property="og:site_name" content="MeTenk">`);
+  lines.push(`  <meta property="og:title" content="${esc(title)}">`);
+  lines.push(`  <meta property="og:description" content="${esc(description)}">`);
+  lines.push(`  <meta property="og:url" content="${SITE}${canonicalPath}">`);
+  lines.push(`  <meta property="og:image" content="${SITE}/resource/og-image.png">`);
+  lines.push(`  <meta property="og:image:width" content="1200">`);
+  lines.push(`  <meta property="og:image:height" content="630">`);
+  lines.push(`  <meta property="og:locale" content="${locale.ogLocale}">`);
+  for (const other of otherLocales(locale)) {
+    lines.push(`  <meta property="og:locale:alternate" content="${other.ogLocale}">`);
+  }
+  if (article) {
+    lines.push(`  <meta property="article:published_time" content="${article.datePublished}">`);
+    lines.push(`  <meta property="article:modified_time" content="${article.dateModified}">`);
+    lines.push(`  <meta property="article:section" content="${esc(article.category[locale.code])}">`);
+  }
+  lines.push(`  <meta name="twitter:card" content="summary_large_image">`);
+  lines.push(`  <meta name="twitter:title" content="${esc(title)}">`);
+  lines.push(`  <meta name="twitter:description" content="${esc(description)}">`);
+  lines.push(`  <meta name="twitter:image" content="${SITE}/resource/og-image.png">`);
+  lines.push(`  <link rel="stylesheet" href="/assets/blog.css">`);
+  return lines.join('\n');
+}
+
+function siteHeader(locale, alternatePath) {
+  const ui = UI[locale.code];
+  const other = otherLocales(locale)[0];
+  return `    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="${locale.homePath}">
+          <img src="/resource/icon128.png" alt="" width="26" height="26">
+          <span>MeTenk</span>
+        </a>
+        <nav class="topbar-nav" aria-label="${esc(ui.primaryNav)}">
+          <a href="${locale.homePath}">${esc(locale.productLabel)}</a>
+          <a href="${blogIndexUrl(locale)}" class="is-active" aria-current="page">${esc(ui.blog)}</a>
+          <a href="${locale.aboutPath}">${esc(locale.aboutLabel)}</a>
+          <a class="lang-switch" href="${alternatePath}" hreflang="${other.hreflang}" lang="${other.htmlLang}">${esc(other.switchLabel)}</a>
+        </nav>
+      </div>
+    </header>`;
+}
+
+function siteFooter(locale) {
+  const ui = UI[locale.code];
+  return `    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <span>&copy; 2026 MeTenk</span>
+        <nav class="site-footer-links" aria-label="${esc(ui.footerNav)}">
+          <a href="${locale.homePath}">${esc(ui.home)}</a>
+          <a href="${blogIndexUrl(locale)}">${esc(ui.blog)}</a>
+          <a href="${locale.aboutPath}">${esc(locale.aboutLabel)}</a>
+          <a href="${locale.clockmaxPath}">Clock Max</a>
+          <a href="${locale.privacyPath}">Privacy</a>
+        </nav>
+      </div>
+    </footer>`;
+}
+
+function ctaPanel(locale) {
+  const ui = UI[locale.code];
+  const firefoxUrl = typeof STORES.firefox.url === 'string' ? STORES.firefox.url : STORES.firefox.url[locale.code];
+  const stores = [
+    { ...STORES.chrome },
+    { ...STORES.edge },
+    { ...STORES.firefox, url: firefoxUrl }
+  ];
+  const buttons = stores
+    .map(
+      (store) =>
+        `            <a class="store-btn" href="${esc(store.url)}" target="_blank" rel="noopener noreferrer">` +
+        `<img src="${store.icon}" alt="" width="16" height="16">` +
+        `<span>${esc(ui.installFor)} ${store.label}</span></a>`
+    )
+    .join('\n');
+
+  return `        <aside class="cta-panel" aria-label="${esc(ui.ctaKicker)}">
+          <p class="cta-kicker">${esc(ui.ctaKicker)}</p>
+          <h2 class="cta-title">${esc(ui.ctaTitle)}</h2>
+          <p class="cta-text">${esc(ui.ctaText)}</p>
+          <div class="store-row">
+${buttons}
+          </div>
+          <a class="cta-more" href="${locale.homePath}">${esc(ui.seeAll)} &rarr;</a>
+        </aside>`;
+}
+
+function articleSchema({ locale, article, pagePath }) {
+  const code = locale.code;
+  const ui = UI[code];
+  const pageUrl = SITE + pagePath;
+  const homeUrl = SITE + locale.homePath;
+  const blogUrl = SITE + blogIndexUrl(locale);
+
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Organization',
+        '@id': `${SITE}/#organization`,
+        name: 'MeTenk',
+        url: `${SITE}/`,
+        logo: `${SITE}/resource/icon128.png`
+      },
+      {
+        '@type': 'WebSite',
+        '@id': `${homeUrl}#website`,
+        url: homeUrl,
+        name: 'MeTenk',
+        publisher: { '@id': `${SITE}/#organization` },
+        inLanguage: locale.hreflang
+      },
+      {
+        '@type': 'BlogPosting',
+        '@id': `${pageUrl}#article`,
+        headline: article.title[code],
+        description: article.description[code],
+        inLanguage: locale.hreflang,
+        datePublished: article.datePublished,
+        dateModified: article.dateModified,
+        author: {
+          '@type': 'Organization',
+          name: ui.author,
+          url: SITE + locale.aboutPath
+        },
+        publisher: { '@id': `${SITE}/#organization` },
+        mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
+        isPartOf: { '@id': `${homeUrl}#website` },
+        image: [`${SITE}/resource/og-image.png`],
+        articleSection: article.category[code],
+        keywords: article.keywords[code].join(', ')
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': `${pageUrl}#breadcrumb`,
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: ui.home, item: homeUrl },
+          { '@type': 'ListItem', position: 2, name: ui.blog, item: blogUrl },
+          { '@type': 'ListItem', position: 3, name: article.title[code], item: pageUrl }
+        ]
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': `${pageUrl}#faq`,
+        mainEntity: article.faq[code].map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: { '@type': 'Answer', text: item.a }
+        }))
+      }
+    ]
+  };
+}
+
+export function renderArticle({ locale, article }) {
+  const code = locale.code;
+  const ui = UI[code];
+  const pagePath = blogArticleUrl(locale, article.slug);
+  const alternates = BLOG_LOCALES.map((item) => ({
+    hreflang: item.hreflang,
+    path: blogArticleUrl(item, article.slug)
+  }));
+  const other = otherLocales(locale)[0];
+  const related = ARTICLES.find((item) => item.slug !== article.slug);
+  const title = `${article.title[code]} | MeTenk`;
+
+  const faqHtml = article.faq[code]
+    .map(
+      (item) =>
+        `            <details class="faq-item">
+              <summary>${esc(item.q)}</summary>
+              <p class="faq-answer">${esc(item.a)}</p>
+            </details>`
+    )
+    .join('\n');
+
+  const summaryHtml = article.summary[code]
+    .map((line) => `            <li>${esc(line)}</li>`)
+    .join('\n');
+
+  const metaParts = [
+    `<a href="${locale.aboutPath}">${esc(ui.author)}</a>`,
+    `${esc(ui.published)} ${esc(formatDate(article.datePublished, locale))}`,
+    esc(ui.minRead(article.readingMinutes[code]))
+  ];
+  if (article.dateModified && article.dateModified !== article.datePublished) {
+    metaParts.splice(2, 0, `${esc(ui.updated)} ${esc(formatDate(article.dateModified, locale))}`);
+  }
+
+  const relatedHtml = related
+    ? `        <section class="related" aria-label="${esc(ui.relatedLabel)}">
+          <p class="related-label">${esc(ui.relatedLabel)}</p>
+          <a class="related-card" href="${blogArticleUrl(locale, related.slug)}">
+            <p class="related-label">${esc(related.category[code])}</p>
+            <h2 class="related-title">${esc(related.title[code])}</h2>
+            <p class="related-desc">${esc(related.description[code])}</p>
+          </a>
+        </section>`
+    : '';
+
+  const head = headTags({
+    locale,
+    title,
+    description: article.description[code],
+    canonicalPath: pagePath,
+    alternates,
+    ogType: 'article',
+    article
+  });
+
+  return `<!DOCTYPE html>
+<html lang="${locale.htmlLang}" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+${head}
+  ${jsonLdScript(articleSchema({ locale, article, pagePath }))}
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+${siteHeader(locale, blogArticleUrl(other, article.slug))}
+
+  <main>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="${esc(ui.breadcrumb)}">
+        <a href="${locale.homePath}">${esc(ui.home)}</a>
+        <span aria-hidden="true">/</span>
+        <a href="${blogIndexUrl(locale)}">${esc(ui.blog)}</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">${esc(article.title[code])}</span>
+      </nav>
+
+      <article>
+        <header class="article-header">
+          <div class="eyebrow-row">
+            <span class="eyebrow">${esc(article.category[code])}</span>
+            <span class="eyebrow eyebrow--plain">${esc(ui.minRead(article.readingMinutes[code]))}</span>
+          </div>
+          <h1 class="article-title">${esc(article.title[code])}</h1>
+          <p class="article-lead">${esc(article.description[code])}</p>
+          <p class="article-meta">${metaParts.join('<span class="dot">&middot;</span>')}</p>
+        </header>
+
+        <section class="key-points" aria-label="${esc(ui.keyPoints)}">
+          <p class="key-points-title">${esc(ui.keyPoints)}</p>
+          <ul>
+${summaryHtml}
+          </ul>
+        </section>
+
+        <div class="prose">
+${article.body[code]}
+        </div>
+
+        <section class="faq-section" aria-labelledby="faq-title">
+          <h2 class="section-heading" id="faq-title">${esc(ui.faqTitle)}</h2>
+          <div class="faq-list">
+${faqHtml}
+          </div>
+        </section>
+
+${ctaPanel(locale)}
+      </article>
+
+${relatedHtml}
+    </div>
+  </main>
+
+${siteFooter(locale)}
+</body>
+</html>
+`;
+}
+
+function blogIndexSchema(locale, pagePath) {
+  const ui = UI[locale.code];
+  const pageUrl = SITE + pagePath;
+  const homeUrl = SITE + locale.homePath;
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Organization',
+        '@id': `${SITE}/#organization`,
+        name: 'MeTenk',
+        url: `${SITE}/`,
+        logo: `${SITE}/resource/icon128.png`
+      },
+      {
+        '@type': 'WebSite',
+        '@id': `${homeUrl}#website`,
+        url: homeUrl,
+        name: 'MeTenk',
+        publisher: { '@id': `${SITE}/#organization` },
+        inLanguage: locale.hreflang
+      },
+      {
+        '@type': 'CollectionPage',
+        '@id': pageUrl,
+        name: ui.blogHeading,
+        description: ui.blogLead,
+        inLanguage: locale.hreflang,
+        isPartOf: { '@id': `${homeUrl}#website` },
+        mainEntity: {
+          '@type': 'ItemList',
+          itemListElement: ARTICLES.map((article, index) => ({
+            '@type': 'ListItem',
+            position: index + 1,
+            url: SITE + blogArticleUrl(locale, article.slug),
+            name: article.title[locale.code]
+          }))
+        }
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': `${pageUrl}#breadcrumb`,
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: ui.home, item: homeUrl },
+          { '@type': 'ListItem', position: 2, name: ui.blog, item: pageUrl }
+        ]
+      }
+    ]
+  };
+}
+
+export function renderBlogIndex({ locale }) {
+  const code = locale.code;
+  const ui = UI[code];
+  const pagePath = blogIndexUrl(locale);
+  const alternates = BLOG_LOCALES.map((item) => ({
+    hreflang: item.hreflang,
+    path: blogIndexUrl(item)
+  }));
+  const other = otherLocales(locale)[0];
+
+  const cards = ARTICLES.map(
+    (article) => `        <a class="post-card" href="${blogArticleUrl(locale, article.slug)}">
+          <div class="post-meta">
+            <span class="eyebrow">${esc(article.category[code])}</span>
+            <span>${esc(formatDate(article.datePublished, locale))}</span>
+            <span>&middot;</span>
+            <span>${esc(ui.minRead(article.readingMinutes[code]))}</span>
+          </div>
+          <h2 class="post-title">${esc(article.title[code])}</h2>
+          <p class="post-desc">${esc(article.description[code])}</p>
+          <span class="post-more">${esc(ui.readArticle)} &rarr;</span>
+        </a>`
+  ).join('\n');
+
+  const head = headTags({
+    locale,
+    title: ui.blogTitle,
+    description: ui.blogLead,
+    canonicalPath: pagePath,
+    alternates,
+    ogType: 'website'
+  });
+
+  return `<!DOCTYPE html>
+<html lang="${locale.htmlLang}" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+${head}
+  ${jsonLdScript(blogIndexSchema(locale, pagePath))}
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+${siteHeader(locale, blogIndexUrl(other))}
+
+  <main>
+    <div class="wrap wrap--wide">
+      <nav class="breadcrumb" aria-label="${esc(ui.breadcrumb)}">
+        <a href="${locale.homePath}">${esc(ui.home)}</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">${esc(ui.blog)}</span>
+      </nav>
+
+      <header class="blog-hero">
+        <p class="eyebrow">${esc(ui.blogEyebrow)}</p>
+        <h1 class="blog-title">${esc(ui.blogHeading)}</h1>
+        <p class="blog-lead">${esc(ui.blogLead)}</p>
+      </header>
+
+      <section class="post-list" aria-label="${esc(ui.blog)}">
+${cards}
+      </section>
+    </div>
+  </main>
+
+${siteFooter(locale)}
+</body>
+</html>
+`;
+}

@@ -22,6 +22,14 @@ The site is available in English, Simplified Chinese (简体中文), Traditional
 - [Clock Max Privacy Policy](https://metenk.com/clock-privacy-policy.html): Privacy policy for Clock Max.
 - [ColorPick Pro Privacy Policy](https://metenk.com/pickcolor-privacy-policy.html): Privacy policy for ColorPick Pro.
 
+## Articles
+
+Long-form articles are currently published in English and Simplified Chinese. Each article has an HTML page with BlogPosting and FAQPage structured data.
+
+- [Articles index](https://metenk.com/blog/): Essays on focus, timers, and getting things done, written by the MeTenk team.
+- [You're Not Out of Time. You're Selling It Off in Pieces.](https://metenk.com/blog/start-cheap.html): Attention residue, interruption recovery, and why a 25-minute boundary works better than more willpower. (中文: [你不是没时间，你是把时间切碎了卖掉了](https://metenk.com/zh/blog/start-cheap.html))
+- [One Thing Today Is Still Enough](https://metenk.com/blog/next-step.html): Why big tasks stall, how to shrink work into a next step, and how small visible progress sustains motivation. (中文: [今天只做一件事，也来得及](https://metenk.com/zh/blog/next-step.html))
+
 ## Contact
 
 - Email: colintenk@gmail.com
