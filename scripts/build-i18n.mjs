@@ -166,7 +166,24 @@ function injectHead(html, lang, pageKey) {
   return out;
 }
 
-/** Translate JSON-LD: inLanguage follows the page; FAQPage is rebuilt. */
+/** Point site-level JSON-LD URLs at the current language's page. */
+function localizeLdUrl(value, lang) {
+  if (typeof value !== 'string' || !lang.dir) return value;
+  if (!value.startsWith(SITE)) return value;
+
+  const rest = value.slice(SITE.length);
+  if (!rest || rest === '/') return SITE + '/' + lang.dir + '/';
+  if (rest.startsWith('/#')) return SITE + '/' + lang.dir + '/' + rest.slice(1);
+
+  const hashAt = rest.indexOf('#');
+  const path = hashAt === -1 ? rest : rest.slice(0, hashAt);
+  const hash = hashAt === -1 ? '' : rest.slice(hashAt);
+  const cleaned = path.replace(/^\//, '').replace(/\.html$/i, '');
+  if (PAGE_KEYS.has(cleaned)) return SITE + pageUrl(lang, cleaned) + hash;
+  return value;
+}
+
+/** Translate JSON-LD: language follows the page; FAQPage is rebuilt. */
 function patchLd(node, lang, pageDict) {
   if (Array.isArray(node)) return node.map((item) => patchLd(item, lang, pageDict));
 
@@ -175,6 +192,8 @@ function patchLd(node, lang, pageDict) {
     for (const [key, value] of Object.entries(node)) {
       if (key === 'inLanguage') {
         out[key] = lang.hreflang;
+      } else if ((key === 'url' || key === '@id') && typeof value === 'string') {
+        out[key] = localizeLdUrl(value, lang);
       } else {
         out[key] = patchLd(value, lang, pageDict);
       }
