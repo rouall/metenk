@@ -4,7 +4,7 @@ export default {
   dateModified: '2026-12-13',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Focus & Attention', zh: '专注与注意力' },
-  related: ['multitasking-myth', 'pomodoro-guide'],
+  related: ['phone-distraction', 'multitasking-myth'],
   title: {
     en: "You're Not Out of Time. You're Selling It Off in Pieces.",
     zh: '你不是没时间，你是把时间切碎了卖掉了'

@@ -15,10 +15,18 @@ import readYourData from './read-your-data.mjs';
 import chooseFocusTool from './choose-a-focus-tool.mjs';
 import multitaskingMyth from './multitasking-myth.mjs';
 import whyWeProcrastinate from './why-we-procrastinate.mjs';
+import phoneDistraction from './phone-distraction.mjs';
+import focusTraining from './focus-training.mjs';
+import prospectiveMemory from './prospective-memory.mjs';
+import dailyReminders from './daily-reminders.mjs';
 
 export const SITE = 'https://metenk.com';
 
 const ARTICLES_RAW = [
+  phoneDistraction,
+  focusTraining,
+  prospectiveMemory,
+  dailyReminders,
   multitaskingMyth,
   whyWeProcrastinate,
   pomodoroGuide,

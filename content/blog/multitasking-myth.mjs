@@ -4,7 +4,7 @@ export default {
   dateModified: '2026-12-14',
   readingMinutes: { en: 6, zh: 5 },
   category: { en: 'Focus Myths', zh: '专注误区' },
-  related: ['start-cheap', 'pomodoro-guide'],
+  related: ['phone-distraction', 'pomodoro-guide'],
   title: {
     en: "When You Do Three Things at Once, You're Doing None of Them",
     zh: '你同时做三件事的时候，其实一件都没在做'

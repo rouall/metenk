@@ -19,6 +19,11 @@ const STORES = {
     url: 'https://chromewebstore.google.com/detail/baefifnjmlmfcdkmbkdbjiijlpggkoic?utm_source=item-share-cb',
     icon: '/resource/chromeicon.png'
   },
+  clockmax: {
+    label: 'Clock Max',
+    url: 'https://chromewebstore.google.com/detail/amicbegakinicbbbjaocchcnphchogmk?utm_source=item-share-cb',
+    icon: '/resource/chromeicon.png'
+  },
   edge: {
     label: 'Edge',
     url: 'https://microsoftedge.microsoft.com/addons/detail/dakmmioineojmhdipnflmmchhfachngc',
@@ -50,6 +55,12 @@ const UI = {
       'MeTenk is a free browser extension that keeps a Pomodoro timer, to-do list, and focus statistics in one place. Your data stays in your browser — no account required.',
     installFor: 'Install for',
     seeAll: 'See all features',
+    clockmaxKicker: 'Clock Max',
+    clockmaxTitle: 'Let Clock Max remember the timing',
+    clockmaxText:
+      'Clock Max is a free Chrome extension with recurring reminders, a world clock, countdown timers, and a to-do list. No account, and your data stays in your browser.',
+    clockmaxInstall: 'Add to Chrome',
+    clockmaxSee: 'See Clock Max',
     home: 'Home',
     blog: 'Articles',
     blogTitle: 'Articles — Focus, Timers, and Getting Things Done | MeTenk',
@@ -78,6 +89,12 @@ const UI = {
       'MeTenk 是免费的浏览器扩展：番茄钟、待办清单和专注统计都在一个地方。数据只保存在你自己的浏览器里，不需要注册账号。',
     installFor: '安装到',
     seeAll: '了解全部功能',
+    clockmaxKicker: 'Clock Max',
+    clockmaxTitle: '把该记住的时间，交给 Clock Max',
+    clockmaxText:
+      'Clock Max 是免费的 Chrome 扩展：重复提醒、世界时钟、倒计时和待办都在一个地方。不需要账号，数据只保存在你自己的浏览器里。',
+    clockmaxInstall: '安装到 Chrome',
+    clockmaxSee: '了解 Clock Max',
     home: '首页',
     blog: '文章',
     blogTitle: '文章 — 专注、计时与把事做成 | MeTenk',
@@ -193,8 +210,24 @@ function siteFooter(locale) {
     </footer>`;
 }
 
-function ctaPanel(locale) {
+function ctaPanel(locale, article) {
   const ui = UI[locale.code];
+
+  if (article && article.product === 'clockmax') {
+    return `        <aside class="cta-panel" aria-label="${esc(ui.clockmaxKicker)}">
+          <p class="cta-kicker">${esc(ui.clockmaxKicker)}</p>
+          <h2 class="cta-title">${esc(ui.clockmaxTitle)}</h2>
+          <p class="cta-text">${esc(ui.clockmaxText)}</p>
+          <div class="store-row">
+            <a class="store-btn" href="${esc(STORES.clockmax.url)}" target="_blank" rel="noopener noreferrer">
+              <img src="${STORES.clockmax.icon}" alt="" width="16" height="16">
+              <span>${esc(ui.clockmaxInstall)}</span>
+            </a>
+          </div>
+          <a class="cta-more" href="${locale.clockmaxPath}">${esc(ui.clockmaxSee)} &rarr;</a>
+        </aside>`;
+  }
+
   const firefoxUrl = typeof STORES.firefox.url === 'string' ? STORES.firefox.url : STORES.firefox.url[locale.code];
   const stores = [
     { ...STORES.chrome },
@@ -405,7 +438,7 @@ ${faqHtml}
           </div>
         </section>
 
-${ctaPanel(locale)}
+${ctaPanel(locale, article)}
       </article>
 
 ${relatedHtml}
