@@ -1,7 +1,7 @@
 export default {
   slug: 'next-step',
-  datePublished: '2026-12-14',
-  dateModified: '2026-12-14',
+  datePublished: '2026-12-13',
+  dateModified: '2026-12-13',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Tasks & Habits', zh: '任务与习惯' },
   related: ['pick-three', 'read-your-data'],

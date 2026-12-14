@@ -1,7 +1,7 @@
 export default {
   slug: 'start-cheap',
-  datePublished: '2026-12-14',
-  dateModified: '2026-12-14',
+  datePublished: '2026-12-13',
+  dateModified: '2026-12-13',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Focus & Attention', zh: '专注与注意力' },
   related: ['pomodoro-guide', 'pomodoro-break'],

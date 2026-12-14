@@ -16,7 +16,7 @@ import chooseFocusTool from './choose-a-focus-tool.mjs';
 
 export const SITE = 'https://metenk.com';
 
-export const ARTICLES = [
+const ARTICLES_RAW = [
   startCheap,
   nextStep,
   pomodoroGuide,
@@ -25,6 +25,11 @@ export const ARTICLES = [
   readYourData,
   chooseFocusTool
 ];
+
+/** Newest first; same-day articles keep their registry order (stable sort). */
+export const ARTICLES = [...ARTICLES_RAW].sort((a, b) =>
+  b.datePublished.localeCompare(a.datePublished)
+);
 
 export const BLOG_LOCALES = [
   {
