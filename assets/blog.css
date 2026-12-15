@@ -123,15 +123,80 @@ body {
   background: var(--panel-strong);
 }
 
-.topbar-nav .lang-switch {
-  margin-left: 8px;
-  border: 1px solid var(--border);
-  color: var(--text-muted);
+.lang-menu {
+  position: relative;
+  margin-left: 6px;
 }
 
-.topbar-nav .lang-switch:hover {
+.lang-menu summary {
+  list-style: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xs);
+  color: var(--text-muted);
+  font-size: 13.5px;
+  line-height: 1.4;
+  user-select: none;
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.lang-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.lang-menu summary::after {
+  content: '';
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid currentColor;
+  opacity: 0.75;
+}
+
+.lang-menu summary:hover,
+.lang-menu[open] summary {
+  color: var(--text);
   border-color: var(--border-strong);
   background: var(--panel);
+}
+
+.lang-options {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  min-width: 148px;
+  padding: 6px;
+  display: grid;
+  gap: 2px;
+  background: #101114;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  z-index: 30;
+}
+
+.lang-options a {
+  padding: 7px 10px;
+  border-radius: 5px;
+  color: var(--text-muted);
+  font-size: 13.5px;
+  text-decoration: none;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.lang-options a:hover {
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.lang-options a[aria-current='page'] {
+  color: var(--accent);
+  font-weight: 600;
 }
 
 /* ---------- Page shells ---------- */
@@ -753,11 +818,11 @@ main {
     padding: 11px 16px;
   }
 
-  .topbar-nav > a:not(.lang-switch) {
+  .topbar-nav > a {
     display: none;
   }
 
-  .topbar-nav .lang-switch {
+  .lang-menu {
     margin-left: 0;
   }
 

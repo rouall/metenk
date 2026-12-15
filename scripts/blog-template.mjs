@@ -10,7 +10,9 @@ import {
   ARTICLES,
   BLOG_LOCALES,
   blogIndexUrl,
-  blogArticleUrl
+  blogArticleUrl,
+  localesForArticle,
+  articlesForLocale
 } from '../content/blog/index.mjs';
 
 const STORES = {
@@ -72,9 +74,10 @@ const UI = {
       'Practical essays on attention, task management, and the small systems that help you finish what you start — written by the team behind MeTenk.',
     readArticle: 'Read article',
     breadcrumb: 'Breadcrumb',
-    langSwitchLabel: 'Read in Chinese',
+    langMenuLabel: 'Language',
     primaryNav: 'Primary',
-    footerNav: 'Footer'
+    footerNav: 'Footer',
+    privacyLabel: 'Privacy'
   },
   zh: {
     author: 'MeTenk 团队',
@@ -108,9 +111,110 @@ const UI = {
       '写给总被分心、总觉得事情太大的你。不喊口号，只讲能落地的节奏——由 MeTenk 团队撰写。',
     readArticle: '阅读文章',
     breadcrumb: '面包屑导航',
-    langSwitchLabel: 'Read in English',
+    langMenuLabel: '语言',
     primaryNav: '主导航',
-    footerNav: '页脚'
+    footerNav: '页脚',
+    privacyLabel: '隐私政策'
+  },
+  'zh-TW': {
+    author: 'MeTenk 團隊',
+    by: '作者',
+    published: '發佈於',
+    updated: '更新於',
+    minRead: (m) => `約 ${m} 分鐘讀完`,
+    keyPoints: '重點',
+    faqTitle: '常見問題',
+    relatedLabel: '接著讀',
+    softNote:
+      '寫在文末：我們做了一款專注一輪 25 分鐘的計時工具，叫 {link}。這篇文章不是在講它，只是留個入口。',
+    home: '首頁',
+    blog: '文章',
+    blogTitle: '文章 — 專注、計時與把事做成 | MeTenk',
+    blogEyebrow: 'MeTenk 文章',
+    blogHeading: '關於專注、計時與把事做成',
+    blogLead:
+      '寫給總被分心、總覺得事情太大的你。不喊口號，只講能落地的節奏——由 MeTenk 團隊撰寫。',
+    readArticle: '閱讀文章',
+    breadcrumb: '麵包屑導覽',
+    langMenuLabel: '語言',
+    primaryNav: '主導覽',
+    footerNav: '頁尾',
+    privacyLabel: '隱私權政策'
+  },
+  es: {
+    author: 'Equipo de MeTenk',
+    by: 'Por',
+    published: 'Publicado',
+    updated: 'Actualizado',
+    minRead: (m) => `${m} min de lectura`,
+    keyPoints: 'Puntos clave',
+    faqTitle: 'Preguntas frecuentes',
+    relatedLabel: 'Sigue leyendo',
+    softNote:
+      'Una nota discreta: hacemos un pequeño temporizador de concentración llamado {link}. Este artículo no trata sobre él; solo está aquí por si algún día quieres un temporizador sencillo para una sesión.',
+    home: 'Inicio',
+    blog: 'Artículos',
+    blogTitle: 'Artículos — Concentración, temporizadores y hacer las cosas | MeTenk',
+    blogEyebrow: 'Artículos de MeTenk',
+    blogHeading: 'Lecturas breves sobre concentración, temporizadores y hacer las cosas',
+    blogLead:
+      'Ensayos prácticos sobre atención, gestión de tareas y los pequeños sistemas que te ayudan a terminar lo que empiezas, escritos por el equipo de MeTenk.',
+    readArticle: 'Leer artículo',
+    breadcrumb: 'Ruta de navegación',
+    langMenuLabel: 'Idioma',
+    primaryNav: 'Navegación principal',
+    footerNav: 'Pie de página',
+    privacyLabel: 'Privacidad'
+  },
+  'pt-BR': {
+    author: 'Equipe MeTenk',
+    by: 'Por',
+    published: 'Publicado em',
+    updated: 'Atualizado em',
+    minRead: (m) => `${m} min de leitura`,
+    keyPoints: 'Pontos principais',
+    faqTitle: 'Perguntas frequentes',
+    relatedLabel: 'Leia a seguir',
+    softNote:
+      'Uma nota discreta: fazemos um pequeno timer de foco chamado {link}. Este artigo não é sobre ele — está aqui apenas caso você queira um timer simples para uma rodada.',
+    home: 'Início',
+    blog: 'Artigos',
+    blogTitle: 'Artigos — Foco, timers e fazer as coisas | MeTenk',
+    blogEyebrow: 'Artigos da MeTenk',
+    blogHeading: 'Leituras curtas sobre foco, timers e fazer as coisas',
+    blogLead:
+      'Ensaios práticos sobre atenção, gestão de tarefas e os pequenos sistemas que ajudam você a terminar o que começa — escritos pela equipe da MeTenk.',
+    readArticle: 'Ler artigo',
+    breadcrumb: 'Trilha de navegação',
+    langMenuLabel: 'Idioma',
+    primaryNav: 'Navegação principal',
+    footerNav: 'Rodapé',
+    privacyLabel: 'Privacidade'
+  },
+  ja: {
+    author: 'MeTenk チーム',
+    by: '著者',
+    published: '公開日',
+    updated: '更新日',
+    minRead: (m) => `約 ${m} 分で読めます`,
+    keyPoints: '要点',
+    faqTitle: 'よくある質問',
+    relatedLabel: '次に読む',
+    softNote:
+      '最後にひと言：私たちは 25 分の集中のための小さなタイマー、{link} を作っています。この記事はその紹介ではありません。一区切りのためのシンプルなタイマーが欲しくなったら、のぞいてみてください。',
+    home: 'ホーム',
+    blog: '記事',
+    blogTitle: '記事 — 集中、タイマー、物事を成し遂げるために | MeTenk',
+    blogEyebrow: 'MeTenk の記事',
+    blogHeading: '集中、タイマー、物事を成し遂げるための短い読み物',
+    blogLead:
+      '注意力、タスク管理、そして始めたことを終わらせるための小さな仕組みについての実践的なエッセイ。MeTenk チームが書いています。',
+    readArticle: '記事を読む',
+    breadcrumb: 'パンくずリスト',
+    langMenuLabel: '言語',
+    primaryNav: 'メインナビゲーション',
+    footerNav: 'フッター',
+    privacyLabel: 'プライバシー'
   }
 };
 
@@ -130,7 +234,13 @@ export function esc(value) {
 function formatDate(iso, locale) {
   const [y, m, d] = iso.split('-').map(Number);
   if (locale.code === 'zh') return `${y} 年 ${m} 月 ${d} 日`;
-  return `${MONTHS_EN[m - 1]} ${d}, ${y}`;
+  if (locale.code === 'en') return `${MONTHS_EN[m - 1]} ${d}, ${y}`;
+  return new Intl.DateTimeFormat(locale.dateLocale, {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+    timeZone: 'UTC'
+  }).format(new Date(Date.UTC(y, m - 1, d)));
 }
 
 function jsonLdScript(data) {
@@ -138,11 +248,7 @@ function jsonLdScript(data) {
   return `<script type="application/ld+json">\n${body}\n  </script>`;
 }
 
-function otherLocales(locale) {
-  return BLOG_LOCALES.filter((item) => item.code !== locale.code);
-}
-
-function headTags({ locale, title, description, canonicalPath, alternates, ogType, article }) {
+function headTags({ locale, title, description, canonicalPath, alternates, ogType, article, locales = BLOG_LOCALES }) {
   const ui = UI[locale.code];
   const lines = [];
   lines.push(`  <title>${esc(title)}</title>`);
@@ -163,7 +269,8 @@ function headTags({ locale, title, description, canonicalPath, alternates, ogTyp
   lines.push(`  <meta property="og:image:width" content="1200">`);
   lines.push(`  <meta property="og:image:height" content="630">`);
   lines.push(`  <meta property="og:locale" content="${locale.ogLocale}">`);
-  for (const other of otherLocales(locale)) {
+  for (const other of locales) {
+    if (other.code === locale.code) continue;
     lines.push(`  <meta property="og:locale:alternate" content="${other.ogLocale}">`);
   }
   if (article) {
@@ -179,9 +286,18 @@ function headTags({ locale, title, description, canonicalPath, alternates, ogTyp
   return lines.join('\n');
 }
 
-function siteHeader(locale, alternatePath) {
+function siteHeader(locale, availableLocales, pathForLocale) {
   const ui = UI[locale.code];
-  const other = otherLocales(locale)[0];
+  const langLinks = availableLocales
+    .map((item) => {
+      const isCurrent = item.code === locale.code;
+      const href = pathForLocale(item);
+      return `              <a href="${esc(href)}" hreflang="${item.hreflang}" lang="${item.htmlLang}"${
+        isCurrent ? ' aria-current="page"' : ''
+      }>${esc(item.label)}</a>`;
+    })
+    .join('\n');
+
   return `    <header class="topbar">
       <div class="topbar-inner">
         <a class="brand" href="${locale.homePath}">
@@ -192,7 +308,12 @@ function siteHeader(locale, alternatePath) {
           <a href="${locale.homePath}">${esc(locale.productLabel)}</a>
           <a href="${blogIndexUrl(locale)}" class="is-active" aria-current="page">${esc(ui.blog)}</a>
           <a href="${locale.aboutPath}">${esc(locale.aboutLabel)}</a>
-          <a class="lang-switch" href="${alternatePath}" hreflang="${other.hreflang}" lang="${other.htmlLang}">${esc(other.switchLabel)}</a>
+          <details class="lang-menu">
+            <summary aria-label="${esc(ui.langMenuLabel)}">${esc(locale.label)}</summary>
+            <div class="lang-options">
+${langLinks}
+            </div>
+          </details>
         </nav>
       </div>
     </header>`;
@@ -208,7 +329,7 @@ function siteFooter(locale) {
           <a href="${blogIndexUrl(locale)}">${esc(ui.blog)}</a>
           <a href="${locale.aboutPath}">${esc(locale.aboutLabel)}</a>
           <a href="${locale.clockmaxPath}">Clock Max</a>
-          <a href="${locale.privacyPath}">Privacy</a>
+          <a href="${locale.privacyPath}">${esc(ui.privacyLabel)}</a>
         </nav>
       </div>
     </footer>`;
@@ -335,14 +456,14 @@ export function renderArticle({ locale, article }) {
   const code = locale.code;
   const ui = UI[code];
   const pagePath = blogArticleUrl(locale, article.slug);
-  const alternates = BLOG_LOCALES.map((item) => ({
+  const availableLocales = localesForArticle(article);
+  const alternates = availableLocales.map((item) => ({
     hreflang: item.hreflang,
     path: blogArticleUrl(item, article.slug)
   }));
-  const other = otherLocales(locale)[0];
   const related = (article.related || [])
     .map((slug) => ARTICLES.find((item) => item.slug === slug))
-    .filter(Boolean);
+    .filter((item) => item && item.title[code]);
   const title = `${article.title[code]} | MeTenk`;
 
   const faqHtml = article.faq[code]
@@ -394,7 +515,8 @@ ${relatedCards}
     canonicalPath: pagePath,
     alternates,
     ogType: 'article',
-    article
+    article,
+    locales: availableLocales
   });
 
   return `<!DOCTYPE html>
@@ -407,7 +529,7 @@ ${head}
 </head>
 <body>
   <div class="page-bg" aria-hidden="true"></div>
-${siteHeader(locale, blogArticleUrl(other, article.slug))}
+${siteHeader(locale, availableLocales, (item) => blogArticleUrl(item, article.slug))}
 
   <main>
     <div class="wrap">
@@ -492,7 +614,7 @@ function blogIndexSchema(locale, pagePath) {
         isPartOf: { '@id': `${homeUrl}#website` },
         mainEntity: {
           '@type': 'ItemList',
-          itemListElement: ARTICLES.map((article, index) => ({
+          itemListElement: articlesForLocale(locale).map((article, index) => ({
             '@type': 'ListItem',
             position: index + 1,
             url: SITE + blogArticleUrl(locale, article.slug),
@@ -520,10 +642,10 @@ export function renderBlogIndex({ locale }) {
     hreflang: item.hreflang,
     path: blogIndexUrl(item)
   }));
-  const other = otherLocales(locale)[0];
 
-  const cards = ARTICLES.map(
-    (article) => `        <a class="post-card" href="${blogArticleUrl(locale, article.slug)}">
+  const cards = articlesForLocale(locale)
+    .map(
+      (article) => `        <a class="post-card" href="${blogArticleUrl(locale, article.slug)}">
           <div class="post-meta">
             <span class="eyebrow">${esc(article.category[code])}</span>
             <span>${esc(formatDate(article.datePublished, locale))}</span>
@@ -534,7 +656,8 @@ export function renderBlogIndex({ locale }) {
           <p class="post-desc">${esc(article.description[code])}</p>
           <span class="post-more">${esc(ui.readArticle)} &rarr;</span>
         </a>`
-  ).join('\n');
+    )
+    .join('\n');
 
   const head = headTags({
     locale,
@@ -555,7 +678,7 @@ ${head}
 </head>
 <body>
   <div class="page-bg" aria-hidden="true"></div>
-${siteHeader(locale, blogIndexUrl(other))}
+${siteHeader(locale, BLOG_LOCALES, (item) => blogIndexUrl(item))}
 
   <main>
     <div class="wrap wrap--wide">

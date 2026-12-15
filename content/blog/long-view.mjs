@@ -4,7 +4,7 @@ export default {
   dateModified: '2026-12-15',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Classics & Planning', zh: '经典与远虑' },
-  related: ['devoted-practice', 'read-your-data'],
+  related: ['devoted-practice', 'the-timing'],
   cta: 'minimal',
   title: {
     en: 'Think Deep and Look Far: Why Planning Ahead Keeps You from Running Dry',

@@ -4,7 +4,7 @@ export default {
   dateModified: '2026-12-15',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Classics & Contentment', zh: '经典与知足' },
-  related: ['fewer-goals', 'read-your-data'],
+  related: ['fewer-goals', 'let-go-of-results'],
   cta: 'minimal',
   title: {
     en: 'The Heaviest Burden Is Wanting Too Much',

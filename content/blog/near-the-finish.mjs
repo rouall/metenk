@@ -4,7 +4,7 @@ export default {
   dateModified: '2026-12-15',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Classics & Completion', zh: '经典与成事' },
-  related: ['keep-flowing', 'pick-three'],
+  related: ['keep-flowing', 'keep-acting'],
   cta: 'minimal',
   title: {
     en: 'Why People Quit at Ninety Percent',

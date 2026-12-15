@@ -4,7 +4,7 @@ export default {
   dateModified: '2026-12-15',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Classics & Priorities', zh: '经典与取舍' },
-  related: ['too-many-wants', 'pick-three'],
+  related: ['too-many-wants', 'one-pointed-mind'],
   cta: 'minimal',
   title: {
     en: 'Fewer Things, More Gained: Why Too Many Goals Leave You with Nothing',

@@ -4,7 +4,7 @@ export default {
   dateModified: '2026-12-15',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Classics & Stillness', zh: '经典与定力' },
-  related: ['one-pointed-mind', 'pomodoro-break'],
+  related: ['one-pointed-mind', 'let-go-of-results'],
   cta: 'minimal',
   title: {
     en: 'Stillness Is the Master of Haste',

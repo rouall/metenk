@@ -4,7 +4,7 @@ export default {
   dateModified: '2026-12-15',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Classics & Persistence', zh: '经典与坚持' },
-  related: ['keep-flowing', 'focus-training'],
+  related: ['keep-flowing', 'one-pointed-mind'],
   cta: 'minimal',
   title: {
     en: 'Tiny Drops Fill the Vessel: What Ten Minutes a Day Is Quietly Doing',

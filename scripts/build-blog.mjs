@@ -21,7 +21,8 @@ import {
   ARTICLES,
   BLOG_LOCALES,
   blogIndexFile,
-  blogArticleFile
+  blogArticleFile,
+  localesForArticle
 } from '../content/blog/index.mjs';
 import { renderBlogIndex, renderArticle } from './blog-template.mjs';
 
@@ -33,18 +34,23 @@ const outputs = [];
 for (const locale of BLOG_LOCALES) {
   outputs.push({
     target: blogIndexFile(locale),
-    html: renderBlogIndex({ locale })
+    html: renderBlogIndex({ locale }),
+    expectedHreflang: BLOG_LOCALES.length + 1
   });
 
   for (const article of ARTICLES) {
+    const articleLocales = localesForArticle(article);
+    if (!articleLocales.some((item) => item.code === locale.code)) continue;
+
     outputs.push({
       target: blogArticleFile(locale, article.slug),
-      html: renderArticle({ locale, article })
+      html: renderArticle({ locale, article }),
+      expectedHreflang: articleLocales.length + 1
     });
   }
 }
 
-function validate({ target, html }) {
+function validate({ target, html, expectedHreflang }) {
   const problems = [];
 
   if (!/<title>[^<]+<\/title>/.test(html)) problems.push('missing <title>');
@@ -54,11 +60,14 @@ function validate({ target, html }) {
 
   const canonical = /<link rel="canonical" href="([^"]+)">/.exec(html)?.[1];
   const hreflangCount = (html.match(/rel="alternate" hreflang="/g) || []).length;
-  if (hreflangCount !== BLOG_LOCALES.length + 1) {
-    problems.push(`expected ${BLOG_LOCALES.length + 1} hreflang links, found ${hreflangCount}`);
+  if (hreflangCount !== expectedHreflang) {
+    problems.push(`expected ${expectedHreflang} hreflang links, found ${hreflangCount}`);
   }
   if (canonical && !html.includes(`property="og:url" content="${canonical}"`)) {
     problems.push('og:url does not match canonical');
+  }
+  if (/undefined|\[object Object\]/.test(html)) {
+    problems.push('rendered output contains undefined or [object Object]');
   }
 
   if (problems.length) {
@@ -93,5 +102,5 @@ if (CHECK) {
   }
   console.log(`OK — ${outputs.length} blog files are up to date.`);
 } else {
-  console.log(`Built ${outputs.length} blog files (${BLOG_LOCALES.length} locales x ${ARTICLES.length} articles + index).`);
+  console.log(`Built ${outputs.length} blog files (${BLOG_LOCALES.length} index locales, ${ARTICLES.length} articles with per-article locales).`);
 }

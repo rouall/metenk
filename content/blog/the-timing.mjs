@@ -4,7 +4,7 @@ export default {
   dateModified: '2026-12-15',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Classics & Timing', zh: '经典与时机' },
-  related: ['long-view', 'start-cheap'],
+  related: ['long-view', 'near-the-finish'],
   cta: 'minimal',
   title: {
     en: 'Wealth Lies in Meeting the Moment; Poverty Lies in Letting It Pass',

@@ -4,7 +4,7 @@ export default {
   dateModified: '2026-12-15',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Classics & Will', zh: '经典与志向' },
-  related: ['devoted-practice', 'focus-training'],
+  related: ['devoted-practice', 'master-yourself'],
   cta: 'minimal',
   title: {
     en: 'Only Those Who Keep Acting Earn the Right to Talk About Ambition',

@@ -4,7 +4,7 @@ export default {
   dateModified: '2026-12-15',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Classics & Persistence', zh: '经典与坚持' },
-  related: ['small-drops', 'pomodoro-break'],
+  related: ['small-drops', 'near-the-finish'],
   cta: 'minimal',
   title: {
     en: "Flowing Water Doesn't Race Ahead. It Wins by Never Stopping.",

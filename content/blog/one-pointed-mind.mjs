@@ -4,7 +4,7 @@ export default {
   dateModified: '2026-12-15',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Classics & Focus', zh: '经典与专注' },
-  related: ['fewer-goals', 'pomodoro-guide'],
+  related: ['fewer-goals', 'stillness'],
   cta: 'minimal',
   title: {
     en: 'Gather the Mind in One Place, and Nothing Is Beyond Doing',

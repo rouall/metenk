@@ -24,7 +24,7 @@ The site is available in English, Simplified Chinese (简体中文), Traditional
 
 ## Articles
 
-Long-form articles are currently published in English and Simplified Chinese. Each article has an HTML page with BlogPosting and FAQPage structured data.
+Long-form articles are currently published in English and Simplified Chinese. The 13 classical essays on persistence, focus, and mastery are also available in Traditional Chinese, Spanish, Brazilian Portuguese, and Japanese, using the same slugs under `/zh-tw/blog/`, `/es/blog/`, `/pt-br/blog/`, and `/ja/blog/`. Each article has an HTML page with BlogPosting and FAQPage structured data.
 
 - [Articles index](https://metenk.com/blog/): Essays on focus, timers, and getting things done, written by the MeTenk team.
 - [Tiny Drops Fill the Vessel: What Ten Minutes a Day Is Quietly Doing](https://metenk.com/blog/small-drops.html): A line from the Dhammapada on accumulation, why we dismiss small progress, and how to begin your one drop. (中文: [水滴虽微，渐盈大器：你瞧不上的每天十分钟，正在慢慢改变你](https://metenk.com/zh/blog/small-drops.html))

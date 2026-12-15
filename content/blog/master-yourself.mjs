@@ -4,7 +4,7 @@ export default {
   dateModified: '2026-12-15',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Classics & Self-Mastery', zh: '经典与自胜' },
-  related: ['keep-acting', 'read-your-data'],
+  related: ['keep-acting', 'devoted-practice'],
   cta: 'minimal',
   title: {
     en: 'Beating Others Takes Strength. Beating Yourself Takes Power.',

@@ -4,7 +4,7 @@ export default {
   dateModified: '2026-12-15',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Classics & Mind', zh: '经典与心境' },
-  related: ['too-many-wants', 'focus-training'],
+  related: ['too-many-wants', 'stillness'],
   cta: 'minimal',
   title: {
     en: 'The Less You Cling to the Outcome, the Better You Work',

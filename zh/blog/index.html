@@ -10,6 +10,10 @@
   <link rel="canonical" href="https://metenk.com/zh/blog/">
   <link rel="alternate" hreflang="en" href="https://metenk.com/blog/">
   <link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/">
+  <link rel="alternate" hreflang="zh-TW" href="https://metenk.com/zh-tw/blog/">
+  <link rel="alternate" hreflang="es" href="https://metenk.com/es/blog/">
+  <link rel="alternate" hreflang="pt-BR" href="https://metenk.com/pt-br/blog/">
+  <link rel="alternate" hreflang="ja" href="https://metenk.com/ja/blog/">
   <link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MeTenk">
@@ -21,6 +25,10 @@
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_TW">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="文章 — 专注、计时与把事做成 | MeTenk">
   <meta name="twitter:description" content="写给总被分心、总觉得事情太大的你。不喊口号，只讲能落地的节奏——由 MeTenk 团队撰写。">
@@ -252,7 +260,17 @@
           <a href="/zh/">产品</a>
           <a href="/zh/blog/" class="is-active" aria-current="page">文章</a>
           <a href="/zh/about.html">关于</a>
-          <a class="lang-switch" href="/blog/" hreflang="en" lang="en">中文</a>
+          <details class="lang-menu">
+            <summary aria-label="语言">中文</summary>
+            <div class="lang-options">
+              <a href="/blog/" hreflang="en" lang="en">English</a>
+              <a href="/zh/blog/" hreflang="zh-CN" lang="zh-CN" aria-current="page">中文</a>
+              <a href="/zh-tw/blog/" hreflang="zh-TW" lang="zh-TW">繁體中文</a>
+              <a href="/es/blog/" hreflang="es" lang="es">Español</a>
+              <a href="/pt-br/blog/" hreflang="pt-BR" lang="pt-BR">Português (BR)</a>
+              <a href="/ja/blog/" hreflang="ja" lang="ja">日本語</a>
+            </div>
+          </details>
         </nav>
       </div>
     </header>
@@ -570,7 +588,7 @@
           <a href="/zh/blog/">文章</a>
           <a href="/zh/about.html">关于</a>
           <a href="/zh/clockmax.html">Clock Max</a>
-          <a href="/zh/privacy-policy.html">Privacy</a>
+          <a href="/zh/privacy-policy.html">隐私政策</a>
         </nav>
       </div>
     </footer>
