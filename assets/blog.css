@@ -389,6 +389,42 @@ main {
   margin-top: 0.65em;
 }
 
+.prose blockquote .quote-source {
+  display: block;
+  margin-top: 8px;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--text-dim);
+  letter-spacing: 0.01em;
+}
+
+.prose blockquote .quote-original {
+  display: block;
+  font-size: 17.5px;
+  line-height: 1.85;
+  color: var(--text);
+}
+
+.cta-note {
+  margin-top: 44px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--text-dim);
+}
+
+.cta-note a {
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.25);
+  text-underline-offset: 3px;
+}
+
+.cta-note a:hover {
+  color: var(--accent);
+}
+
 /* ---------- FAQ ---------- */
 
 .faq-section {

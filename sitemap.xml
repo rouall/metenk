@@ -627,7 +627,7 @@
   </url>
   <url>
     <loc>https://metenk.com/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/"/>
@@ -636,12 +636,246 @@
   </url>
   <url>
     <loc>https://metenk.com/zh/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/blog/small-drops.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/small-drops.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/small-drops.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/small-drops.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/small-drops.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/small-drops.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/small-drops.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/small-drops.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/blog/keep-flowing.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/keep-flowing.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/keep-flowing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/keep-flowing.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/keep-flowing.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/keep-flowing.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/keep-flowing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/keep-flowing.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/blog/near-the-finish.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/near-the-finish.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/near-the-finish.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/near-the-finish.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/near-the-finish.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/near-the-finish.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/near-the-finish.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/near-the-finish.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/blog/keep-acting.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/keep-acting.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/keep-acting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/keep-acting.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/keep-acting.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/keep-acting.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/keep-acting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/keep-acting.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/blog/devoted-practice.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/devoted-practice.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/devoted-practice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/devoted-practice.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/devoted-practice.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/devoted-practice.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/devoted-practice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/devoted-practice.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/blog/long-view.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/long-view.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/long-view.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/long-view.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/long-view.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/long-view.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/long-view.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/long-view.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/blog/the-timing.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/the-timing.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/the-timing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/the-timing.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/the-timing.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/the-timing.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/the-timing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/the-timing.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/blog/one-pointed-mind.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/one-pointed-mind.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/one-pointed-mind.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/one-pointed-mind.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/one-pointed-mind.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/one-pointed-mind.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/one-pointed-mind.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/one-pointed-mind.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/blog/fewer-goals.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/fewer-goals.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/fewer-goals.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/fewer-goals.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/fewer-goals.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/fewer-goals.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/fewer-goals.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/fewer-goals.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/blog/too-many-wants.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/too-many-wants.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/too-many-wants.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/too-many-wants.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/too-many-wants.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/too-many-wants.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/too-many-wants.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/too-many-wants.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/blog/master-yourself.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/master-yourself.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/master-yourself.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/master-yourself.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/master-yourself.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/master-yourself.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/master-yourself.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/master-yourself.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/blog/let-go-of-results.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/let-go-of-results.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/let-go-of-results.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/let-go-of-results.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/let-go-of-results.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/let-go-of-results.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/let-go-of-results.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/let-go-of-results.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/blog/stillness.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/stillness.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/stillness.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/stillness.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/stillness.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/stillness.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/stillness.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/stillness.html"/>
   </url>
   <url>
     <loc>https://metenk.com/blog/phone-distraction.html</loc>

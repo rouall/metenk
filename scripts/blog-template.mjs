@@ -61,6 +61,8 @@ const UI = {
       'Clock Max is a free Chrome extension with recurring reminders, a world clock, countdown timers, and a to-do list. No account, and your data stays in your browser.',
     clockmaxInstall: 'Add to Chrome',
     clockmaxSee: 'See Clock Max',
+    softNote:
+      'A quiet note: we make a small focus timer called {link}. This article isn’t about it — it’s just here if you ever want a simple timer for one round.',
     home: 'Home',
     blog: 'Articles',
     blogTitle: 'Articles — Focus, Timers, and Getting Things Done | MeTenk',
@@ -95,6 +97,8 @@ const UI = {
       'Clock Max 是免费的 Chrome 扩展：重复提醒、世界时钟、倒计时和待办都在一个地方。不需要账号，数据只保存在你自己的浏览器里。',
     clockmaxInstall: '安装到 Chrome',
     clockmaxSee: '了解 Clock Max',
+    softNote:
+      '写在文末：我们做了一款专注一轮 25 分钟的计时工具，叫 {link}。这篇文章不是在讲它，只是留个入口。',
     home: '首页',
     blog: '文章',
     blogTitle: '文章 — 专注、计时与把事做成 | MeTenk',
@@ -212,6 +216,12 @@ function siteFooter(locale) {
 
 function ctaPanel(locale, article) {
   const ui = UI[locale.code];
+
+  // Classical / essay-style pieces stay quiet: one line, no buttons, no box.
+  if (article && article.cta === 'minimal') {
+    const link = `<a href="${locale.homePath}">MeTenk</a>`;
+    return `        <p class="cta-note">${esc(ui.softNote).replace('{link}', link)}</p>`;
+  }
 
   if (article && article.product === 'clockmax') {
     return `        <aside class="cta-panel" aria-label="${esc(ui.clockmaxKicker)}">

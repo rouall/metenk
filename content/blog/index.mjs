@@ -19,10 +19,36 @@ import phoneDistraction from './phone-distraction.mjs';
 import focusTraining from './focus-training.mjs';
 import prospectiveMemory from './prospective-memory.mjs';
 import dailyReminders from './daily-reminders.mjs';
+import smallDrops from './small-drops.mjs';
+import keepFlowing from './keep-flowing.mjs';
+import nearTheFinish from './near-the-finish.mjs';
+import keepActing from './keep-acting.mjs';
+import devotedPractice from './devoted-practice.mjs';
+import longView from './long-view.mjs';
+import theTiming from './the-timing.mjs';
+import onePointedMind from './one-pointed-mind.mjs';
+import fewerGoals from './fewer-goals.mjs';
+import tooManyWants from './too-many-wants.mjs';
+import masterYourself from './master-yourself.mjs';
+import letGoOfResults from './let-go-of-results.mjs';
+import stillness from './stillness.mjs';
 
 export const SITE = 'https://metenk.com';
 
 const ARTICLES_RAW = [
+  smallDrops,
+  keepFlowing,
+  nearTheFinish,
+  keepActing,
+  devotedPractice,
+  longView,
+  theTiming,
+  onePointedMind,
+  fewerGoals,
+  tooManyWants,
+  masterYourself,
+  letGoOfResults,
+  stillness,
   phoneDistraction,
   focusTraining,
   prospectiveMemory,
