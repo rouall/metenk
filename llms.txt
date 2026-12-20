@@ -24,9 +24,10 @@ The site is available in English, Simplified Chinese (简体中文), Traditional
 
 ## Articles
 
-Long-form articles are currently published in English and Simplified Chinese. The 13 classical essays on persistence, focus, and mastery are also available in Traditional Chinese, Spanish, Brazilian Portuguese, and Japanese, using the same slugs under `/zh-tw/blog/`, `/es/blog/`, `/pt-br/blog/`, and `/ja/blog/`. Each article has an HTML page with BlogPosting and FAQPage structured data.
+Long-form articles are currently published in English and Simplified Chinese. The 14 classical essays on persistence, focus, and mastery are also available in Traditional Chinese, Spanish, Brazilian Portuguese, and Japanese, using the same slugs under `/zh-tw/blog/`, `/es/blog/`, `/pt-br/blog/`, and `/ja/blog/`. Each article has an HTML page with BlogPosting and FAQPage structured data.
 
 - [Articles index](https://metenk.com/blog/): Essays on focus, timers, and getting things done, written by the MeTenk team.
+- [When No One Is Watching: The Focus That Only Counts When You’re Alone](https://metenk.com/blog/when-no-one-is-watching.html): 慎独 from the Book of Rites — 毋自欺, the two readings of 独, and how the unwatched moment decides your day. (中文: [慎独：没人看见的时候，你的专注才是真的](https://metenk.com/zh/blog/when-no-one-is-watching.html))
 - [Tiny Drops Fill the Vessel: What Ten Minutes a Day Is Quietly Doing](https://metenk.com/blog/small-drops.html): A line from the Dhammapada on accumulation, why we dismiss small progress, and how to begin your one drop. (中文: [水滴虽微，渐盈大器：你瞧不上的每天十分钟，正在慢慢改变你](https://metenk.com/zh/blog/small-drops.html))
 - [Flowing Water Doesn't Race Ahead. It Wins by Never Stopping.](https://metenk.com/blog/keep-flowing.html): On continuity over intensity, setting a minimum flow for bad days, and resuming without compensation. (中文: [流水不争先，争的是滔滔不绝](https://metenk.com/zh/blog/keep-flowing.html))
 - [Why People Quit at Ninety Percent](https://metenk.com/blog/near-the-finish.html): The Daodejing on failing when nearly done, and how to treat the last stretch as its own stage. (中文: [民之从事，常于几成而败之：为什么很多人倒在离成功最近的地方](https://metenk.com/zh/blog/near-the-finish.html))

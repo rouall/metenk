@@ -2,7 +2,7 @@
  * Blog content registry + route helpers.
  * ---------------------------------------------------------------------------
  * Articles are published in English (root) and Simplified Chinese (/zh/).
- * The 13 classical essays are additionally localized into Traditional Chinese,
+ * The 14 classical essays are additionally localized into Traditional Chinese,
  * Spanish, Brazilian Portuguese, and Japanese via content/blog/i18n/*.mjs.
  * Each article advertises its own available locales so hreflang clusters,
  * sitemap entries, and blog indexes stay accurate per article.
@@ -34,6 +34,7 @@ import tooManyWants from './too-many-wants.mjs';
 import masterYourself from './master-yourself.mjs';
 import letGoOfResults from './let-go-of-results.mjs';
 import stillness from './stillness.mjs';
+import whenNoOneIsWatching from './when-no-one-is-watching.mjs';
 
 import smallDropsI18n from './i18n/small-drops.mjs';
 import keepFlowingI18n from './i18n/keep-flowing.mjs';
@@ -48,6 +49,7 @@ import tooManyWantsI18n from './i18n/too-many-wants.mjs';
 import masterYourselfI18n from './i18n/master-yourself.mjs';
 import letGoOfResultsI18n from './i18n/let-go-of-results.mjs';
 import stillnessI18n from './i18n/stillness.mjs';
+import whenNoOneIsWatchingI18n from './i18n/when-no-one-is-watching.mjs';
 
 export const SITE = 'https://metenk.com';
 
@@ -64,7 +66,8 @@ const I18N_EXTENSIONS = {
   'too-many-wants': tooManyWantsI18n,
   'master-yourself': masterYourselfI18n,
   'let-go-of-results': letGoOfResultsI18n,
-  'stillness': stillnessI18n
+  'stillness': stillnessI18n,
+  'when-no-one-is-watching': whenNoOneIsWatchingI18n
 };
 
 function withTranslations(article) {
@@ -98,6 +101,7 @@ function withTranslations(article) {
 }
 
 const ARTICLES_RAW = [
+  whenNoOneIsWatching,
   smallDrops,
   keepFlowing,
   nearTheFinish,
