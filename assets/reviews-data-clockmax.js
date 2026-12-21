@@ -10,13 +10,51 @@
  * languages fall back to English until their text is translated.
  */
 window.METI_REVIEWS = {
-  updatedAt: '2026-11-25',
+  updatedAt: '2026-12-21',
 
   summary: {
-    rating: 5.0
+    rating: 4.9
   },
 
   reviews: [
+    {
+      id: 'clockmax-c103',
+      author: 'Вячеслав Лапихин',
+      store: 'chrome',
+      rating: 5,
+      lang: 'ru',
+      date: '2026-12-15',
+      body: 'Здравствуйте, уважаемые разработчики. Расширение очень понравилось! Но у меня есть одно замечание. Когда таймер показывает цифры на иконке расширения это очень хорошо, но прямоугольник, в котором находятся цифры идущего таймера темно синий. Цифры плохо видно, нужно приближаться и присматриваться. А если бы фон этого прямоугольника был светлый, то темные цифры было бы лучше видно. Пожалуйста учтите мое пожелание, оно скорее всего будет совпадать с пожеланиями других пользователей и в следующем...',
+      translation: {
+        en: "Hello, dear developers. I really like the extension! But I have one remark. Showing the timer digits on the extension icon is very good, but the rectangle holding the running timer's digits is dark blue. The digits are hard to see — you have to lean in and squint. If the background of that rectangle were light, the dark digits would be easier to read. Please consider my wish; it will most likely match what other users want in the next...",
+        zh: '各位开发者好，非常喜欢这个扩展！但有一点建议：计时器在扩展图标上显示数字很好，可正在计时的数字所在的那个矩形是深蓝色的，数字很难看清，得凑近仔细看才行。如果那个矩形的背景是浅色，深色数字就会清楚得多。请考虑一下我的建议，其他用户大概率也有同样的想法，希望在下一个……'
+      }
+    },
+    {
+      id: 'clockmax-c105',
+      author: 'Devin Lau',
+      store: 'chrome',
+      rating: 4,
+      lang: 'zh',
+      date: '2026-12-14',
+      body: '确实好用！，如果能兼顾【整点报时】就更好了！',
+      translation: {
+        en: 'It really works well! If it could also include an hourly chime, that would make it even better!'
+      }
+    },
+    {
+      id: 'clockmax-c107',
+      author: 'Mukesh Joshi',
+      store: 'chrome',
+      rating: 4,
+      lang: 'en',
+      date: '2026-12-05',
+      avatar: 'assets/reviews/avatars/clockmax-mukesh-joshi.jpg',
+      body: "Its Simple and easy to navigate , liked it , one thing I ve Noticed is there no option to delete or To remove alarms if we Dont required it.",
+      translation: {
+        zh: '简单易用，导航也很直观，我很喜欢。发现一点：如果不再需要闹钟了，没有选项可以删除或移除它。'
+      }
+    },
     {
       id: 'clockmax-c83',
       author: '甜莎',
