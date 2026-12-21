@@ -8,6 +8,7 @@
  * sitemap entries, and blog indexes stay accurate per article.
  */
 
+import walkFirst from './walk-first.mjs';
 import startCheap from './start-cheap.mjs';
 import nextStep from './next-step.mjs';
 import pomodoroGuide from './pomodoro-guide.mjs';
@@ -101,6 +102,7 @@ function withTranslations(article) {
 }
 
 const ARTICLES_RAW = [
+  walkFirst,
   whenNoOneIsWatching,
   smallDrops,
   keepFlowing,
