@@ -627,7 +627,7 @@
   </url>
   <url>
     <loc>https://metenk.com/blog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/"/>
@@ -640,7 +640,7 @@
   </url>
   <url>
     <loc>https://metenk.com/zh/blog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/"/>
@@ -653,7 +653,7 @@
   </url>
   <url>
     <loc>https://metenk.com/zh-tw/blog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/"/>
@@ -666,7 +666,7 @@
   </url>
   <url>
     <loc>https://metenk.com/es/blog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/"/>
@@ -679,7 +679,7 @@
   </url>
   <url>
     <loc>https://metenk.com/pt-br/blog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/"/>
@@ -692,7 +692,7 @@
   </url>
   <url>
     <loc>https://metenk.com/ja/blog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/"/>
@@ -702,6 +702,24 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://metenk.com/pt-br/blog/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://metenk.com/ja/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/blog/how-long-to-form-a-habit.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/how-long-to-form-a-habit.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/how-long-to-form-a-habit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/how-long-to-form-a-habit.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/how-long-to-form-a-habit.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/how-long-to-form-a-habit.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/how-long-to-form-a-habit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/how-long-to-form-a-habit.html"/>
   </url>
   <url>
     <loc>https://metenk.com/blog/walk-first.html</loc>
@@ -1869,7 +1887,7 @@
   </url>
   <url>
     <loc>https://metenk.com/blog/daily-reminders.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/daily-reminders.html"/>
@@ -1878,7 +1896,7 @@
   </url>
   <url>
     <loc>https://metenk.com/zh/blog/daily-reminders.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/daily-reminders.html"/>
@@ -2013,7 +2031,7 @@
   </url>
   <url>
     <loc>https://metenk.com/blog/start-cheap.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/start-cheap.html"/>
@@ -2022,7 +2040,7 @@
   </url>
   <url>
     <loc>https://metenk.com/zh/blog/start-cheap.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/start-cheap.html"/>
@@ -2031,7 +2049,7 @@
   </url>
   <url>
     <loc>https://metenk.com/blog/next-step.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/next-step.html"/>
@@ -2040,7 +2058,7 @@
   </url>
   <url>
     <loc>https://metenk.com/zh/blog/next-step.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/next-step.html"/>

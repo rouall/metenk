@@ -8,6 +8,7 @@
  * sitemap entries, and blog indexes stay accurate per article.
  */
 
+import howLongToFormAHabit from './how-long-to-form-a-habit/index.mjs';
 import walkFirst from './walk-first.mjs';
 import startCheap from './start-cheap.mjs';
 import nextStep from './next-step.mjs';
@@ -102,6 +103,7 @@ function withTranslations(article) {
 }
 
 const ARTICLES_RAW = [
+  howLongToFormAHabit,
   walkFirst,
   whenNoOneIsWatching,
   smallDrops,

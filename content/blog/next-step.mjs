@@ -1,10 +1,10 @@
 export default {
   slug: 'next-step',
   datePublished: '2026-12-13',
-  dateModified: '2026-12-13',
+  dateModified: '2026-12-23',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Tasks & Habits', zh: '任务与习惯' },
-  related: ['why-we-procrastinate', 'pick-three'],
+  related: ['why-we-procrastinate', 'how-long-to-form-a-habit', 'pick-three'],
   title: {
     en: 'One Thing Today Is Still Enough',
     zh: '今天只做一件事，也来得及'
@@ -66,6 +66,7 @@ export default {
 <p>Which is already much further than “I'll do it tomorrow.”</p>
 <p>Tonight, don't try to move the whole mountain.</p>
 <p>Put the stone at your feet into the timer first.</p>
+<p>If you are trying to turn that small next step into something you reach for automatically, read our evidence check on <a href="/blog/how-long-to-form-a-habit.html">how long habits really take</a>.</p>
 <p>If interruptions and task-switching are what get you, read this next: <a href="/blog/start-cheap.html">You're Not Out of Time. You're Selling It Off in Pieces.</a></p>`,
     zh: `<p>晚上，你又打开了那张清单。上面有二十几件事，最上面那件已经躺了三天。你看了一会儿，关掉，去做了点别的。</p>
 <p>不是你不想做。是它太大了。大到你在脑子里过一遍，都觉得累。</p>
@@ -101,6 +102,7 @@ export default {
 <p>这已经比「明天再说」的人，走出很远了。</p>
 <p>今晚，别想着把整座山搬走。</p>
 <p>先把脚下的这块石头，放进计时器里。</p>
+<p>如果你想把这样的「小下一步」慢慢练成顺手就会做的动作，可以接着读我们核对原始研究后写的<a href="/zh/blog/how-long-to-form-a-habit.html">《习惯养成需要多少天》</a>。</p>
 <p>如果你更容易被消息和切换打断，可以接着读：<a href="/zh/blog/start-cheap.html">你不是没时间，你是把时间切碎了卖掉了</a>。</p>`
   },
   faq: {

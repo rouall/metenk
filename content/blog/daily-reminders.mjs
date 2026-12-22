@@ -1,10 +1,10 @@
 export default {
   slug: 'daily-reminders',
   datePublished: '2026-12-14',
-  dateModified: '2026-12-14',
+  dateModified: '2026-12-23',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Daily Rhythm', zh: '日常节奏' },
-  related: ['prospective-memory', 'pomodoro-break'],
+  related: ['prospective-memory', 'how-long-to-form-a-habit', 'pomodoro-break'],
   product: 'clockmax',
   title: {
     en: "The Small Daily Things Shouldn't Depend on Remembering",
@@ -57,7 +57,8 @@ export default {
 <h2>Hand the small things to time</h2>
 <p>Water, standing up, medicine — small things. But much of what makes up the quality of a day is exactly this kind of small thing.</p>
 <p>Stop handing them to “I'll remember.” Set a reminder once, then let time remember for you.</p>
-<p>If the things you forget go beyond daily routines, read <a href="/blog/prospective-memory.html">You Don't Have a Bad Memory. You're Just Asking Your Brain to Hold Too Much.</a> And if focusing at work is the challenge, try <a href="/blog/pomodoro-break.html">The Five Minutes After the Bell</a>.</p>`,
+<p>If the things you forget go beyond daily routines, read <a href="/blog/prospective-memory.html">You Don't Have a Bad Memory. You're Just Asking Your Brain to Hold Too Much.</a> And if focusing at work is the challenge, try <a href="/blog/pomodoro-break.html">The Five Minutes After the Bell</a>.</p>
+<p>Wondering how many weeks a fixed rhythm like this takes to feel automatic? We checked <a href="/blog/how-long-to-form-a-habit.html">what the original habit studies found about 21 and 66 days</a>.</p>`,
     zh: `<p>一上午过去了，你的水杯还是满的。</p>
 <p>从九点坐下到现在，你没站起来过一次。药在包里放着，等你想起来的时候，已经过了该吃的时间。</p>
 <p>不是你不关心自己的身体，是这些事有一个共同点：没有截止时间，没有人催，不做也不会立刻出事。</p>
@@ -82,7 +83,8 @@ export default {
 <h2>把小事交给时间</h2>
 <p>喝水、起身、吃药，这些事很小。但一天里真正构成生活质量的东西，很多就是这种小事。</p>
 <p>别再把它们交给「想起来」了。设一次提醒，之后让时间替你记着。</p>
-<p>如果你忘事的不只是这些日常小事，可以看看<a href="/zh/blog/prospective-memory.html">《你不是记性差，你只是把重要的小事交给了脑子》</a>；想专注工作的话，也可以读读<a href="/zh/blog/pomodoro-break.html">《铃响之后那 5 分钟，才是番茄钟的分水岭》</a>。</p>`
+<p>如果你忘事的不只是这些日常小事，可以看看<a href="/zh/blog/prospective-memory.html">《你不是记性差，你只是把重要的小事交给了脑子》</a>；想专注工作的话，也可以读读<a href="/zh/blog/pomodoro-break.html">《铃响之后那 5 分钟，才是番茄钟的分水岭》</a>。</p>
+<p>如果你也好奇这种固定节奏要坚持多少周才会变得顺手，可以读读我们核对原始论文后写的<a href="/zh/blog/how-long-to-form-a-habit.html">《习惯养成需要多少天》</a>。</p>`
   },
   faq: {
     en: [

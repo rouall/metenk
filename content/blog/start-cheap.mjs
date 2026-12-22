@@ -1,7 +1,7 @@
 export default {
   slug: 'start-cheap',
   datePublished: '2026-12-13',
-  dateModified: '2026-12-13',
+  dateModified: '2026-12-23',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Focus & Attention', zh: '专注与注意力' },
   related: ['phone-distraction', 'multitasking-myth'],
@@ -19,13 +19,13 @@ export default {
   },
   summary: {
     en: [
-      'Switching tasks costs far more than it looks: attention residue plus roughly twenty minutes to get back into the work.',
+      'Switching tasks costs more than the minutes you spend away: attention residue, intervening tasks, and a desktop layout you have to reconstruct.',
       'Focus is a boundary problem, not a willpower problem. Without opening hours, you stay on standby.',
       'Twenty-five minutes is not a magic number. It is short enough to accept, long enough to make progress, and it ends on time.',
       'Record facts instead of grading yourself. Data is for tuning the rhythm, not for self-criticism.'
     ],
     zh: [
-      '切换任务的成本远高于切换本身：注意力残留，加上重新进入状态的二十多分钟。',
+      '切换任务花掉的远不只是离开的那几分钟：注意力残留、中间穿插的其他事情，以及要重新找回的桌面现场。',
       '专注不是意志力问题，是边界问题。没有营业时间，你就永远在待机。',
       '25 分钟不是魔法数字，它的价值是短到能答应、长到能推进，而且铃响就停。',
       '记录事实，不给自己打分。数据是用来调整节奏的，不是用来骂自己的。'
@@ -37,8 +37,8 @@ export default {
 <p>Most people think their day gets wrecked by something big. It doesn't. It gets ground away by “just taking a look.” You think you're making use of spare moments. Most of the time you're taking a block of time and selling it off in pieces, in exchange for a vague feeling of being involved.</p>
 <h2>A single interruption costs far more than it looks</h2>
 <p>Psychologist Sophie Leroy described something called “attention residue”: when you switch from one task to another, your mind does not follow immediately. Part of your attention is still parked where you were.</p>
-<p>Gloria Mark, a researcher at UC Irvine, has studied interruptions at work for years. Her finding is widely cited: after an interruption, it takes people roughly twenty-three minutes to get back to the original task.</p>
-<p>So “just one reply” does not cost ten seconds. It costs the reply plus the twenty minutes after it.</p>
+<p>Gloria Mark at UC Irvine has studied workplace interruptions for years. A number of hers often gets quoted — 23 minutes and 15 seconds — and it is frequently misread as how long you need to “refocus.” In her <a href="https://news.gallup.com/businessjournal/23146/too-many-interruptions-work.aspx" target="_blank" rel="noopener noreferrer">2006 interview with Gallup</a>, she was describing elapsed clock time until interrupted work was picked up again on the same day (81.9% of interrupted work was resumed that day). People typically did about two other tasks in between. That is how more than twenty minutes pass on the clock without anyone spending twenty minutes staring blankly.</p>
+<p>Mark also pointed to what builds up in those intervening minutes: extra browser windows open on the desktop, papers rearranged, your previous setup replaced. So “just one quick reply” rarely costs only the reply itself — it costs the detours on the way and the work context you have to reconstruct when you sit back down.</p>
 <p>Worse, the pattern justifies itself. “I was so busy today.” The busy part is real — but what you were busy doing might have been switching. You end the day exhausted without being able to say what moved forward, because switching burns energy without producing anything.</p>
 <h2>You don't lack discipline. You lack a boundary.</h2>
 <p>People treat focus as a moral issue: if you can't focus, you aren't trying hard enough. So you scold yourself, make a vow, change your desktop wallpaper — and repeat it tomorrow.</p>
@@ -66,8 +66,8 @@ export default {
 <p>大多数人以为，自己的一天是被大事毁掉的。其实是被「就看一下」一点点磨没的。你以为自己在利用碎片时间，多数时候只是把整块时间切碎了零售出去，换来一点参与感。</p>
 <h2>一次分心，比你想的贵得多</h2>
 <p>心理学者 Sophie Leroy 提出过「注意力残留」：从一件事切到另一件事之后，脑子不会马上跟上，一部分注意力还留在刚才那里。</p>
-<p>加州大学欧文分校的 Gloria Mark 做过一系列关于工作被打断的研究。被广泛引用的结论是：一个人被打断后，平均要二十多分钟才能回到原来的任务。</p>
-<p>所以「就回一条消息」，成本不是十秒。是那条消息，加上你花掉的二十分钟。</p>
+<p>加州大学欧文分校的 Gloria Mark 研究职场打断多年。她有一个流传极广、也常被读歪的数字——23 分 15 秒。按她在 <a href="https://news.gallup.com/businessjournal/23146/too-many-interruptions-work.aspx" target="_blank" rel="noopener noreferrer">2006 年 Gallup 访谈</a>里的原话，这个数字指的是「当天被打断且当天恢复的工作」（占 81.9%）从离开到再次接上的平均间隔，中间平均还隔了大约两件别的事，并不是让人干坐着发二十多分钟呆才能重新专注。</p>
+<p>Mark 接着指出的麻烦也在中间这段时间：为了回话或查东西，桌面新开了好几个窗口，纸张和界面位置也换了，原来的工作现场被打散。所以「就回一条消息」贵的地方往往不只是那条消息本身，还有顺手点开的一串岔路，以及回来后要重新拼起来的上下文。</p>
 <p>更麻烦的是，这种状态会自我合理化。「我今天好忙。」忙是真的，但忙的可能只是切换。你在一整天里都很累，却说不清自己到底推进了什么——因为切换本身也消耗精力，只是它不产生结果。</p>
 <h2>你缺的不是自律，是边界</h2>
 <p>很多人把专注当成道德问题：不够专注，就是不够努力。于是开始骂自己、立誓、换桌面壁纸，第二天照旧。</p>

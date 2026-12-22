@@ -29,6 +29,59 @@ import { renderBlogIndex, renderArticle } from './blog-template.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CHECK = process.argv.includes('--check');
 
+function validateArticleData() {
+  const slugs = new Set(ARTICLES.map((article) => article.slug));
+  const problems = [];
+
+  if (slugs.size !== ARTICLES.length) problems.push('duplicate article slug in registry');
+
+  for (const article of ARTICLES) {
+    for (const slug of article.related || []) {
+      if (!slugs.has(slug)) problems.push(`${article.slug}: unknown related slug "${slug}"`);
+    }
+
+    if (article.references === undefined) continue;
+
+    const codes = localesForArticle(article).map((locale) => locale.code);
+    if (!Array.isArray(article.references) || !article.references.length) {
+      problems.push(`${article.slug}: references must be a non-empty array when provided`);
+      continue;
+    }
+
+    article.references.forEach((ref, index) => {
+      const valid =
+        typeof ref.title === 'string' && ref.title.length > 0 &&
+        typeof ref.authors === 'string' && ref.authors.length > 0 &&
+        typeof ref.venue === 'string' && ref.venue.length > 0 &&
+        /^\d{4}$/.test(ref.year) &&
+        /^https:\/\//.test(ref.url) &&
+        (!ref.fullTextUrl || /^https:\/\//.test(ref.fullTextUrl)) &&
+        codes.every((code) => ref.note && typeof ref.note[code] === 'string' && ref.note[code].length > 0);
+      if (!valid) problems.push(`${article.slug}: invalid reference #${index + 1}`);
+    });
+
+    for (const code of codes) {
+      const cited = new Set(
+        [...article.body[code].matchAll(/href="#ref-(\d+)"/g)].map((match) => Number(match[1]))
+      );
+      const invalid = [...cited].filter((n) => n < 1 || n > article.references.length);
+      const uncited = article.references
+        .map((_, index) => index + 1)
+        .filter((n) => !cited.has(n));
+      if (invalid.length) problems.push(`${article.slug} [${code}]: out-of-range citation refs ${invalid.join(', ')}`);
+      if (uncited.length) problems.push(`${article.slug} [${code}]: uncited bibliography entries ${uncited.join(', ')}`);
+    }
+  }
+
+  if (problems.length) {
+    console.error('Article data validation failed:');
+    for (const problem of problems) console.error('  - ' + problem);
+    process.exit(1);
+  }
+}
+
+validateArticleData();
+
 const outputs = [];
 
 for (const locale of BLOG_LOCALES) {
@@ -45,12 +98,13 @@ for (const locale of BLOG_LOCALES) {
     outputs.push({
       target: blogArticleFile(locale, article.slug),
       html: renderArticle({ locale, article }),
-      expectedHreflang: articleLocales.length + 1
+      expectedHreflang: articleLocales.length + 1,
+      referencesCount: article.references ? article.references.length : 0
     });
   }
 }
 
-function validate({ target, html, expectedHreflang }) {
+function validate({ target, html, expectedHreflang, referencesCount = 0 }) {
   const problems = [];
 
   if (!/<title>[^<]+<\/title>/.test(html)) problems.push('missing <title>');
@@ -68,6 +122,10 @@ function validate({ target, html, expectedHreflang }) {
   }
   if (/undefined|\[object Object\]/.test(html)) {
     problems.push('rendered output contains undefined or [object Object]');
+  }
+  if (referencesCount > 0) {
+    if (!html.includes(`id="ref-${referencesCount}"`)) problems.push('missing rendered bibliography item');
+    if (!html.includes('"citation": [')) problems.push('missing JSON-LD citation array');
   }
 
   if (problems.length) {

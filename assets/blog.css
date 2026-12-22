@@ -490,6 +490,79 @@ main {
   color: var(--accent);
 }
 
+/* ---------- References ---------- */
+
+.prose sup.cite {
+  line-height: 0;
+  margin-left: 1px;
+}
+
+.prose sup.cite a {
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.references-section {
+  margin-top: 48px;
+  padding-top: 30px;
+  border-top: 1px solid var(--border);
+}
+
+.references-list {
+  margin: 0;
+  padding-left: 1.4em;
+  display: grid;
+  gap: 14px;
+  list-style: decimal;
+}
+
+.reference-item {
+  padding: 12px 16px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--text-muted);
+  scroll-margin-top: 88px;
+}
+
+.reference-item::marker {
+  color: var(--text-dim);
+  font-weight: 600;
+}
+
+.reference-item:target {
+  border-color: rgba(147, 197, 253, 0.45);
+}
+
+.reference-citation {
+  color: var(--text-body);
+}
+
+.reference-citation cite {
+  color: var(--text);
+  font-style: italic;
+}
+
+.reference-links {
+  margin-top: 4px;
+}
+
+.reference-links a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-color: rgba(147, 197, 253, 0.35);
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.reference-note {
+  margin-top: 6px;
+  font-size: 13.5px;
+  color: var(--text-muted);
+}
+
 /* ---------- FAQ ---------- */
 
 .faq-section {

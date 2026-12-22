@@ -50,6 +50,8 @@ const UI = {
     minRead: (m) => `${m} min read`,
     keyPoints: 'Key points',
     faqTitle: 'Frequently asked questions',
+    referencesTitle: 'References & sources',
+    openFullText: 'Open full text',
     relatedLabel: 'Read next',
     ctaKicker: 'Try it today',
     ctaTitle: "Put today's twenty-five minutes in a timer",
@@ -87,6 +89,8 @@ const UI = {
     minRead: (m) => `约 ${m} 分钟读完`,
     keyPoints: '要点',
     faqTitle: '常见问题',
+    referencesTitle: '参考资料与原始文献',
+    openFullText: '阅读开放全文',
     relatedLabel: '接着读',
     ctaKicker: '现在试试',
     ctaTitle: '把今天的二十五分钟，放进一个计时器里',
@@ -124,6 +128,8 @@ const UI = {
     minRead: (m) => `約 ${m} 分鐘讀完`,
     keyPoints: '重點',
     faqTitle: '常見問題',
+    referencesTitle: '參考資料與原始文獻',
+    openFullText: '閱讀開放全文',
     relatedLabel: '接著讀',
     softNote:
       '寫在文末：我們做了一款專注一輪 25 分鐘的計時工具，叫 {link}。這篇文章不是在講它，只是留個入口。',
@@ -149,6 +155,8 @@ const UI = {
     minRead: (m) => `${m} min de lectura`,
     keyPoints: 'Puntos clave',
     faqTitle: 'Preguntas frecuentes',
+    referencesTitle: 'Referencias y fuentes',
+    openFullText: 'Texto completo',
     relatedLabel: 'Sigue leyendo',
     softNote:
       'Una nota discreta: hacemos un pequeño temporizador de concentración llamado {link}. Este artículo no trata sobre él; solo está aquí por si algún día quieres un temporizador sencillo para una sesión.',
@@ -174,6 +182,8 @@ const UI = {
     minRead: (m) => `${m} min de leitura`,
     keyPoints: 'Pontos principais',
     faqTitle: 'Perguntas frequentes',
+    referencesTitle: 'Referências e fontes',
+    openFullText: 'Texto completo',
     relatedLabel: 'Leia a seguir',
     softNote:
       'Uma nota discreta: fazemos um pequeno timer de foco chamado {link}. Este artigo não é sobre ele — está aqui apenas caso você queira um timer simples para uma rodada.',
@@ -199,6 +209,8 @@ const UI = {
     minRead: (m) => `約 ${m} 分で読めます`,
     keyPoints: '要点',
     faqTitle: 'よくある質問',
+    referencesTitle: '参考文献・情報源',
+    openFullText: '全文を読む',
     relatedLabel: '次に読む',
     softNote:
       '最後にひと言：私たちは 25 分の集中のための小さなタイマー、{link} を作っています。この記事はその紹介ではありません。一区切りのためのシンプルなタイマーが欲しくなったら、のぞいてみてください。',
@@ -392,6 +404,36 @@ function articleSchema({ locale, article, pagePath }) {
   const homeUrl = SITE + locale.homePath;
   const blogUrl = SITE + blogIndexUrl(locale);
 
+  const posting = {
+    '@type': 'BlogPosting',
+    '@id': `${pageUrl}#article`,
+    headline: article.title[code],
+    description: article.description[code],
+    inLanguage: locale.hreflang,
+    datePublished: article.datePublished,
+    dateModified: article.dateModified,
+    author: {
+      '@type': 'Organization',
+      name: ui.author,
+      url: SITE + locale.aboutPath
+    },
+    publisher: { '@id': `${SITE}/#organization` },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
+    isPartOf: { '@id': `${homeUrl}#website` },
+    image: [`${SITE}/resource/og-image.png`],
+    articleSection: article.category[code],
+    keywords: article.keywords[code].join(', ')
+  };
+
+  if (Array.isArray(article.references) && article.references.length) {
+    posting.citation = article.references.map((ref) => ({
+      '@type': 'CreativeWork',
+      name: ref.title,
+      datePublished: ref.year,
+      url: ref.url
+    }));
+  }
+
   return {
     '@context': 'https://schema.org',
     '@graph': [
@@ -410,26 +452,7 @@ function articleSchema({ locale, article, pagePath }) {
         publisher: { '@id': `${SITE}/#organization` },
         inLanguage: locale.hreflang
       },
-      {
-        '@type': 'BlogPosting',
-        '@id': `${pageUrl}#article`,
-        headline: article.title[code],
-        description: article.description[code],
-        inLanguage: locale.hreflang,
-        datePublished: article.datePublished,
-        dateModified: article.dateModified,
-        author: {
-          '@type': 'Organization',
-          name: ui.author,
-          url: SITE + locale.aboutPath
-        },
-        publisher: { '@id': `${SITE}/#organization` },
-        mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
-        isPartOf: { '@id': `${homeUrl}#website` },
-        image: [`${SITE}/resource/og-image.png`],
-        articleSection: article.category[code],
-        keywords: article.keywords[code].join(', ')
-      },
+      posting,
       {
         '@type': 'BreadcrumbList',
         '@id': `${pageUrl}#breadcrumb`,
@@ -508,6 +531,31 @@ ${relatedCards}
         </section>`
     : '';
 
+  const references = Array.isArray(article.references) ? article.references : [];
+  const referenceItems = references
+    .map(
+      (ref, index) =>
+        `            <li class="reference-item" id="ref-${index + 1}">
+              <p class="reference-citation">${esc(ref.authors)} (${esc(ref.year)}). <cite>${esc(ref.title)}</cite>. ${esc(ref.venue)}.</p>
+              <p class="reference-links"><a href="${esc(ref.url)}" target="_blank" rel="noopener noreferrer">${esc(ref.url)}</a>${
+          ref.fullTextUrl
+            ? ` <span aria-hidden="true">&middot;</span> <a href="${esc(ref.fullTextUrl)}" target="_blank" rel="noopener noreferrer">${esc(ui.openFullText)}</a>`
+            : ''
+        }</p>
+              <p class="reference-note">${esc(ref.note[code])}</p>
+            </li>`
+    )
+    .join('\n');
+
+  const referencesHtml = references.length
+    ? `        <section class="references-section" aria-labelledby="references-title">
+          <h2 class="section-heading" id="references-title">${esc(ui.referencesTitle)}</h2>
+          <ol class="references-list">
+${referenceItems}
+          </ol>
+        </section>`
+    : '';
+
   const head = headTags({
     locale,
     title,
@@ -562,7 +610,7 @@ ${summaryHtml}
         <div class="prose">
 ${article.body[code]}
         </div>
-
+${referencesHtml ? `\n${referencesHtml}\n` : ''}
         <section class="faq-section" aria-labelledby="faq-title">
           <h2 class="section-heading" id="faq-title">${esc(ui.faqTitle)}</h2>
           <div class="faq-list">
