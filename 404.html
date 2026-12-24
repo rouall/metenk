@@ -92,7 +92,7 @@
         <div class="code">404</div>
         <h1 data-i18n="pageTitle">Page Not Found</h1>
         <p data-i18n="notFoundBody">The page you are looking for doesn't exist or has been moved.</p>
-        <p class="redirect-note" id="redirect-note">Redirecting to the requested page ...</p>
+        <p class="redirect-note" id="redirect-note"></p>
         <div class="links">
             <a href="/" class="btn btn-primary" data-i18n="backHome">Back to Home</a>
             <a href="/vip-redeem-code.html" class="btn btn-ghost" data-i18n="vipRedeem">VIP Redeem Code</a>
@@ -102,49 +102,6 @@
     <footer class="i18n-footer">
         <span data-i18n-slot></span>
     </footer>
-
-    <script>
-        // Clean-URL redirect: /vip-redeem-code -> /vip-redeem-code.html
-        (function () {
-            var pages = [
-                'vip-redeem-code', 'about', 'sponsor', 'privacy-policy',
-                'clockmax', 'clock-privacy-policy', 'pickcolor-privacy-policy'
-            ];
-            var note = document.getElementById('redirect-note');
-            var segment = location.pathname.split('/').filter(Boolean).pop() || '';
-
-            if (!segment || segment.indexOf('.') !== -1 || pages.indexOf(segment) === -1) {
-                // Not a clean-URL redirect target: clear the placeholder note.
-                if (note) note.textContent = '';
-                return;
-            }
-
-            var FALLBACK = 'Redirecting to /{page}.html ...';
-
-            function renderNote() {
-                if (!note) return;
-                var tpl = (window.MetiI18n && window.MetiI18n.t)
-                    ? window.MetiI18n.t('redirectNote', FALLBACK)
-                    : FALLBACK;
-                note.textContent = String(tpl).replace('{page}', segment);
-            }
-
-            function redirect() {
-                renderNote();
-                location.replace('/' + segment + '.html');
-            }
-
-            // The i18n runtime boots on DOMContentLoaded; defer one tick so the
-            // note is already localized before the browser navigates away.
-            if (document.readyState === 'loading') {
-                document.addEventListener('DOMContentLoaded', function () {
-                    setTimeout(redirect, 0);
-                });
-            } else {
-                setTimeout(redirect, 0);
-            }
-        })();
-    </script>
 
     <script defer src="/assets/locales/404.js"></script>
     <script defer src="/assets/i18n.js"></script>
