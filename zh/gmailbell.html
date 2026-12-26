@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr" data-i18n-page="gmailbell" data-default-lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GmailBell – Gmail 新邮件实时提醒 | MeTenK</title>
+  <link rel="icon" type="image/png" href="/resource/gmailbell-icon.png">
+  <link rel="apple-touch-icon" href="/resource/gmailbell-icon.png">
+  <meta name="theme-color" content="#070a11">
+  <meta name="description" content="GmailBell 是一款极简的 Gmail 新邮件提醒扩展：不打开 Gmail 也能第一时间知道新邮件。本地检测，不需要密码，不上传邮件内容。" data-i18n-attr="content:metaDescription">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MeTenk">
+  <meta property="og:title" content="GmailBell – Gmail 新邮件实时提醒 | MeTenK">
+  <meta property="og:description" content="GmailBell 是一款极简的 Gmail 新邮件提醒扩展：不打开 Gmail 也能第一时间知道新邮件。本地检测，不需要密码，不上传邮件内容。">
+  <meta property="og:image" content="https://metenk.com/resource/gmailbell-og.png">
+  <meta property="og:image:alt" content="GmailBell — minimal Gmail new-mail alerts">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GmailBell – Gmail 新邮件实时提醒 | MeTenK">
+  <meta name="twitter:description" content="GmailBell 是一款极简的 Gmail 新邮件提醒扩展：不打开 Gmail 也能第一时间知道新邮件。本地检测，不需要密码，不上传邮件内容。">
+  <meta name="twitter:image" content="https://metenk.com/resource/gmailbell-og.png">
+  <meta name="twitter:image:alt" content="GmailBell — minimal Gmail new-mail alerts">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "GmailBell",
+  "alternateName": "GmailBell 极简 Gmail 新邮件提醒",
+  "applicationCategory": "BrowserApplication",
+  "operatingSystem": "Chrome, Firefox",
+  "url": "https://metenk.com/zh/gmailbell.html",
+  "description": "A minimal Gmail new-mail reminder extension that alerts you the moment new mail arrives without opening Gmail. Local detection, no password required, no email-content uploads.",
+  "featureList": [
+    "Real-time new-mail alerts without opening Gmail",
+    "Unread count badge and lightweight popup panel",
+    "Recent unread mail list with quick actions",
+    "Sound, do-not-disturb, category filters, and ignore-old-unread mode",
+    "21+ languages and light, dark, and night themes",
+    "Local-first privacy: no account, no password, no email-content uploads"
+  ],
+  "screenshot": [
+    "https://metenk.com/resource/gmailbell-preview-en-light.webp",
+    "https://metenk.com/resource/gmailbell-preview-en-dark.webp"
+  ],
+  "inLanguage": "zh-CN",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@id": "https://metenk.com/zh/#organization"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "MeTenk",
+      "item": "https://metenk.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "GmailBell",
+      "item": "https://metenk.com/gmailbell.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "GmailBell 免费吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "免费。安装和使用都不收费，没有账号、订阅或应用内购买。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "需要重新登录或输入 Gmail 密码吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不需要。GmailBell 复用浏览器里已经登录的 Gmail 会话，不会索要密码，也不会读取 Cookie 值。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "支持哪些浏览器？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "支持 Chrome（以及基于 Chromium 的浏览器）和 Firefox。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "GmailBell 会改动我的 Gmail 邮箱吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不会。GmailBell 只读取未读数字与最近邮件摘要，不会修改、删除邮件，也不会把邮件标记为已读。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "我的数据保存在哪里？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "设置与本地状态保存在你的浏览器存储中，设置项可能通过浏览器自带的同步功能同步。不会向我们的服务器发送任何数据。"
+      }
+    }
+  ]
+}
+  </script>
+
+  <link rel="stylesheet" href="/assets/gmailbell.css">
+  <link rel="stylesheet" href="/assets/i18n.css">
+  <!-- i18n:head:start -->
+  <link rel="canonical" href="https://metenk.com/zh/gmailbell.html">
+  <link rel="alternate" hreflang="en" href="https://metenk.com/gmailbell.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/gmailbell.html">
+  <link rel="alternate" hreflang="zh-TW" href="https://metenk.com/zh-tw/gmailbell.html">
+  <link rel="alternate" hreflang="es" href="https://metenk.com/es/gmailbell.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://metenk.com/pt-br/gmailbell.html">
+  <link rel="alternate" hreflang="ja" href="https://metenk.com/ja/gmailbell.html">
+  <link rel="alternate" hreflang="x-default" href="https://metenk.com/gmailbell.html">
+  <meta property="og:url" content="https://metenk.com/zh/gmailbell.html">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_TW">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <!-- i18n:head:end -->
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/zh/">
+        <img src="/resource/icon128.png" alt="" width="26" height="26">
+        <span>MeTenk</span>
+        <span class="brand-tag">GmailBell</span>
+      </a>
+      <a class="topbar-link" href="/zh/" data-i18n="navBack">← 返回 MeTenK</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="eyebrow">GmailBell · 极简 Gmail 提醒</p>
+          <h1 class="hero-title" id="heroTitle" data-i18n-html="heroTitleHtml"><span class="title-line">GmailBell</span><span class="title-line gradient-text">Gmail 新邮件实时提醒</span></h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">不打开 Gmail，新邮件也立刻知道。</p>
+          <p class="hero-tagline" data-i18n="heroTagline">极简 Gmail 新邮件实时提醒，不错过任何新邮件。</p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary js-store-btn is-coming-soon" data-store="chrome" href="#" aria-disabled="true" data-i18n="ctaComingSoon">即将上架</a>
+            <a class="btn btn-ghost" href="#features" data-i18n="ctaLearn">查看功能</a>
+          </div>
+
+          <p class="trust-row">
+            <span data-i18n="trustLocal">本地检测</span>
+            <span class="dot" aria-hidden="true">·</span>
+            <span data-i18n="trustPrivate">不需要密码</span>
+            <span class="dot" aria-hidden="true">·</span>
+            <span data-i18n="trustNoUpload">不上传邮件内容</span>
+          </p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-glow" aria-hidden="true"></div>
+          <div class="preview-shell">
+            <img src="/resource/gmailbell-preview-zh-light.webp" width="736" height="978" alt="GmailBell 弹窗：未读数字与最近未读列表" data-i18n-attr="src:previewLightSrc,alt:heroPreviewAlt" fetchpriority="high" decoding="async">
+          </div>
+          <div class="hero-badge">
+            <img src="/resource/gmailbell-icon.png" alt="" width="34" height="34">
+            <div>
+              <strong>GmailBell</strong>
+              <span data-i18n="heroBadgeText">新邮件，立刻知道</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="preview" aria-labelledby="showcaseTitle">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="showcaseTitle" data-i18n="showcaseTitle">一眼就明白，没有多余干扰</h2>
+          <p class="section-sub" data-i18n="showcaseSubtitle">未读数字、最近未读与快捷开关，都收在一个轻量面板里。</p>
+        </div>
+        <div class="preview-grid">
+          <figure class="preview-card">
+            <div class="preview-shell">
+              <img src="/resource/gmailbell-preview-zh-light.webp" width="736" height="978" alt="GmailBell 浅色主题弹窗" data-i18n-attr="src:previewLightSrc,alt:previewLightAlt" loading="lazy" decoding="async">
+            </div>
+            <figcaption data-i18n="previewLightLabel">浅色主题</figcaption>
+          </figure>
+          <figure class="preview-card preview-card--dark">
+            <div class="preview-shell">
+              <img src="/resource/gmailbell-preview-zh-dark.webp" width="736" height="978" alt="GmailBell 深色主题弹窗" data-i18n-attr="src:previewDarkSrc,alt:previewDarkAlt" loading="lazy" decoding="async">
+            </div>
+            <figcaption data-i18n="previewDarkLabel">深色主题</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="featuresTitle">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="featuresTitle" data-i18n="featuresTitle">极简、快速、安静可靠</h2>
+          <p class="section-sub" data-i18n="featuresSubtitle">新邮件来了，你需要的都在；不需要的，一个都没有。</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 16v-5a6 6 0 1 0-12 0v5l-1.6 2.4h15.2L18 16z"/><path d="M10 20.2a2.2 2.2 0 0 0 4 0"/></svg>
+            </span>
+            <div>
+              <h3 class="feature-title" data-i18n="featureRealtimeTitle">新邮件实时提醒</h3>
+              <p class="feature-desc" data-i18n="featureRealtimeDesc">按你设定的频率在后台检查 Gmail 收件箱，新邮件几秒内就能知道，不用刷新，也不用一直打开 Gmail。</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M7 13h6"/><path d="M7 16.5h4"/></svg>
+            </span>
+            <div>
+              <h3 class="feature-title" data-i18n="featurePopupTitle">轻量弹窗面板</h3>
+              <p class="feature-desc" data-i18n="featurePopupDesc">点击工具栏图标即可查看未读数字、最近未读邮件，以及声音与免打扰快捷开关。</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h3l5 4V5L7 9H4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+            </span>
+            <div>
+              <h3 class="feature-title" data-i18n="featureNotifyTitle">提醒方式由你决定</h3>
+              <p class="feature-desc" data-i18n="featureNotifyDesc">弹窗、新标签页或直接打开 Gmail，还支持桌面通知、铃声与轻微抖动提醒。</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+            </span>
+            <div>
+              <h3 class="feature-title" data-i18n="featureFocusTitle">安静，是设计的一部分</h3>
+              <p class="feature-desc" data-i18n="featureFocusDesc">可忽略旧未读、按分类筛选，或开启免打扰时段，只让真正重要的事情打扰你。</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5.5c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3z"/><path d="M9.2 12.2l2 2 3.6-3.8"/></svg>
+            </span>
+            <div>
+              <h3 class="feature-title" data-i18n="featurePrivacyTitle">隐私写进架构</h3>
+              <p class="feature-desc" data-i18n="featurePrivacyDesc">邮件检测在你的浏览器本地完成。不需要账号、不需要密码、无统计上报，邮件内容不会离开你的设备。</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/></svg>
+            </span>
+            <div>
+              <h3 class="feature-title" data-i18n="featureThemeTitle">20+ 种语言，3 种主题</h3>
+              <p class="feature-desc" data-i18n="featureThemeDesc">浅色、深色与夜间主题，界面现代简洁，可跟随浏览器语言或手动切换。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="howTitle">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="howTitle" data-i18n="howTitle">几秒钟，就能开始</h2>
+          <p class="section-sub" data-i18n="howSubtitle">一键安装，无需配置。</p>
+        </div>
+        <div class="how-grid">
+          <article class="how-card">
+            <span class="how-index">01</span>
+            <h3 class="how-title" data-i18n="how1Title">安装 GmailBell</h3>
+            <p class="how-desc" data-i18n="how1Desc">添加到 Chrome 或 Firefox 即可使用，默认每 30 秒检查一次，装上就生效。</p>
+          </article>
+          <article class="how-card">
+            <span class="how-index">02</span>
+            <h3 class="how-title" data-i18n="how2Title">保持 Gmail 已登录</h3>
+            <p class="how-desc" data-i18n="how2Desc">GmailBell 复用浏览器里已有的 Gmail 会话，无需再次登录，也绝不会索要密码。</p>
+          </article>
+          <article class="how-card">
+            <span class="how-index">03</span>
+            <h3 class="how-title" data-i18n="how3Title">新邮件来了立刻知道</h3>
+            <p class="how-desc" data-i18n="how3Desc">角标数字、最近未读列表与即时提醒，全都不需要打开 Gmail。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="privacy" aria-labelledby="privacyTitle">
+      <div class="container">
+        <div class="privacy-card">
+          <div>
+            <p class="privacy-kicker" data-i18n="privacyKicker">安全可靠</p>
+            <h2 class="privacy-title" id="privacyTitle" data-i18n="privacyTitle">你的收件箱，只属于你</h2>
+            <p class="privacy-desc" data-i18n="privacyDesc">GmailBell 在本机完成邮件检测，绝不上传邮件内容；不读取 Cookie 值，也不保存邮件正文。</p>
+            <ul class="privacy-points">
+              <li data-i18n="privacyPoint1">不需要密码</li>
+              <li data-i18n="privacyPoint2">本地检测邮件</li>
+              <li data-i18n="privacyPoint3">不上传邮件内容</li>
+            </ul>
+            <a class="text-link" href="/zh/gmailbell-privacy-policy.html" data-i18n="privacyLink">查看隐私政策 →</a>
+          </div>
+          <div class="privacy-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 72" fill="none">
+              <path d="M32 4.5L54 13.2V29C54 43.3 45.2 54.1 32 60.1C18.8 54.1 10 43.3 10 29V13.2L32 4.5Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="2"/>
+              <path d="M32 10.8L48.6 17.5V29C48.6 40.2 42.2 48.7 32 53.9C21.8 48.7 15.4 40.2 15.4 29V17.5L32 10.8Z" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.4"/>
+              <path d="M21.5 34.4L28.7 41.6L43.2 26.6" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faqTitle">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="faqTitle" data-i18n="faqTitle">常见问题</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary data-i18n="faq1Q">GmailBell 免费吗？</summary>
+            <p class="faq-answer" data-i18n="faq1A">免费。安装和使用都不收费，没有账号、订阅或应用内购买。</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq2Q">需要重新登录或输入 Gmail 密码吗？</summary>
+            <p class="faq-answer" data-i18n="faq2A">不需要。GmailBell 复用浏览器里已经登录的 Gmail 会话，不会索要密码，也不会读取 Cookie 值。</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq3Q">支持哪些浏览器？</summary>
+            <p class="faq-answer" data-i18n="faq3A">支持 Chrome（以及基于 Chromium 的浏览器）和 Firefox。</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq4Q">GmailBell 会改动我的 Gmail 邮箱吗？</summary>
+            <p class="faq-answer" data-i18n="faq4A">不会。GmailBell 只读取未读数字与最近邮件摘要，不会修改、删除邮件，也不会把邮件标记为已读。</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq5Q">我的数据保存在哪里？</summary>
+            <p class="faq-answer" data-i18n="faq5A">设置与本地状态保存在你的浏览器存储中，设置项可能通过浏览器自带的同步功能同步。不会向我们的服务器发送任何数据。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="ctaBandTitle">
+      <div class="container">
+        <div class="cta-band">
+          <h2 class="cta-band-title" id="ctaBandTitle" data-i18n="ctaBandTitle">给你的 Gmail 邮箱装一个通知铃铛</h2>
+          <p class="cta-band-desc" data-i18n="ctaBandDesc">极简 Gmail 新邮件实时提醒，不错过任何新邮件。</p>
+          <a class="btn btn-primary js-store-btn is-coming-soon" data-store="chrome" href="#" aria-disabled="true" data-i18n="ctaBandBtn">即将上架</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="/zh/" data-i18n="footerHome">首页</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="/zh/gmailbell-privacy-policy.html" data-i18n="footerPrivacy">隐私政策</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <span data-i18n="footerProduct">GmailBell</span>
+      </div>
+      <div class="i18n-lang-row" data-i18n-slot></div>
+      <p class="footer-disclaimer" data-i18n="footerDisclaimer">GmailBell 是独立的第三方扩展，与 Google 没有关联，也未获 Google 认可或背书。Gmail 是 Google LLC 的商标。</p>
+      <p class="footer-copy" data-i18n="footerCopyright">© 2026 MeTenK</p>
+    </div>
+  </footer>
+
+  <script defer src="/assets/locales/gmailbell.js"></script>
+  <script defer src="/assets/i18n.js"></script>
+  <script defer src="/assets/gmailbell.js"></script>
+</body>
+</html>

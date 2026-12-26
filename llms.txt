@@ -12,6 +12,7 @@ The site is available in English, Simplified Chinese (简体中文), Traditional
 
 - [MeTenk - Task Timer](https://metenk.com/): Free browser extension for Chrome, Edge, and Firefox. Pomodoro timer, to-do list, focus statistics, focus reminders, and side panel support. Local-first privacy.
 - [Clock Max](https://metenk.com/clockmax.html): Reminder-first Chrome extension (提醒神器). One-time, daily, weekly, weekday/weekend, monthly (a chosen date or the last day), yearly, and custom reminders at any time of day, plus a world clock, countdown timers and stopwatch, and a built-in to-do list. Free, no account, all data stored locally on the device.
+- [GmailBell](https://metenk.com/gmailbell.html): Minimal Gmail new-mail reminder extension for Chrome and Firefox. Unread count badge, recent unread list, real-time alerts, sound and do-not-disturb controls — without opening Gmail. Local detection, no password needed, no email-content uploads.
 
 ## Pages
 
@@ -20,6 +21,7 @@ The site is available in English, Simplified Chinese (简体中文), Traditional
 - [Free VIP Redeem Codes](https://metenk.com/vip-redeem-code.html): Limited-time giveaway. Redeem codes unlock all VIP features, including future updates, cloud storage, and multi-platform support.
 - [Privacy Policy](https://metenk.com/privacy-policy.html): How the MeTenk extension collects, uses, and protects data.
 - [Clock Max Privacy Policy](https://metenk.com/clock-privacy-policy.html): Privacy policy for Clock Max.
+- [GmailBell Privacy Policy](https://metenk.com/gmailbell-privacy-policy.html): Privacy policy for GmailBell.
 - [ColorPick Pro Privacy Policy](https://metenk.com/pickcolor-privacy-policy.html): Privacy policy for ColorPick Pro.
 
 ## Articles

@@ -57,6 +57,8 @@ window.METENK_I18N = {
 
     linkVip: 'VIP Redeem Code',
     linkClockMax: 'Clock Max',
+    linkGmailBell: 'GmailBell',
+    gmailbellEntry: 'GmailBell — Real-Time Gmail Alerts',
     linkPrivacy: 'Privacy Policy',
     linkAbout: 'About',
     linkArticles: 'Articles',
@@ -117,6 +119,8 @@ window.METENK_I18N = {
 
     linkVip: 'VIP 兑换码',
     linkClockMax: 'Clock Max',
+    linkGmailBell: 'GmailBell',
+    gmailbellEntry: 'GmailBell — Gmail 新邮件实时提醒',
     linkPrivacy: '隐私政策',
     linkAbout: '关于我们',
     linkArticles: '文章',
@@ -177,6 +181,8 @@ window.METENK_I18N = {
 
     linkVip: 'Código VIP',
     linkClockMax: 'Clock Max',
+    linkGmailBell: 'GmailBell',
+    gmailbellEntry: 'GmailBell — Alertas de Gmail en tiempo real',
     linkPrivacy: 'Política de privacidad',
     linkAbout: 'Acerca de',
     linkArticles: 'Artículos',
@@ -237,6 +243,8 @@ window.METENK_I18N = {
 
     linkVip: 'Código VIP',
     linkClockMax: 'Clock Max',
+    linkGmailBell: 'GmailBell',
+    gmailbellEntry: 'GmailBell — Alertas de Gmail em tempo real',
     linkPrivacy: 'Política de privacidade',
     linkAbout: 'Sobre',
     linkArticles: 'Artigos',
@@ -297,6 +305,8 @@ window.METENK_I18N = {
 
     linkVip: 'VIP コード',
     linkClockMax: 'Clock Max',
+    linkGmailBell: 'GmailBell',
+    gmailbellEntry: 'GmailBell — Gmail 新着メールリアルタイム通知',
     linkPrivacy: 'プライバシーポリシー',
     linkAbout: '私たちについて',
     linkArticles: '記事',
@@ -357,6 +367,8 @@ window.METENK_I18N = {
 
     linkVip: 'VIP 兌換碼',
     linkClockMax: 'Clock Max',
+    linkGmailBell: 'GmailBell',
+    gmailbellEntry: 'GmailBell — Gmail 新郵件即時提醒',
     linkPrivacy: '隱私權政策',
     linkAbout: '關於我們',
     linkArticles: '文章',

@@ -608,6 +608,9 @@
     }
 
     .clockmax-wrapper {
+      --clockmax-rest-offset: 420px;
+      --clockmax-walk-duration: 1.6s;
+      --clockmax-enter-x: clamp(64px, calc(50vw - var(--clockmax-rest-offset) - 44px), 440px);
       position: absolute;
       left: calc(50% + 60px + 360px);
       bottom: 0;
@@ -621,22 +624,23 @@
     .clockmax-icon {
       width: 80px;
       height: 80px;
+      transform: scale(1);
       filter: drop-shadow(0 8px 20px rgba(67, 97, 238, 0.3));
-      transition: transform 0.3s ease, filter 0.3s ease;
-      animation: animalWalk 6s ease-in-out forwards, animalIdle 2.5s ease-in-out infinite 6s;
-      transform-style: preserve-3d;
-      perspective: 1000px;
+      transition: transform 0.25s ease, filter 0.25s ease;
     }
 
-    .clockmax-wrapper:hover .clockmax-icon {
+    .clockmax-wrapper:hover .clockmax-icon,
+    .clockmax-wrapper:focus-visible .clockmax-icon {
       transform: scale(1.1);
       filter: drop-shadow(0 12px 30px rgba(67, 97, 238, 0.5));
     }
 
     .clockmax-icon img {
+      display: block;
       width: 100%;
       height: 100%;
       object-fit: contain;
+      transform-origin: 50% 95%;
     }
 
     .clockmax-label {
@@ -645,9 +649,8 @@
       font-weight: 600;
       color: rgba(255, 255, 255, 0.9);
       text-shadow: 0 2px 10px rgba(67, 97, 238, 0.5);
-      opacity: 0;
-      transform: translateY(-10px);
-      animation: labelFadeIn 0.8s ease-out forwards 6s;
+      opacity: 1;
+      transform: translateY(0);
       white-space: nowrap;
       letter-spacing: 1px;
       background: linear-gradient(135deg, #ffffff 0%, #a8b2d1 100%);
@@ -656,15 +659,52 @@
       background-clip: text;
     }
 
-    @keyframes labelFadeIn {
-      0% {
-        opacity: 0;
-        transform: translateY(-10px);
-      }
-      100% {
-        opacity: 1;
-        transform: translateY(0);
-      }
+    .gmailbell-wrapper {
+      --gmailbell-rest-offset: 420px;
+      --gmailbell-enter-x: clamp(64px, calc(50vw - var(--gmailbell-rest-offset) - 44px), 440px);
+      position: absolute;
+      right: calc(50% + 60px + 360px);
+      bottom: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .gmailbell-icon {
+      width: 80px;
+      height: 80px;
+      transform-origin: 50% 90%;
+      filter: drop-shadow(0 8px 22px rgba(59, 130, 246, 0.38));
+    }
+
+    .gmailbell-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: transform 0.3s ease, filter 0.3s ease;
+    }
+
+    .gmailbell-wrapper:hover .gmailbell-icon img {
+      transform: scale(1.1);
+      filter: drop-shadow(0 12px 30px rgba(59, 130, 246, 0.55));
+    }
+
+    .gmailbell-label {
+      margin-top: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.9);
+      text-shadow: 0 2px 10px rgba(59, 130, 246, 0.5);
+      opacity: 1;
+      transform: translateY(0);
+      white-space: nowrap;
+      letter-spacing: 1px;
+      background: linear-gradient(135deg, #ffffff 0%, #a8b2d1 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
     }
 
     @keyframes float {
@@ -672,109 +712,163 @@
       50% { transform: translateY(-20px); }
     }
 
-    @keyframes animalWalk {
+    /* Horizontal travel and body gait live on separate elements so hover scaling never fights the walk. */
+    @keyframes clockmaxEnter {
       0% {
-        transform: translateX(100vw) rotateY(-30deg) rotateZ(0deg) scale(0.8, 0.8);
-        opacity: 0;
-        filter: drop-shadow(20px 20px 30px rgba(0, 0, 0, 0.5));
+        transform: translateX(var(--clockmax-enter-x));
       }
-      5% {
-        opacity: 1;
+      25% {
+        transform: translateX(calc(var(--clockmax-enter-x) * 0.7143));
       }
-      8% {
-        transform: translateX(88vw) rotateY(20deg) rotateZ(-35deg) rotateX(15deg) scale(0.85, 1.15) skewX(-10deg);
-        filter: drop-shadow(15px 25px 25px rgba(0, 0, 0, 0.4));
+      50% {
+        transform: translateX(calc(var(--clockmax-enter-x) * 0.4286));
       }
-      16% {
-        transform: translateX(76vw) rotateY(-25deg) rotateZ(30deg) rotateX(-10deg) scale(1.1, 0.9) skewX(8deg);
-        filter: drop-shadow(10px 20px 20px rgba(0, 0, 0, 0.35));
+      75% {
+        transform: translateX(calc(var(--clockmax-enter-x) * 0.1429));
       }
-      24% {
-        transform: translateX(64vw) rotateY(15deg) rotateZ(-40deg) rotateX(20deg) scale(0.9, 1.1) skewX(-12deg);
-        filter: drop-shadow(12px 22px 22px rgba(0, 0, 0, 0.38));
+      81% {
+        transform: translateX(calc(var(--clockmax-enter-x) * 0.0825));
       }
-      32% {
-        transform: translateX(52vw) rotateY(-20deg) rotateZ(35deg) rotateX(-15deg) scale(1.05, 0.95) skewX(10deg);
-        filter: drop-shadow(8px 18px 18px rgba(0, 0, 0, 0.3));
+      89% {
+        transform: translateX(calc(var(--clockmax-enter-x) * 0.0277));
       }
-      40% {
-        transform: translateX(40vw) rotateY(25deg) rotateZ(-45deg) rotateX(25deg) scale(0.88, 1.12) skewX(-8deg);
-        filter: drop-shadow(10px 20px 20px rgba(0, 0, 0, 0.35));
-      }
-      48% {
-        transform: translateX(30vw) rotateY(-15deg) rotateZ(38deg) rotateX(-12deg) scale(1.08, 0.92) skewX(12deg);
-        filter: drop-shadow(6px 16px 16px rgba(0, 0, 0, 0.28));
-      }
-      56% {
-        transform: translateX(22vw) rotateY(20deg) rotateZ(-42deg) rotateX(18deg) scale(0.92, 1.08) skewX(-10deg);
-        filter: drop-shadow(8px 18px 18px rgba(0, 0, 0, 0.32));
-      }
-      64% {
-        transform: translateX(15vw) rotateY(-10deg) rotateZ(32deg) rotateX(-8deg) scale(1.03, 0.97) skewX(6deg);
-        filter: drop-shadow(5px 14px 14px rgba(0, 0, 0, 0.25));
-      }
-      72% {
-        transform: translateX(10vw) rotateY(15deg) rotateZ(-28deg) rotateX(12deg) scale(0.95, 1.05) skewX(-8deg);
-        filter: drop-shadow(6px 15px 15px rgba(0, 0, 0, 0.28));
-      }
-      80% {
-        transform: translateX(6vw) rotateY(-8deg) rotateZ(18deg) rotateX(-5deg) scale(1.02, 0.98) skewX(4deg);
-        filter: drop-shadow(4px 12px 12px rgba(0, 0, 0, 0.22));
-      }
-      88% {
-        transform: translateX(2vw) rotateY(5deg) rotateZ(-10deg) rotateX(8deg) scale(0.98, 1.02) skewX(-3deg);
-        filter: drop-shadow(3px 10px 10px rgba(0, 0, 0, 0.2));
-      }
-      95% {
-        transform: translateX(0.5vw) rotateY(-3deg) rotateZ(5deg) rotateX(-3deg) scale(1.01, 0.99);
-        filter: drop-shadow(2px 8px 8px rgba(0, 0, 0, 0.18));
+      96% {
+        transform: translateX(calc(var(--clockmax-enter-x) * 0.0037));
       }
       100% {
-        transform: translateX(0) rotateY(0deg) rotateZ(0deg) rotateX(0deg) scale(1, 1);
-        filter: drop-shadow(0 8px 20px rgba(67, 97, 238, 0.3));
+        transform: translateX(0);
       }
     }
 
-    @keyframes animalIdle {
-      0%, 100% {
-        transform: translateY(0) rotateY(0deg) rotateZ(0deg) rotateX(0deg) scale(1, 1);
-        filter: drop-shadow(0 8px 20px rgba(67, 97, 238, 0.3));
+    /* Contact -> down -> passing -> up, pivoted on the feet for an expressive bipedal waddle. */
+    @keyframes clockmaxGait {
+      0%, 50% {
+        transform: translate3d(-2px, 0, 0) rotate(-8deg) scale(1.03, 0.97);
       }
-      10% {
-        transform: translateY(-15px) rotateY(15deg) rotateZ(-20deg) rotateX(20deg) scale(1.1, 0.9) skewX(-8deg);
-        filter: drop-shadow(5px 20px 25px rgba(67, 97, 238, 0.4));
+      6.25%, 56.25% {
+        transform: translate3d(-2.5px, -1px, 0) rotate(-9deg) scale(1.045, 0.955);
       }
-      20% {
-        transform: translateY(0) rotateY(-10deg) rotateZ(0deg) rotateX(-10deg) scale(0.9, 1.1) skewX(5deg);
-        filter: drop-shadow(-3px 15px 20px rgba(67, 97, 238, 0.35));
+      12.5%, 62.5% {
+        transform: translate3d(-1px, -3px, 0) rotate(-4deg) scale(0.985, 1.02);
       }
-      30% {
-        transform: translateY(-12px) rotateY(20deg) rotateZ(15deg) rotateX(15deg) scale(1.05, 0.95) skewX(10deg);
-        filter: drop-shadow(8px 18px 22px rgba(67, 97, 238, 0.38));
+      18.75%, 68.75% {
+        transform: translate3d(0.5px, -4px, 0) rotate(2deg) scale(0.975, 1.025);
       }
-      40% {
-        transform: translateY(0) rotateY(-15deg) rotateZ(0deg) rotateX(-8deg) scale(0.95, 1.05) skewX(-5deg);
-        filter: drop-shadow(-5px 12px 18px rgba(67, 97, 238, 0.32));
+      25% {
+        transform: translate3d(2px, 0, 0) rotate(8deg) scale(1.03, 0.97);
+      }
+      31.25% {
+        transform: translate3d(2.5px, -1px, 0) rotate(9deg) scale(1.045, 0.955);
+      }
+      37.5% {
+        transform: translate3d(1px, -3px, 0) rotate(4deg) scale(0.985, 1.02);
+      }
+      43.75% {
+        transform: translate3d(-0.5px, -4px, 0) rotate(-2deg) scale(0.975, 1.025);
+      }
+      75% {
+        transform: translate3d(2px, 0, 0) rotate(8deg) scale(1.03, 0.97);
+      }
+      81% {
+        transform: translate3d(2px, -1px, 0) rotate(9deg) scale(1.045, 0.955);
+      }
+      87.5% {
+        transform: translate3d(1px, -2.5px, 0) rotate(4deg) scale(0.985, 1.02);
+      }
+      93.75% {
+        transform: translate3d(-0.5px, -1px, 0) rotate(-3deg) scale(0.99, 1.01);
+      }
+      100% {
+        transform: translate3d(0, 0, 0) rotate(0deg) scale(1, 1);
+      }
+    }
+
+    /* GmailBell mirrors Clock Max: it walks in from the left while Clock Max walks in from the right. */
+    @keyframes gmailbellEnter {
+      0% {
+        transform: translateX(calc(var(--gmailbell-enter-x) * -1));
+      }
+      25% {
+        transform: translateX(calc(var(--gmailbell-enter-x) * -0.7143));
       }
       50% {
-        transform: translateY(-8px) rotateY(10deg) rotateZ(-10deg) rotateX(12deg) scale(1.03, 0.97) skewX(6deg);
-        filter: drop-shadow(4px 15px 20px rgba(67, 97, 238, 0.35));
+        transform: translateX(calc(var(--gmailbell-enter-x) * -0.4286));
       }
-      60% {
-        transform: translateY(0) rotateY(0deg) rotateZ(0deg) rotateX(0deg) scale(1, 1);
-        filter: drop-shadow(0 8px 20px rgba(67, 97, 238, 0.3));
+      75% {
+        transform: translateX(calc(var(--gmailbell-enter-x) * -0.1429));
       }
-      70% {
-        transform: translateY(-5px) rotateY(-8deg) rotateZ(8deg) rotateX(8deg) scale(1.02, 0.98) skewX(-4deg);
-        filter: drop-shadow(-3px 12px 16px rgba(67, 97, 238, 0.32));
+      81% {
+        transform: translateX(calc(var(--gmailbell-enter-x) * -0.0825));
       }
-      80% {
-        transform: translateY(0) rotateY(5deg) rotateZ(0deg) rotateX(-5deg) scale(0.98, 1.02);
-        filter: drop-shadow(2px 10px 14px rgba(67, 97, 238, 0.28));
+      89% {
+        transform: translateX(calc(var(--gmailbell-enter-x) * -0.0277));
       }
-      90% {
-        transform: translateY(-3px) rotateY(-3deg) rotateZ(-5deg) rotateX(5deg) scale(1.01, 0.99);
-        filter: drop-shadow(-2px 8px 12px rgba(67, 97, 238, 0.25));
+      96% {
+        transform: translateX(calc(var(--gmailbell-enter-x) * -0.0037));
+      }
+      100% {
+        transform: translateX(0);
+      }
+    }
+
+    /* The bell swings from side to side as it walks in, then settles at its spot. */
+    @keyframes gmailbellWalk {
+      0%, 50% {
+        transform: translate3d(-2px, 0, 0) rotate(-9deg) scale(1.03, 0.97);
+      }
+      6.25%, 56.25% {
+        transform: translate3d(-2.5px, -1px, 0) rotate(-10deg) scale(1.04, 0.96);
+      }
+      12.5%, 62.5% {
+        transform: translate3d(-1px, -4px, 0) rotate(-4deg) scale(0.985, 1.02);
+      }
+      18.75%, 68.75% {
+        transform: translate3d(0.5px, -5px, 0) rotate(2deg) scale(0.975, 1.025);
+      }
+      25% {
+        transform: translate3d(2px, 0, 0) rotate(9deg) scale(1.03, 0.97);
+      }
+      31.25% {
+        transform: translate3d(2.5px, -1px, 0) rotate(10deg) scale(1.04, 0.96);
+      }
+      37.5% {
+        transform: translate3d(1px, -4px, 0) rotate(4deg) scale(0.985, 1.02);
+      }
+      43.75% {
+        transform: translate3d(-0.5px, -5px, 0) rotate(-2deg) scale(0.975, 1.025);
+      }
+      75% {
+        transform: translate3d(2px, 0, 0) rotate(9deg) scale(1.03, 0.97);
+      }
+      81% {
+        transform: translate3d(2px, -1px, 0) rotate(10deg) scale(1.04, 0.96);
+      }
+      87.5% {
+        transform: translate3d(1px, -3px, 0) rotate(4deg) scale(0.985, 1.02);
+      }
+      93.75% {
+        transform: translate3d(-0.5px, -1.5px, 0) rotate(-3deg) scale(0.99, 1.01);
+      }
+      100% {
+        transform: translate3d(0, 0, 0) rotate(0deg) scale(1, 1);
+      }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .clockmax-wrapper {
+        animation: clockmaxEnter 1.6s linear both;
+      }
+
+      .clockmax-icon img {
+        animation: clockmaxGait 1.6s ease-in-out both;
+      }
+
+      .gmailbell-wrapper {
+        animation: gmailbellEnter 1.6s linear both;
+      }
+
+      .gmailbell-icon {
+        animation: gmailbellWalk 1.6s ease-in-out both;
       }
     }
 
@@ -1768,6 +1862,18 @@
       }
     }
 
+    @media (max-width: 1100px) {
+      .clockmax-wrapper {
+        left: calc(50% + 240px);
+        --clockmax-rest-offset: 240px;
+      }
+
+      .gmailbell-wrapper {
+        right: calc(50% + 240px);
+        --gmailbell-rest-offset: 240px;
+      }
+    }
+
     @media (max-width: 768px) {
       .hero-decoration {
         display: none;
@@ -1790,7 +1896,8 @@
       }
 
       .logo-container {
-        gap: 0;
+        gap: 16px;
+        flex-wrap: wrap;
       }
 
       .logo {
@@ -1798,16 +1905,28 @@
         height: 90px;
       }
 
-      .clockmax-wrapper {
-        left: calc(50% + 45px + 120px);
+      .clockmax-wrapper,
+      .gmailbell-wrapper {
+        position: static;
       }
 
-      .clockmax-icon {
+      .clockmax-wrapper {
+        --clockmax-enter-x: calc(50vw - 52px);
+      }
+
+      .gmailbell-wrapper {
+        order: -1;
+        --gmailbell-enter-x: calc(50vw - 58px);
+      }
+
+      .clockmax-icon,
+      .gmailbell-icon {
         width: 60px;
         height: 60px;
       }
 
-      .clockmax-label {
+      .clockmax-label,
+      .gmailbell-label {
         font-size: 12px;
         margin-top: 8px;
       }

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-i18n-page="gmailbell" data-default-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GmailBell – Gmail New Mail Alerts | MeTenK</title>
+  <link rel="icon" type="image/png" href="./resource/gmailbell-icon.png">
+  <link rel="apple-touch-icon" href="./resource/gmailbell-icon.png">
+  <meta name="theme-color" content="#070a11">
+  <meta name="description" content="GmailBell is a minimal Gmail new-mail reminder: get instant alerts without opening Gmail. Local detection, no password needed, no email-content uploads." data-i18n-attr="content:metaDescription">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MeTenk">
+  <meta property="og:title" content="GmailBell – Gmail New Mail Alerts | MeTenK">
+  <meta property="og:description" content="GmailBell is a minimal Gmail new-mail reminder: get instant alerts without opening Gmail. Local detection, no password needed, no email-content uploads.">
+  <meta property="og:image" content="https://metenk.com/resource/gmailbell-og.png">
+  <meta property="og:image:alt" content="GmailBell — minimal Gmail new-mail alerts">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GmailBell – Gmail New Mail Alerts | MeTenK">
+  <meta name="twitter:description" content="GmailBell is a minimal Gmail new-mail reminder: get instant alerts without opening Gmail. Local detection, no password needed, no email-content uploads.">
+  <meta name="twitter:image" content="https://metenk.com/resource/gmailbell-og.png">
+  <meta name="twitter:image:alt" content="GmailBell — minimal Gmail new-mail alerts">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "GmailBell",
+  "alternateName": "GmailBell 极简 Gmail 新邮件提醒",
+  "applicationCategory": "BrowserApplication",
+  "operatingSystem": "Chrome, Firefox",
+  "url": "https://metenk.com/gmailbell.html",
+  "description": "A minimal Gmail new-mail reminder extension that alerts you the moment new mail arrives without opening Gmail. Local detection, no password required, no email-content uploads.",
+  "featureList": [
+    "Real-time new-mail alerts without opening Gmail",
+    "Unread count badge and lightweight popup panel",
+    "Recent unread mail list with quick actions",
+    "Sound, do-not-disturb, category filters, and ignore-old-unread mode",
+    "21+ languages and light, dark, and night themes",
+    "Local-first privacy: no account, no password, no email-content uploads"
+  ],
+  "screenshot": [
+    "https://metenk.com/resource/gmailbell-preview-en-light.webp",
+    "https://metenk.com/resource/gmailbell-preview-en-dark.webp"
+  ],
+  "inLanguage": "en",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@id": "https://metenk.com/#organization"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "MeTenk",
+      "item": "https://metenk.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "GmailBell",
+      "item": "https://metenk.com/gmailbell.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is GmailBell free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. GmailBell is free to install and use. There is no account, subscription, or in-app purchase."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to sign in again or enter my password?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. GmailBell reuses the Gmail session already open in your browser. It never asks for your password or reads cookie values."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which browsers are supported?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "GmailBell is available for Chrome (and Chromium-based browsers) and Firefox."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does GmailBell change my Gmail mailbox?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. GmailBell only reads unread counts and recent mail summaries. It never modifies, deletes, or marks messages as read."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is my data stored?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Settings and local state stay in your browser storage. Settings may sync through your browser’s own sync feature. No data is sent to our servers."
+      }
+    }
+  ]
+}
+  </script>
+
+  <link rel="stylesheet" href="assets/gmailbell.css">
+  <link rel="stylesheet" href="assets/i18n.css">
+  <!-- i18n:head:start -->
+  <link rel="canonical" href="https://metenk.com/gmailbell.html">
+  <link rel="alternate" hreflang="en" href="https://metenk.com/gmailbell.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/gmailbell.html">
+  <link rel="alternate" hreflang="zh-TW" href="https://metenk.com/zh-tw/gmailbell.html">
+  <link rel="alternate" hreflang="es" href="https://metenk.com/es/gmailbell.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://metenk.com/pt-br/gmailbell.html">
+  <link rel="alternate" hreflang="ja" href="https://metenk.com/ja/gmailbell.html">
+  <link rel="alternate" hreflang="x-default" href="https://metenk.com/gmailbell.html">
+  <meta property="og:url" content="https://metenk.com/gmailbell.html">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="zh_TW">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <!-- i18n:head:end -->
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">
+        <img src="resource/icon128.png" alt="" width="26" height="26">
+        <span>MeTenk</span>
+        <span class="brand-tag">GmailBell</span>
+      </a>
+      <a class="topbar-link" href="/" data-i18n="navBack">← Back to MeTenK</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="eyebrow">GmailBell · Minimal Gmail alerts</p>
+          <h1 class="hero-title" id="heroTitle" data-i18n-html="heroTitleHtml"><span class="title-line">GmailBell</span><span class="title-line gradient-text">Gmail new-mail alerts, real fast</span></h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">Know the moment new mail arrives — without keeping Gmail open.</p>
+          <p class="hero-tagline" data-i18n="heroTagline">Minimal Gmail new-mail alerts: never miss new mail.</p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary js-store-btn is-coming-soon" data-store="chrome" href="#" aria-disabled="true" data-i18n="ctaComingSoon">Coming soon</a>
+            <a class="btn btn-ghost" href="#features" data-i18n="ctaLearn">See features</a>
+          </div>
+
+          <p class="trust-row">
+            <span data-i18n="trustLocal">Local detection</span>
+            <span class="dot" aria-hidden="true">·</span>
+            <span data-i18n="trustPrivate">No password needed</span>
+            <span class="dot" aria-hidden="true">·</span>
+            <span data-i18n="trustNoUpload">No email-content uploads</span>
+          </p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-glow" aria-hidden="true"></div>
+          <div class="preview-shell">
+            <img src="/resource/gmailbell-preview-en-light.webp" width="736" height="978" alt="GmailBell popup showing unread count and recent unread mail" data-i18n-attr="src:previewLightSrc,alt:heroPreviewAlt" fetchpriority="high" decoding="async">
+          </div>
+          <div class="hero-badge">
+            <img src="resource/gmailbell-icon.png" alt="" width="34" height="34">
+            <div>
+              <strong>GmailBell</strong>
+              <span data-i18n="heroBadgeText">New mail, instantly</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="preview" aria-labelledby="showcaseTitle">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="showcaseTitle" data-i18n="showcaseTitle">A glance tells you everything</h2>
+          <p class="section-sub" data-i18n="showcaseSubtitle">Unread count, recent mail, and quick switches — one lightweight panel, no clutter.</p>
+        </div>
+        <div class="preview-grid">
+          <figure class="preview-card">
+            <div class="preview-shell">
+              <img src="/resource/gmailbell-preview-en-light.webp" width="736" height="978" alt="GmailBell popup in light theme" data-i18n-attr="src:previewLightSrc,alt:previewLightAlt" loading="lazy" decoding="async">
+            </div>
+            <figcaption data-i18n="previewLightLabel">Light theme</figcaption>
+          </figure>
+          <figure class="preview-card preview-card--dark">
+            <div class="preview-shell">
+              <img src="/resource/gmailbell-preview-en-dark.webp" width="736" height="978" alt="GmailBell popup in dark theme" data-i18n-attr="src:previewDarkSrc,alt:previewDarkAlt" loading="lazy" decoding="async">
+            </div>
+            <figcaption data-i18n="previewDarkLabel">Dark theme</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="featuresTitle">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="featuresTitle" data-i18n="featuresTitle">Minimal, fast, and quietly reliable</h2>
+          <p class="section-sub" data-i18n="featuresSubtitle">Everything you need to know when new mail arrives — and nothing you do not.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 16v-5a6 6 0 1 0-12 0v5l-1.6 2.4h15.2L18 16z"/><path d="M10 20.2a2.2 2.2 0 0 0 4 0"/></svg>
+            </span>
+            <div>
+              <h3 class="feature-title" data-i18n="featureRealtimeTitle">Real-time new-mail alerts</h3>
+              <p class="feature-desc" data-i18n="featureRealtimeDesc">Checks your Gmail inbox in the background on your chosen interval, so new mail reaches you in seconds — without refreshing or keeping Gmail open.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M7 13h6"/><path d="M7 16.5h4"/></svg>
+            </span>
+            <div>
+              <h3 class="feature-title" data-i18n="featurePopupTitle">Lightweight popup panel</h3>
+              <p class="feature-desc" data-i18n="featurePopupDesc">Tap the toolbar icon to see unread count, recent unread mail, and quick switches for sound and do-not-disturb.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h3l5 4V5L7 9H4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+            </span>
+            <div>
+              <h3 class="feature-title" data-i18n="featureNotifyTitle">Your choice of reminders</h3>
+              <p class="feature-desc" data-i18n="featureNotifyDesc">Popup, new tab, or direct Gmail — plus desktop notifications, ringtones, and gentle shake alerts when a new mail arrives.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+            </span>
+            <div>
+              <h3 class="feature-title" data-i18n="featureFocusTitle">Quiet by design</h3>
+              <p class="feature-desc" data-i18n="featureFocusDesc">Ignore old unread mail, filter by category, or turn on do-not-disturb hours so only what matters interrupts you.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5.5c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3z"/><path d="M9.2 12.2l2 2 3.6-3.8"/></svg>
+            </span>
+            <div>
+              <h3 class="feature-title" data-i18n="featurePrivacyTitle">Private by architecture</h3>
+              <p class="feature-desc" data-i18n="featurePrivacyDesc">Mail detection runs locally in your browser. No account, no password, no analytics, and no email content ever leaves your device.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/></svg>
+            </span>
+            <div>
+              <h3 class="feature-title" data-i18n="featureThemeTitle">21+ languages, 3 themes</h3>
+              <p class="feature-desc" data-i18n="featureThemeDesc">Light, dark, and night themes with a modern, minimal interface — follow your browser language or switch it yourself.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="howTitle">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="howTitle" data-i18n="howTitle">Ready in seconds</h2>
+          <p class="section-sub" data-i18n="howSubtitle">One click to install. No configuration needed.</p>
+        </div>
+        <div class="how-grid">
+          <article class="how-card">
+            <span class="how-index">01</span>
+            <h3 class="how-title" data-i18n="how1Title">Install GmailBell</h3>
+            <p class="how-desc" data-i18n="how1Desc">Add the extension to Chrome or Firefox. It works immediately with a sensible default of checking every 30 seconds.</p>
+          </article>
+          <article class="how-card">
+            <span class="how-index">02</span>
+            <h3 class="how-title" data-i18n="how2Title">Stay signed in to Gmail</h3>
+            <p class="how-desc" data-i18n="how2Desc">GmailBell reuses the Gmail session already in your browser. No extra login, no password is ever requested.</p>
+          </article>
+          <article class="how-card">
+            <span class="how-index">03</span>
+            <h3 class="how-title" data-i18n="how3Title">Know when mail arrives</h3>
+            <p class="how-desc" data-i18n="how3Desc">You get a badge count, recent unread list, and an instant alert — without opening Gmail.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="privacy" aria-labelledby="privacyTitle">
+      <div class="container">
+        <div class="privacy-card">
+          <div>
+            <p class="privacy-kicker" data-i18n="privacyKicker">Safe &amp; private</p>
+            <h2 class="privacy-title" id="privacyTitle" data-i18n="privacyTitle">Your inbox stays yours</h2>
+            <p class="privacy-desc" data-i18n="privacyDesc">GmailBell checks Gmail feeds locally and never uploads email contents. It does not read cookie values or store message bodies.</p>
+            <ul class="privacy-points">
+              <li data-i18n="privacyPoint1">No password required</li>
+              <li data-i18n="privacyPoint2">Local mail checks</li>
+              <li data-i18n="privacyPoint3">No email-content uploads</li>
+            </ul>
+            <a class="text-link" href="gmailbell-privacy-policy.html" data-i18n="privacyLink">Read the Privacy Policy →</a>
+          </div>
+          <div class="privacy-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 72" fill="none">
+              <path d="M32 4.5L54 13.2V29C54 43.3 45.2 54.1 32 60.1C18.8 54.1 10 43.3 10 29V13.2L32 4.5Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="2"/>
+              <path d="M32 10.8L48.6 17.5V29C48.6 40.2 42.2 48.7 32 53.9C21.8 48.7 15.4 40.2 15.4 29V17.5L32 10.8Z" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.4"/>
+              <path d="M21.5 34.4L28.7 41.6L43.2 26.6" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faqTitle">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="faqTitle" data-i18n="faqTitle">Frequently asked questions</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary data-i18n="faq1Q">Is GmailBell free?</summary>
+            <p class="faq-answer" data-i18n="faq1A">Yes. GmailBell is free to install and use. There is no account, subscription, or in-app purchase.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq2Q">Do I need to sign in again or enter my password?</summary>
+            <p class="faq-answer" data-i18n="faq2A">No. GmailBell reuses the Gmail session already open in your browser. It never asks for your password or reads cookie values.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq3Q">Which browsers are supported?</summary>
+            <p class="faq-answer" data-i18n="faq3A">GmailBell is available for Chrome (and Chromium-based browsers) and Firefox.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq4Q">Does GmailBell change my Gmail mailbox?</summary>
+            <p class="faq-answer" data-i18n="faq4A">No. GmailBell only reads unread counts and recent mail summaries. It never modifies, deletes, or marks messages as read.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq5Q">Where is my data stored?</summary>
+            <p class="faq-answer" data-i18n="faq5A">Settings and local state stay in your browser storage. Settings may sync through your browser’s own sync feature. No data is sent to our servers.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="ctaBandTitle">
+      <div class="container">
+        <div class="cta-band">
+          <h2 class="cta-band-title" id="ctaBandTitle" data-i18n="ctaBandTitle">Put a notification bell on your Gmail inbox</h2>
+          <p class="cta-band-desc" data-i18n="ctaBandDesc">Minimal Gmail new-mail alerts — never miss new mail.</p>
+          <a class="btn btn-primary js-store-btn is-coming-soon" data-store="chrome" href="#" aria-disabled="true" data-i18n="ctaBandBtn">Coming soon</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="/" data-i18n="footerHome">Home</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="gmailbell-privacy-policy.html" data-i18n="footerPrivacy">Privacy Policy</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <span data-i18n="footerProduct">GmailBell</span>
+      </div>
+      <div class="i18n-lang-row" data-i18n-slot></div>
+      <p class="footer-disclaimer" data-i18n="footerDisclaimer">GmailBell is an independent extension and is not affiliated with, endorsed by, or sponsored by Google. Gmail is a trademark of Google LLC.</p>
+      <p class="footer-copy" data-i18n="footerCopyright">© 2026 MeTenK</p>
+    </div>
+  </footer>
+
+  <script defer src="assets/locales/gmailbell.js"></script>
+  <script defer src="assets/i18n.js"></script>
+  <script defer src="assets/gmailbell.js"></script>
+</body>
+</html>
