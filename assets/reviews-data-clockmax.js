@@ -1,7 +1,8 @@
 /*!
  * Clock Max reviews data
  * ---------------------------------------------------------------------------
- * Real, public Chrome Web Store reviews used by the Clock Max page marquee.
+ * Real, public Chrome Web Store and Firefox Add-ons reviews used by the
+ * Clock Max page marquee.
  * Same shape as assets/reviews-data.js, but assigned to the generic
  * window.METI_REVIEWS namespace so reviews.js can render either product.
  *
@@ -10,13 +11,26 @@
  * languages fall back to English until their text is translated.
  */
 window.METI_REVIEWS = {
-  updatedAt: '2026-12-21',
+  updatedAt: '2026-12-23',
 
   summary: {
     rating: 4.9
   },
 
   reviews: [
+    {
+      id: 'firefox-2808396',
+      author: 'egm-tachuyaku',
+      store: 'firefox',
+      rating: 4,
+      lang: 'ja',
+      date: '2026-12-17',
+      body: 'Windows標準搭載のクロックのアラームを使っていたのですが、ちゃんと反応しないことが増えてきたのでアドオンのアラームを試そうと思いインストール。使い勝手はかなり良く、音も自分の好きなのを使える点はかなり評価高いです。ただ、firefox操作中にアラームが鳴った場合はちゃんと新しいタブでアラーム鳴ってくれますが、別なブラウザも開いてそちらで活動をしている最中にアラームが鳴る場合、既に開いているfirefoxのウィンドウで新しいタブを開いてくれればいいのに何故か新しいタブで開く設定にしていても別なウィンドウで開いてアラームが鳴ってしまう点だけがちょっと気になりました。Firefoxだけで活動している分には問題ないですが、複数のブラウザを同時に使って作業する際はその点だけ注意ですね。',
+      translation: {
+        en: "I used to use the alarm in Windows' built-in Clock app, but it started failing to go off properly more and more often, so I decided to try an add-on alarm and installed this one. It's very pleasant to use, and I really appreciate being able to use my own sound. One thing I noticed: when an alarm goes off while I'm using Firefox, it correctly opens a new tab with the alarm; but when I'm working in another browser that is also open and the alarm goes off, even though I've set it to open in a new tab, it somehow opens in a separate window instead of a new tab in the Firefox window I already have open. It's fine if I'm only using Firefox, but when working across several browsers at once, that's the one thing to keep in mind.",
+        zh: '以前一直用 Windows 自带的时钟闹钟，但它越来越经常不好好响，就想着试试扩展里的闹钟，于是装了这个。用起来相当顺手，而且闹钟声音可以用自己喜欢的，这点评价很高。只有一个小地方在意：在 Firefox 里操作时闹钟响了，它会正常地在新标签页里响；但如果我另外开着一个浏览器、正在那边做事时闹钟响了，明明设置了「在新标签页打开」，它却不知为何在另一个窗口里打开并响铃，而不是在我已经开着的 Firefox 窗口里新开标签页。只用 Firefox 时完全没问题，但同时用多个浏览器工作时，这一点稍微注意一下就好。'
+      }
+    },
     {
       id: 'clockmax-c103',
       author: 'Вячеслав Лапихин',
