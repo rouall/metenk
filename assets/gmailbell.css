@@ -247,24 +247,24 @@ button {
   height: 22px;
 }
 
-/* Chrome — live in the Web Store, primary CTA */
-.store-btn--chrome {
+/* Live in a store — clickable */
+.store-btn:not(.is-coming-soon) {
   border-color: var(--border-strong);
   background: var(--surface-strong);
   color: var(--text);
 }
 
-.store-btn--chrome:hover {
+.store-btn:not(.is-coming-soon):hover {
   transform: translateY(-1px);
   border-color: rgba(106, 168, 255, 0.55);
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
 }
 
-.store-btn--chrome:active {
+.store-btn:not(.is-coming-soon):active {
   transform: translateY(0);
 }
 
-/* Edge / Firefox — under store review */
+/* Under store review */
 .store-btn.is-coming-soon {
   color: var(--text-muted);
   cursor: default;

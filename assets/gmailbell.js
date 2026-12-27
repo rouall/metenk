@@ -1,9 +1,9 @@
 /*!
  * GmailBell — product page behaviour
  * ---------------------------------------------------------------------------
- * Store links live in one place. Chrome is live; once Edge and Firefox are
- * published, fill in their URLs below and their buttons switch from
- * "In review" to real links (and their markup from <span> to <a>).
+ * Store links live in one place. Chrome and Edge are live; once Firefox is
+ * published, fill in its URL below and its button switches from "In review"
+ * to a real link (and its markup from <span> to <a>).
  */
 
 (function () {
@@ -11,7 +11,7 @@
 
   var STORE_LINKS = {
     chrome: 'https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj?utm_source=item-share-cb',
-    edge: '',
+    edge: 'https://microsoftedge.microsoft.com/addons/detail/gcipcniihbmlpabjipbfnpapkljkjbfa',
     firefox: ''
   };
 
