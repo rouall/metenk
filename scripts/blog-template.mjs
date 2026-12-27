@@ -41,6 +41,19 @@ const STORES = {
   }
 };
 
+const GMAILBELL_STORES = [
+  {
+    label: 'Chrome',
+    url: 'https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj?utm_source=item-share-cb',
+    icon: '/resource/chromeicon.png'
+  },
+  {
+    label: 'Edge',
+    url: 'https://microsoftedge.microsoft.com/addons/detail/gcipcniihbmlpabjipbfnpapkljkjbfa',
+    icon: '/resource/edge_browser_logo_icon_152998.png'
+  }
+];
+
 const UI = {
   en: {
     author: 'MeTenk Team',
@@ -65,6 +78,11 @@ const UI = {
       'Clock Max is a free Chrome extension with recurring reminders, a world clock, countdown timers, and a to-do list. No account, and your data stays in your browser.',
     clockmaxInstall: 'Add to Chrome',
     clockmaxSee: 'See Clock Max',
+    gmailbellKicker: 'GmailBell',
+    gmailbellTitle: 'Let GmailBell tell you when mail arrives',
+    gmailbellText:
+      'GmailBell is a free browser extension that alerts you the moment new mail arrives — no need to open Gmail or keep refreshing. Local check, no password, no email-content uploads.',
+    gmailbellSee: 'See GmailBell',
     softNote:
       'A quiet note: we make a small focus timer called {link}. This article isn’t about it — it’s just here if you ever want a simple timer for one round.',
     home: 'Home',
@@ -104,6 +122,11 @@ const UI = {
       'Clock Max 是免费的 Chrome 扩展：重复提醒、世界时钟、倒计时和待办都在一个地方。不需要账号，数据只保存在你自己的浏览器里。',
     clockmaxInstall: '安装到 Chrome',
     clockmaxSee: '了解 Clock Max',
+    gmailbellKicker: 'GmailBell',
+    gmailbellTitle: '新邮件来了，让 GmailBell 主动告诉你',
+    gmailbellText:
+      'GmailBell 是免费的浏览器扩展：新邮件一到就提醒你——不用打开 Gmail，也不用反复刷新。本地检测，不需要密码，不上传邮件内容。',
+    gmailbellSee: '了解 GmailBell',
     softNote:
       '写在文末：我们做了一款专注一轮 25 分钟的计时工具，叫 {link}。这篇文章不是在讲它，只是留个入口。',
     home: '首页',
@@ -131,6 +154,11 @@ const UI = {
     referencesTitle: '參考資料與原始文獻',
     openFullText: '閱讀開放全文',
     relatedLabel: '接著讀',
+    gmailbellKicker: 'GmailBell',
+    gmailbellTitle: '新郵件來了，讓 GmailBell 主動告訴你',
+    gmailbellText:
+      'GmailBell 是免費的瀏覽器擴充功能：新郵件一到就提醒你——不用打開 Gmail，也不用反覆重新整理。本機偵測，不需要密碼，不上傳郵件內容。',
+    gmailbellSee: '了解 GmailBell',
     softNote:
       '寫在文末：我們做了一款專注一輪 25 分鐘的計時工具，叫 {link}。這篇文章不是在講它，只是留個入口。',
     home: '首頁',
@@ -158,6 +186,11 @@ const UI = {
     referencesTitle: 'Referencias y fuentes',
     openFullText: 'Texto completo',
     relatedLabel: 'Sigue leyendo',
+    gmailbellKicker: 'GmailBell',
+    gmailbellTitle: 'Deja que GmailBell te avise cuando llegue correo',
+    gmailbellText:
+      'GmailBell es una extensión gratuita del navegador que te avisa en el momento en que llega correo nuevo, sin abrir Gmail ni actualizar la bandeja una y otra vez. Detección local, sin contraseña y sin subir contenido de correos.',
+    gmailbellSee: 'Ver GmailBell',
     softNote:
       'Una nota discreta: hacemos un pequeño temporizador de concentración llamado {link}. Este artículo no trata sobre él; solo está aquí por si algún día quieres un temporizador sencillo para una sesión.',
     home: 'Inicio',
@@ -185,6 +218,11 @@ const UI = {
     referencesTitle: 'Referências e fontes',
     openFullText: 'Texto completo',
     relatedLabel: 'Leia a seguir',
+    gmailbellKicker: 'GmailBell',
+    gmailbellTitle: 'Deixe o GmailBell avisar quando chegar um e-mail',
+    gmailbellText:
+      'O GmailBell é uma extensão gratuita de navegador que avisa na hora em que chega um e-mail novo — sem abrir o Gmail e sem ficar atualizando. Verificação local, sem senha e sem envio de conteúdo de e-mails.',
+    gmailbellSee: 'Ver o GmailBell',
     softNote:
       'Uma nota discreta: fazemos um pequeno timer de foco chamado {link}. Este artigo não é sobre ele — está aqui apenas caso você queira um timer simples para uma rodada.',
     home: 'Início',
@@ -212,6 +250,11 @@ const UI = {
     referencesTitle: '参考文献・情報源',
     openFullText: '全文を読む',
     relatedLabel: '次に読む',
+    gmailbellKicker: 'GmailBell',
+    gmailbellTitle: '新着メールが届いたら、GmailBell が知らせてくれます',
+    gmailbellText:
+      'GmailBell は、新着メールが届いたその瞬間に知らせてくれる無料のブラウザ拡張機能です。Gmail を開かなくても、何度も更新しなくても大丈夫。ローカル検出、パスワード不要、メール内容のアップロードなし。',
+    gmailbellSee: 'GmailBell を見る',
     softNote:
       '最後にひと言：私たちは 25 分の集中のための小さなタイマー、{link} を作っています。この記事はその紹介ではありません。一区切りのためのシンプルなタイマーが欲しくなったら、のぞいてみてください。',
     home: 'ホーム',
@@ -354,6 +397,26 @@ function ctaPanel(locale, article) {
   if (article && article.cta === 'minimal') {
     const link = `<a href="${locale.homePath}">MeTenk</a>`;
     return `        <p class="cta-note">${esc(ui.softNote).replace('{link}', link)}</p>`;
+  }
+
+  if (article && article.product === 'gmailbell') {
+    const gmailbellPath = locale.dir ? `/${locale.dir}/gmailbell.html` : '/gmailbell.html';
+    const buttons = GMAILBELL_STORES.map(
+      (store) =>
+        `            <a class="store-btn" href="${esc(store.url)}" target="_blank" rel="noopener noreferrer">` +
+        `<img src="${store.icon}" alt="" width="16" height="16">` +
+        `<span>${esc(ui.installFor)} ${store.label}</span></a>`
+    ).join('\n');
+
+    return `        <aside class="cta-panel" aria-label="${esc(ui.gmailbellKicker)}">
+          <p class="cta-kicker">${esc(ui.gmailbellKicker)}</p>
+          <h2 class="cta-title">${esc(ui.gmailbellTitle)}</h2>
+          <p class="cta-text">${esc(ui.gmailbellText)}</p>
+          <div class="store-row">
+${buttons}
+          </div>
+          <a class="cta-more" href="${esc(gmailbellPath)}">${esc(ui.gmailbellSee)} &rarr;</a>
+        </aside>`;
   }
 
   if (article && article.product === 'clockmax') {
