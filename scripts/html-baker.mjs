@@ -196,6 +196,14 @@ function escapeRegExp(value) {
   return String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
+export function removeAttrRaw(raw, attrName) {
+  const re = new RegExp(
+    '\\s' + escapeRegExp(attrName) + '\\s*=\\s*("[^"]*"|\'[^\']*\'|[^\\s>]+)',
+    'i'
+  );
+  return raw.replace(re, '');
+}
+
 export function setAttrRaw(raw, attrName, value) {
   if (value == null) return raw;
 
@@ -243,7 +251,10 @@ export function bake(html, options) {
     if (tk.name === 'html') {
       if (options.htmlLang) raw = setAttrRaw(raw, 'lang', options.htmlLang);
       raw = setAttrRaw(raw, 'dir', 'ltr');
+      // English root pages stay unpinned so i18n.js can follow the browser
+      // language; only language-subdirectory pages pin their language.
       if (options.defaultLang) raw = setAttrRaw(raw, 'data-default-lang', options.defaultLang);
+      else raw = removeAttrRaw(raw, 'data-default-lang');
       if (options.pageKey) raw = setAttrRaw(raw, 'data-i18n-page', options.pageKey);
     }
 

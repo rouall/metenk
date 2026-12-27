@@ -169,8 +169,26 @@
           <p class="hero-tagline" data-i18n="heroTagline">シンプルな Gmail 新着メール通知で、新しいメールを見逃しません。</p>
 
           <div class="hero-cta">
-            <a class="btn btn-primary js-store-btn" data-store="chrome" href="https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj?utm_source=item-share-cb" target="_blank" rel="noopener" data-i18n="ctaChrome">Chrome に追加</a>
-            <a class="btn btn-ghost" href="#features" data-i18n="ctaLearn">機能を見る</a>
+            <div class="store-buttons">
+              <a class="store-btn store-btn--chrome js-store-btn" data-store="chrome" href="https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj?utm_source=item-share-cb" target="_blank" rel="noopener">
+                <span class="store-btn-icon" aria-hidden="true"><img src="/resource/chromeicon.png" alt="" width="22" height="22"></span>
+                <span class="store-btn-label" data-i18n="ctaChrome">Chrome に追加</span>
+              </a>
+              <span class="store-btn store-btn--edge is-coming-soon js-store-btn" data-store="edge" aria-disabled="true" title="ストア審査中 — 近日公開" data-i18n-attr="title:ctaInReviewTip">
+                <span class="store-btn-icon" aria-hidden="true"><img src="/resource/edge_browser_logo_icon_152998.png" alt="" width="22" height="22"></span>
+                <span class="store-btn-text">
+                  <span class="store-btn-label" data-i18n="ctaEdge">Edge に追加</span>
+                  <span class="store-badge" data-i18n="ctaInReview">審査中</span>
+                </span>
+              </span>
+              <span class="store-btn store-btn--firefox is-coming-soon js-store-btn" data-store="firefox" aria-disabled="true" title="ストア審査中 — 近日公開" data-i18n-attr="title:ctaInReviewTip">
+                <span class="store-btn-icon" aria-hidden="true"><img src="/resource/firefox_browser_logo_icon_152991.png" alt="" width="22" height="22"></span>
+                <span class="store-btn-text">
+                  <span class="store-btn-label" data-i18n="ctaFirefox">Firefox に追加</span>
+                  <span class="store-badge" data-i18n="ctaInReview">審査中</span>
+                </span>
+              </span>
+            </div>
           </div>
 
           <p class="trust-row">
@@ -186,13 +204,6 @@
           <div class="hero-glow" aria-hidden="true"></div>
           <div class="preview-shell">
             <img src="/resource/gmailbell-preview-ja-light.webp" width="736" height="978" alt="GmailBell のポップアップ（未読数と最近の未読メール）" data-i18n-attr="src:previewLightSrc,alt:heroPreviewAlt" fetchpriority="high" decoding="async">
-          </div>
-          <div class="hero-badge">
-            <img src="/resource/gmailbell-icon.png" alt="" width="34" height="34">
-            <div>
-              <strong>GmailBell</strong>
-              <span data-i18n="heroBadgeText">新着メールをすぐ確認</span>
-            </div>
           </div>
         </div>
       </div>
@@ -370,9 +381,28 @@
     <section class="section" aria-labelledby="ctaBandTitle">
       <div class="container">
         <div class="cta-band">
-          <h2 class="cta-band-title" id="ctaBandTitle" data-i18n="ctaBandTitle">Gmail 受信トレイに通知ベルを付けましょう</h2>
+          <h2 class="cta-band-title" id="ctaBandTitle" data-i18n="ctaBandTitle">ワンクリックで Gmail 受信トレイに通知ベルを付けましょう</h2>
           <p class="cta-band-desc" data-i18n="ctaBandDesc">シンプルな Gmail 新着メール通知で、新しいメールを見逃しません。</p>
-          <a class="btn btn-primary js-store-btn" data-store="chrome" href="https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj?utm_source=item-share-cb" target="_blank" rel="noopener" data-i18n="ctaChrome">Chrome に追加</a>
+          <div class="store-buttons">
+            <a class="store-btn store-btn--chrome js-store-btn" data-store="chrome" href="https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj?utm_source=item-share-cb" target="_blank" rel="noopener">
+              <span class="store-btn-icon" aria-hidden="true"><img src="/resource/chromeicon.png" alt="" width="22" height="22"></span>
+              <span class="store-btn-label" data-i18n="ctaChrome">Chrome に追加</span>
+            </a>
+            <span class="store-btn store-btn--edge is-coming-soon js-store-btn" data-store="edge" aria-disabled="true" title="ストア審査中 — 近日公開" data-i18n-attr="title:ctaInReviewTip">
+              <span class="store-btn-icon" aria-hidden="true"><img src="/resource/edge_browser_logo_icon_152998.png" alt="" width="22" height="22"></span>
+              <span class="store-btn-text">
+                <span class="store-btn-label" data-i18n="ctaEdge">Edge に追加</span>
+                <span class="store-badge" data-i18n="ctaInReview">審査中</span>
+              </span>
+            </span>
+            <span class="store-btn store-btn--firefox is-coming-soon js-store-btn" data-store="firefox" aria-disabled="true" title="ストア審査中 — 近日公開" data-i18n-attr="title:ctaInReviewTip">
+              <span class="store-btn-icon" aria-hidden="true"><img src="/resource/firefox_browser_logo_icon_152991.png" alt="" width="22" height="22"></span>
+              <span class="store-btn-text">
+                <span class="store-btn-label" data-i18n="ctaFirefox">Firefox に追加</span>
+                <span class="store-badge" data-i18n="ctaInReview">審査中</span>
+              </span>
+            </span>
+          </div>
         </div>
       </div>
     </section>

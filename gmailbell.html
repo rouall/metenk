@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr" data-i18n-page="gmailbell" data-default-lang="en">
+<html lang="en" dir="ltr" data-i18n-page="gmailbell">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -169,8 +169,26 @@
           <p class="hero-tagline" data-i18n="heroTagline">Minimal Gmail new-mail alerts: never miss new mail.</p>
 
           <div class="hero-cta">
-            <a class="btn btn-primary js-store-btn" data-store="chrome" href="https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj?utm_source=item-share-cb" target="_blank" rel="noopener" data-i18n="ctaChrome">Add to Chrome</a>
-            <a class="btn btn-ghost" href="#features" data-i18n="ctaLearn">See features</a>
+            <div class="store-buttons">
+              <a class="store-btn store-btn--chrome js-store-btn" data-store="chrome" href="https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj?utm_source=item-share-cb" target="_blank" rel="noopener">
+                <span class="store-btn-icon" aria-hidden="true"><img src="/resource/chromeicon.png" alt="" width="22" height="22"></span>
+                <span class="store-btn-label" data-i18n="ctaChrome">Add to Chrome</span>
+              </a>
+              <span class="store-btn store-btn--edge is-coming-soon js-store-btn" data-store="edge" aria-disabled="true" title="Under store review — coming soon" data-i18n-attr="title:ctaInReviewTip">
+                <span class="store-btn-icon" aria-hidden="true"><img src="/resource/edge_browser_logo_icon_152998.png" alt="" width="22" height="22"></span>
+                <span class="store-btn-text">
+                  <span class="store-btn-label" data-i18n="ctaEdge">Add to Edge</span>
+                  <span class="store-badge" data-i18n="ctaInReview">In review</span>
+                </span>
+              </span>
+              <span class="store-btn store-btn--firefox is-coming-soon js-store-btn" data-store="firefox" aria-disabled="true" title="Under store review — coming soon" data-i18n-attr="title:ctaInReviewTip">
+                <span class="store-btn-icon" aria-hidden="true"><img src="/resource/firefox_browser_logo_icon_152991.png" alt="" width="22" height="22"></span>
+                <span class="store-btn-text">
+                  <span class="store-btn-label" data-i18n="ctaFirefox">Add to Firefox</span>
+                  <span class="store-badge" data-i18n="ctaInReview">In review</span>
+                </span>
+              </span>
+            </div>
           </div>
 
           <p class="trust-row">
@@ -186,13 +204,6 @@
           <div class="hero-glow" aria-hidden="true"></div>
           <div class="preview-shell">
             <img src="/resource/gmailbell-preview-en-light.webp" width="736" height="978" alt="GmailBell popup showing unread count and recent unread mail" data-i18n-attr="src:previewLightSrc,alt:heroPreviewAlt" fetchpriority="high" decoding="async">
-          </div>
-          <div class="hero-badge">
-            <img src="resource/gmailbell-icon.png" alt="" width="34" height="34">
-            <div>
-              <strong>GmailBell</strong>
-              <span data-i18n="heroBadgeText">New mail, instantly</span>
-            </div>
           </div>
         </div>
       </div>
@@ -370,9 +381,28 @@
     <section class="section" aria-labelledby="ctaBandTitle">
       <div class="container">
         <div class="cta-band">
-          <h2 class="cta-band-title" id="ctaBandTitle" data-i18n="ctaBandTitle">Put a notification bell on your Gmail inbox</h2>
+          <h2 class="cta-band-title" id="ctaBandTitle" data-i18n="ctaBandTitle">Put a notification bell on your Gmail inbox in one click</h2>
           <p class="cta-band-desc" data-i18n="ctaBandDesc">Minimal Gmail new-mail alerts — never miss new mail.</p>
-          <a class="btn btn-primary js-store-btn" data-store="chrome" href="https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj?utm_source=item-share-cb" target="_blank" rel="noopener" data-i18n="ctaChrome">Add to Chrome</a>
+          <div class="store-buttons">
+            <a class="store-btn store-btn--chrome js-store-btn" data-store="chrome" href="https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj?utm_source=item-share-cb" target="_blank" rel="noopener">
+              <span class="store-btn-icon" aria-hidden="true"><img src="/resource/chromeicon.png" alt="" width="22" height="22"></span>
+              <span class="store-btn-label" data-i18n="ctaChrome">Add to Chrome</span>
+            </a>
+            <span class="store-btn store-btn--edge is-coming-soon js-store-btn" data-store="edge" aria-disabled="true" title="Under store review — coming soon" data-i18n-attr="title:ctaInReviewTip">
+              <span class="store-btn-icon" aria-hidden="true"><img src="/resource/edge_browser_logo_icon_152998.png" alt="" width="22" height="22"></span>
+              <span class="store-btn-text">
+                <span class="store-btn-label" data-i18n="ctaEdge">Add to Edge</span>
+                <span class="store-badge" data-i18n="ctaInReview">In review</span>
+              </span>
+            </span>
+            <span class="store-btn store-btn--firefox is-coming-soon js-store-btn" data-store="firefox" aria-disabled="true" title="Under store review — coming soon" data-i18n-attr="title:ctaInReviewTip">
+              <span class="store-btn-icon" aria-hidden="true"><img src="/resource/firefox_browser_logo_icon_152991.png" alt="" width="22" height="22"></span>
+              <span class="store-btn-text">
+                <span class="store-btn-label" data-i18n="ctaFirefox">Add to Firefox</span>
+                <span class="store-badge" data-i18n="ctaInReview">In review</span>
+              </span>
+            </span>
+          </div>
         </div>
       </div>
     </section>
