@@ -1,15 +1,16 @@
 /*!
  * GmailBell — product page behaviour
  * ---------------------------------------------------------------------------
- * Store links live in one place. Once GmailBell is published, fill in the URLs
- * below and every install button switches from "Coming soon" to a real link.
+ * Store links live in one place. Chrome is live; once Firefox is published,
+ * fill in its URL below and its install button switches from "Coming soon"
+ * to a real link.
  */
 
 (function () {
   'use strict';
 
   var STORE_LINKS = {
-    chrome: '',
+    chrome: 'https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj?utm_source=item-share-cb',
     firefox: ''
   };
 
