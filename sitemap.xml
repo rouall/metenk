@@ -860,6 +860,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/"/>
   </url>
   <url>
+    <loc>https://metenk.com/blog/ai-sources-focus-verification.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/ai-sources-focus-verification.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/ai-sources-focus-verification.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/ai-sources-focus-verification.html"/>
+  </url>
+  <url>
+    <loc>https://metenk.com/zh/blog/ai-sources-focus-verification.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metenk.com/blog/ai-sources-focus-verification.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/ai-sources-focus-verification.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/ai-sources-focus-verification.html"/>
+  </url>
+  <url>
     <loc>https://metenk.com/blog/multiple-timers.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>

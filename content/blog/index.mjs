@@ -8,6 +8,7 @@
  * sitemap entries, and blog indexes stay accurate per article.
  */
 
+import aiSourcesFocusVerification from './ai-sources-focus-verification.mjs';
 import howLongToFormAHabit from './how-long-to-form-a-habit/index.mjs';
 import multipleTimers from './multiple-timers.mjs';
 import realTimeReminders from './real-time-reminders.mjs';
@@ -105,6 +106,7 @@ function withTranslations(article) {
 }
 
 const ARTICLES_RAW = [
+  aiSourcesFocusVerification,
   multipleTimers,
   realTimeReminders,
   howLongToFormAHabit,
