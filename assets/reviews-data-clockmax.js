@@ -11,13 +11,26 @@
  * languages fall back to English until their text is translated.
  */
 window.METI_REVIEWS = {
-  updatedAt: '2026-12-23',
+  updatedAt: '2026-12-30',
 
   summary: {
     rating: 4.9
   },
 
   reviews: [
+    {
+      id: 'clockmax-c109',
+      author: 'KingRay',
+      store: 'chrome',
+      rating: 5,
+      lang: 'zh',
+      date: '2026-12-30',
+      avatar: 'assets/reviews/avatars/clockmax-kingray.jpg',
+      body: '我就是想看看现在是1分钟的第几秒，这个插件总算满足了我的要求。另外整体UI设计也挺舒服的',
+      translation: {
+        en: "I just wanted to see what second of the minute it currently is, and this extension finally does exactly that. The overall UI design also feels really nice and comfortable."
+      }
+    },
     {
       id: 'firefox-2808396',
       author: 'egm-tachuyaku',
