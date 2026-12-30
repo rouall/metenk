@@ -5,6 +5,10 @@
   "description": "Static multi-language site for MeTenk (metenk.com)",
   "scripts": {
     "build": "node scripts/build-i18n.mjs && node scripts/build-blog.mjs",
-    "build:check": "node scripts/build-i18n.mjs --check && node scripts/build-blog.mjs --check"
+    "build:check": "node scripts/build-i18n.mjs --check && node scripts/build-blog.mjs --check",
+    "indexnow": "node scripts/submit-indexnow.mjs",
+    "indexnow:dry": "node scripts/submit-indexnow.mjs --dry-run",
+    "baidu:push": "node scripts/submit-baidu.mjs",
+    "baidu:push:dry": "node scripts/submit-baidu.mjs --dry-run"
   }
 }

@@ -14,16 +14,17 @@ import {
   localesForArticle,
   articlesForLocale
 } from '../content/blog/index.mjs';
+import { withStoreUtm, decorateBodyLinks } from './link-tracking.mjs';
 
 const STORES = {
   chrome: {
     label: 'Chrome',
-    url: 'https://chromewebstore.google.com/detail/baefifnjmlmfcdkmbkdbjiijlpggkoic?utm_source=item-share-cb',
+    url: 'https://chromewebstore.google.com/detail/baefifnjmlmfcdkmbkdbjiijlpggkoic',
     icon: '/resource/chromeicon.png'
   },
   clockmax: {
     label: 'Clock Max',
-    url: 'https://chromewebstore.google.com/detail/amicbegakinicbbbjaocchcnphchogmk?utm_source=item-share-cb',
+    url: 'https://chromewebstore.google.com/detail/amicbegakinicbbbjaocchcnphchogmk',
     icon: '/resource/chromeicon.png'
   },
   edge: {
@@ -44,7 +45,7 @@ const STORES = {
 const GMAILBELL_STORES = [
   {
     label: 'Chrome',
-    url: 'https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj?utm_source=item-share-cb',
+    url: 'https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj',
     icon: '/resource/chromeicon.png'
   },
   {
@@ -338,6 +339,7 @@ function headTags({ locale, title, description, canonicalPath, alternates, ogTyp
   lines.push(`  <meta name="twitter:description" content="${esc(description)}">`);
   lines.push(`  <meta name="twitter:image" content="${SITE}/resource/og-image.png">`);
   lines.push(`  <link rel="stylesheet" href="/assets/blog.css">`);
+  lines.push(`  <script defer src="/assets/analytics.js"></script>`);
   return lines.join('\n');
 }
 
@@ -399,11 +401,13 @@ function ctaPanel(locale, article) {
     return `        <p class="cta-note">${esc(ui.softNote).replace('{link}', link)}</p>`;
   }
 
+  const slug = article ? article.slug : 'blog-index';
+
   if (article && article.product === 'gmailbell') {
     const gmailbellPath = locale.dir ? `/${locale.dir}/gmailbell.html` : '/gmailbell.html';
     const buttons = GMAILBELL_STORES.map(
       (store) =>
-        `            <a class="store-btn" href="${esc(store.url)}" target="_blank" rel="noopener noreferrer">` +
+        `            <a class="store-btn" href="${esc(withStoreUtm(store.url, { medium: 'blog', campaign: slug, content: 'bottom_cta' }))}" data-track-placement="bottom_cta" target="_blank" rel="noopener noreferrer">` +
         `<img src="${store.icon}" alt="" width="16" height="16">` +
         `<span>${esc(ui.installFor)} ${store.label}</span></a>`
     ).join('\n');
@@ -415,7 +419,7 @@ function ctaPanel(locale, article) {
           <div class="store-row">
 ${buttons}
           </div>
-          <a class="cta-more" href="${esc(gmailbellPath)}">${esc(ui.gmailbellSee)} &rarr;</a>
+          <a class="cta-more" href="${esc(gmailbellPath)}" data-track-placement="bottom_cta_more">${esc(ui.gmailbellSee)} &rarr;</a>
         </aside>`;
   }
 
@@ -425,12 +429,12 @@ ${buttons}
           <h2 class="cta-title">${esc(ui.clockmaxTitle)}</h2>
           <p class="cta-text">${esc(ui.clockmaxText)}</p>
           <div class="store-row">
-            <a class="store-btn" href="${esc(STORES.clockmax.url)}" target="_blank" rel="noopener noreferrer">
+            <a class="store-btn" href="${esc(withStoreUtm(STORES.clockmax.url, { medium: 'blog', campaign: slug, content: 'bottom_cta' }))}" data-track-placement="bottom_cta" target="_blank" rel="noopener noreferrer">
               <img src="${STORES.clockmax.icon}" alt="" width="16" height="16">
               <span>${esc(ui.clockmaxInstall)}</span>
             </a>
           </div>
-          <a class="cta-more" href="${locale.clockmaxPath}">${esc(ui.clockmaxSee)} &rarr;</a>
+          <a class="cta-more" href="${locale.clockmaxPath}" data-track-placement="bottom_cta_more">${esc(ui.clockmaxSee)} &rarr;</a>
         </aside>`;
   }
 
@@ -443,7 +447,7 @@ ${buttons}
   const buttons = stores
     .map(
       (store) =>
-        `            <a class="store-btn" href="${esc(store.url)}" target="_blank" rel="noopener noreferrer">` +
+        `            <a class="store-btn" href="${esc(withStoreUtm(store.url, { medium: 'blog', campaign: slug, content: 'bottom_cta' }))}" data-track-placement="bottom_cta" target="_blank" rel="noopener noreferrer">` +
         `<img src="${store.icon}" alt="" width="16" height="16">` +
         `<span>${esc(ui.installFor)} ${store.label}</span></a>`
     )
@@ -456,7 +460,7 @@ ${buttons}
           <div class="store-row">
 ${buttons}
           </div>
-          <a class="cta-more" href="${locale.homePath}">${esc(ui.seeAll)} &rarr;</a>
+          <a class="cta-more" href="${locale.homePath}" data-track-placement="bottom_cta_more">${esc(ui.seeAll)} &rarr;</a>
         </aside>`;
 }
 
@@ -671,7 +675,7 @@ ${summaryHtml}
         </section>
 
         <div class="prose">
-${article.body[code]}
+${decorateBodyLinks(article.body[code], article.slug)}
         </div>
 ${referencesHtml ? `\n${referencesHtml}\n` : ''}
         <section class="faq-section" aria-labelledby="faq-title">

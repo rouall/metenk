@@ -38,7 +38,7 @@
   "featureList": [
     "One-time, daily, weekly, weekday/weekend, monthly, yearly, and custom reminders at any time of day",
     "World clock with multiple time zones",
-    "Countdown timers and stopwatch",
+    "Multiple countdown timers with custom labels and a stopwatch",
     "Built-in to-do list",
     "Custom alarm sounds and snooze",
     "Local-first storage with no account required"
@@ -129,6 +129,7 @@
 }
   </script>
 
+  <script defer src="/assets/analytics.js"></script>
   <link rel="stylesheet" href="/clockmax-wel.css">
   <link rel="stylesheet" href="/assets/i18n.css">
   <link rel="stylesheet" href="/assets/reviews.css">
@@ -173,7 +174,7 @@
           <p class="hero-tagline" data-i18n="heroTagline">设一次，准时提醒。无需账号、不上传云端、没有多余打扰。</p>
 
           <div class="hero-cta">
-            <a class="btn-primary" id="startBtn" href="https://chromewebstore.google.com/detail/amicbegakinicbbbjaocchcnphchogmk?utm_source=item-share-cb" target="_blank" rel="noopener">
+            <a class="btn-primary" id="startBtn" href="https://chromewebstore.google.com/detail/amicbegakinicbbbjaocchcnphchogmk?utm_source=metenk.com&utm_medium=product_page&utm_campaign=clockmax" target="_blank" rel="noopener">
               <span data-i18n="ctaStart">添加到 Chrome</span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
             </a>
@@ -225,7 +226,7 @@
             </span>
             <div>
               <h3 class="feature-title" data-i18n="featureTimerTitle">计时器与秒表</h3>
-              <p class="feature-desc" data-i18n="featureTimerDesc">倒计时、秒表与计次记录，适合烹饪、健身和专注工作。</p>
+              <p class="feature-desc" data-i18n="featureTimerDesc">多个倒计时同时运行（支持自定义标签与进度环），另有带计次记录的秒表，适合烹饪、课堂和健身。</p>
             </div>
           </article>
           <article class="feature-card">
@@ -467,6 +468,31 @@
       </div>
     </section>
 
+    <!-- blog-guides:start -->
+    <section class="section" aria-labelledby="guidesTitle">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="guidesTitle" data-i18n="guidesTitle">实用计时与提醒指南</h2>
+          <p class="section-sub" data-i18n="guidesSubtitle">结合真实研究和生活场景的操作指南。</p>
+        </div>
+        <div class="guide-links-grid">
+          <a class="guide-link-card" href="/zh/blog/multiple-timers.html" data-track-placement="clockmax_guides">
+            <h3 class="guide-link-title" data-i18n="guide1Title">如何同时运行多个计时器？实操指南</h3>
+            <p class="guide-link-desc" data-i18n="guide1Desc">做饭、课堂、健身的多计时器设置方法：命名、错开启动与提醒选择。</p>
+          </a>
+          <a class="guide-link-card" href="/zh/blog/daily-reminders.html" data-track-placement="clockmax_guides">
+            <h3 class="guide-link-title" data-i18n="guide2Title">把日常小事交给定时提醒</h3>
+            <p class="guide-link-desc" data-i18n="guide2Desc">喝水、起身、按时吃药，建立不靠记忆力的固定节奏。</p>
+          </a>
+          <a class="guide-link-card" href="/zh/blog/prospective-memory.html" data-track-placement="clockmax_guides">
+            <h3 class="guide-link-title" data-i18n="guide3Title">为什么我们总是忘了未来要做的事</h3>
+            <p class="guide-link-desc" data-i18n="guide3Desc">了解前瞻记忆，学会把提醒设在真正需要它的时刻。</p>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- blog-guides:end -->
+
     <section class="section" id="faq" aria-labelledby="faqTitle">
       <div class="container">
         <div class="section-head">
@@ -506,7 +532,7 @@
         <div class="cta-band">
           <h2 class="cta-band-title" id="ctaBandTitle" data-i18n="ctaBandTitle">别再错过重要的时刻</h2>
           <p class="cta-band-desc" data-i18n="ctaBandDesc">安装 Clock Max，快速设置第一个提醒。</p>
-          <a class="btn-primary" id="ctaBtn" href="https://chromewebstore.google.com/detail/amicbegakinicbbbjaocchcnphchogmk?utm_source=item-share-cb" target="_blank" rel="noopener" data-i18n="ctaBandBtn">免费添加到 Chrome</a>
+          <a class="btn-primary" id="ctaBtn" href="https://chromewebstore.google.com/detail/amicbegakinicbbbjaocchcnphchogmk?utm_source=metenk.com&utm_medium=product_page&utm_campaign=clockmax" target="_blank" rel="noopener" data-i18n="ctaBandBtn">免费添加到 Chrome</a>
         </div>
       </div>
     </section>

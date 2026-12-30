@@ -9,6 +9,7 @@
  */
 
 import howLongToFormAHabit from './how-long-to-form-a-habit/index.mjs';
+import multipleTimers from './multiple-timers.mjs';
 import realTimeReminders from './real-time-reminders.mjs';
 import walkFirst from './walk-first.mjs';
 import startCheap from './start-cheap.mjs';
@@ -104,6 +105,7 @@ function withTranslations(article) {
 }
 
 const ARTICLES_RAW = [
+  multipleTimers,
   realTimeReminders,
   howLongToFormAHabit,
   walkFirst,

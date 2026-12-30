@@ -10,7 +10,7 @@ window.METENK_I18N = {
     metaDescription: 'Clock Max privacy policy: how the app collects, uses, stores, and protects your data. Data stays local on your device.',
 
     pageTitle: 'Privacy Policy for Clock Max',
-    lastUpdated: 'Last Updated: February 9, 2026',
+    lastUpdated: 'Last Updated: December 30, 2026',
 
     introTitle: 'Introduction',
     introBody: 'Clock Max ("we", "our", or "the extension") is committed to protecting your privacy. This Privacy Policy explains how we handle information when you use our Chrome extension.',
@@ -40,6 +40,8 @@ window.METENK_I18N = {
 
     thirdPartyTitle: 'Third-Party Services',
     thirdPartyBody: 'Clock Max does not integrate with any third-party analytics, advertising, or tracking services.',
+    siteAnalyticsTitle: 'Website Analytics (This Website Only)',
+    siteAnalyticsBodyHtml: '<strong>Scope:</strong> This section applies only to the public website <strong>metenk.com</strong>, not to the Clock Max extension. Product pages and articles on this website use Google Analytics and Baidu Tongji to measure aggregate page views, referrers, and country-level location, and these services may set cookies. They never receive your alarms, timers, tasks, or extension settings. See our <a href="/privacy-policy.html">Website Privacy Policy</a> for details.',
 
     permsTitle: 'Permissions Used',
     permsIntro: 'The extension requests the following permissions for functional purposes only:',
@@ -72,7 +74,7 @@ window.METENK_I18N = {
     metaDescription: 'Clock Max 隐私政策：介绍该应用如何收集、使用、存储与保护你的数据。所有数据均仅存储在你的设备本地。',
 
     pageTitle: 'Clock Max 隐私政策',
-    lastUpdated: '最后更新日期：2026 年 2 月 9 日',
+    lastUpdated: '最后更新日期：2026 年 12 月 30 日',
 
     introTitle: '简介',
     introBody: 'Clock Max（"我们"、"我们的"或"本扩展"）致力于保护你的隐私。本隐私政策说明当你使用我们的 Chrome 扩展时，我们如何处理相关信息。',
@@ -102,6 +104,8 @@ window.METENK_I18N = {
 
     thirdPartyTitle: '第三方服务',
     thirdPartyBody: 'Clock Max 不集成任何第三方分析、广告或追踪服务。',
+    siteAnalyticsTitle: '网站流量统计（仅限本网站）',
+    siteAnalyticsBodyHtml: '<strong>适用范围：</strong>本节仅适用于公开网站 <strong>metenk.com</strong>，不适用于 Clock Max 扩展本身。本网站的产品介绍页与文章页使用 Google Analytics 和百度统计来统计汇总性的浏览量、来源页面和国家/地区分布，这些服务可能会在浏览器中设置 Cookie。它们绝不会获取你的闹钟、计时器、待办任务或扩展设置。详情见<a href="/privacy-policy.html">网站隐私政策</a>。',
 
     permsTitle: '使用的权限',
     permsIntro: '本扩展仅为实现功能而申请以下权限：',
@@ -134,7 +138,7 @@ window.METENK_I18N = {
     metaDescription: 'Política de privacidad de Clock Max: cómo la app recopila, usa, almacena y protege tus datos. Los datos permanecen en tu dispositivo.',
 
     pageTitle: 'Política de privacidad de Clock Max',
-    lastUpdated: 'Última actualización: 9 de febrero de 2026',
+    lastUpdated: 'Última actualización: 30 de diciembre de 2026',
 
     introTitle: 'Introducción',
     introBody: 'Clock Max ("nosotros", "nuestro" o "la extensión") se compromete a proteger tu privacidad. Esta política de privacidad explica cómo tratamos la información cuando usas nuestra extensión de Chrome.',
@@ -164,6 +168,8 @@ window.METENK_I18N = {
 
     thirdPartyTitle: 'Servicios de terceros',
     thirdPartyBody: 'Clock Max no se integra con ningún servicio de analítica, publicidad o seguimiento de terceros.',
+    siteAnalyticsTitle: 'Analítica del sitio web (solo este sitio)',
+    siteAnalyticsBodyHtml: '<strong>Alcance:</strong> Esta sección se aplica únicamente al sitio web público <strong>metenk.com</strong>, no a la extensión Clock Max. Las páginas de producto y los artículos de este sitio usan Google Analytics y Baidu Tongji para medir visitas agregadas, páginas de referencia y país, y estos servicios pueden establecer cookies. Nunca reciben tus alarmas, temporizadores, tareas ni ajustes de la extensión. Consulta la <a href="/privacy-policy.html">Política de privacidad del sitio web</a>.',
 
     permsTitle: 'Permisos utilizados',
     permsIntro: 'La extensión solicita los siguientes permisos únicamente con fines funcionales:',
@@ -196,7 +202,7 @@ window.METENK_I18N = {
     metaDescription: 'Política de privacidade do Clock Max: como o app coleta, usa, armazena e protege seus dados. Os dados permanecem no seu dispositivo.',
 
     pageTitle: 'Política de privacidade do Clock Max',
-    lastUpdated: 'Última atualização: 9 de fevereiro de 2026',
+    lastUpdated: 'Última atualização: 30 de dezembro de 2026',
 
     introTitle: 'Introdução',
     introBody: 'O Clock Max ("nós", "nosso" ou "a extensão") está comprometido em proteger sua privacidade. Esta política explica como tratamos as informações quando você usa nossa extensão do Chrome.',
@@ -226,6 +232,8 @@ window.METENK_I18N = {
 
     thirdPartyTitle: 'Serviços de terceiros',
     thirdPartyBody: 'O Clock Max não se integra a nenhum serviço de análise, publicidade ou rastreamento de terceiros.',
+    siteAnalyticsTitle: 'Análise de tráfego do site (somente este site)',
+    siteAnalyticsBodyHtml: '<strong>Escopo:</strong> Esta seção se aplica apenas ao site público <strong>metenk.com</strong>, não à extensão Clock Max. As páginas de produto e artigos deste site usam Google Analytics e Baidu Tongji para medir visualizações agregadas, origens de tráfego e país, e esses serviços podem definir cookies. Eles nunca recebem seus alarmes, timers, tarefas ou configurações da extensão. Consulte a <a href="/privacy-policy.html">Política de privacidade do site</a>.',
 
     permsTitle: 'Permissões utilizadas',
     permsIntro: 'A extensão solicita as seguintes permissões apenas para fins funcionais:',
@@ -258,7 +266,7 @@ window.METENK_I18N = {
     metaDescription: 'Clock Max のプライバシーポリシー：アプリがデータをどのように収集・利用・保存・保護するかを説明します。データは端末内に保存されます。',
 
     pageTitle: 'Clock Max のプライバシーポリシー',
-    lastUpdated: '最終更新日：2026年2月9日',
+    lastUpdated: '最終更新日：2026年12月30日',
 
     introTitle: 'はじめに',
     introBody: 'Clock Max（「私たち」「当社」または「本拡張機能」）は、あなたのプライバシーを保護することに努めています。本ポリシーでは、Chrome 拡張機能の利用時に情報をどのように扱うかを説明します。',
@@ -288,6 +296,8 @@ window.METENK_I18N = {
 
     thirdPartyTitle: '第三者サービス',
     thirdPartyBody: 'Clock Max は、第三者の分析・広告・トラッキングサービスと一切連携していません。',
+    siteAnalyticsTitle: 'ウェブサイトのアクセス解析（本サイトのみ）',
+    siteAnalyticsBodyHtml: '<strong>適用範囲：</strong>本節は公開ウェブサイト <strong>metenk.com</strong> にのみ適用され、Clock Max 拡張機能自体には適用されません。本サイトの製品ページと記事では、ページビュー、参照元、国・地域の集計のために Google Analytics と百度統計を使用しており、これらのサービスが Cookie を設定する場合があります。拡張機能のアラーム、タイマー、タスク、設定が送信されることは一切ありません。詳細は<a href="/privacy-policy.html">ウェブサイトのプライバシーポリシー</a>をご覧ください。',
 
     permsTitle: '使用する権限',
     permsIntro: '本拡張機能は、機能提供のためだけに次の権限を要求します：',
@@ -320,7 +330,7 @@ window.METENK_I18N = {
     metaDescription: 'Clock Max 隱私權政策：說明該應用程式如何蒐集、使用、儲存與保護你的資料。所有資料均僅儲存在你的裝置本地。',
 
     pageTitle: 'Clock Max 隱私權政策',
-    lastUpdated: '最後更新日期：2026 年 2 月 9 日',
+    lastUpdated: '最後更新日期：2026 年 12 月 30 日',
 
     introTitle: '簡介',
     introBody: 'Clock Max（「我們」、「我們的」或「本擴充功能」）致力於保護你的隱私。本隱私權政策說明當你使用我們的 Chrome 擴充功能時，我們如何處理相關資訊。',
@@ -350,6 +360,8 @@ window.METENK_I18N = {
 
     thirdPartyTitle: '第三方服務',
     thirdPartyBody: 'Clock Max 不整合任何第三方分析、廣告或追蹤服務。',
+    siteAnalyticsTitle: '網站流量統計（僅限本網站）',
+    siteAnalyticsBodyHtml: '<strong>適用範圍：</strong>本節僅適用於公開網站 <strong>metenk.com</strong>，不適用於 Clock Max 擴充功能本身。本網站的產品頁與文章頁使用 Google Analytics 和百度統計來統計彙總的瀏覽量、來源頁面與國家/地區分佈，這些服務可能會在瀏覽器中設定 Cookie。它們絕不會取得你的鬧鐘、計時器、待辦任務或擴充功能設定。詳情見<a href="/privacy-policy.html">網站隱私權政策</a>。',
 
     permsTitle: '使用的權限',
     permsIntro: '本擴充功能僅為實現功能而申請以下權限：',

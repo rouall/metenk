@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Run Multiple Timers at Once | MeTenk</title>
+  <meta name="description" content="Need a pasta timer, an oven timer, and a break timer running at the same time? Here is how to run multiple timers at once in Chrome with clear labels, staggered starts, and distinct alerts — without mental time math.">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="canonical" href="https://metenk.com/blog/multiple-timers.html">
+  <link rel="alternate" hreflang="en" href="https://metenk.com/blog/multiple-timers.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/multiple-timers.html">
+  <link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/multiple-timers.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MeTenk">
+  <meta property="og:title" content="How to Run Multiple Timers at Once | MeTenk">
+  <meta property="og:description" content="Need a pasta timer, an oven timer, and a break timer running at the same time? Here is how to run multiple timers at once in Chrome with clear labels, staggered starts, and distinct alerts — without mental time math.">
+  <meta property="og:url" content="https://metenk.com/blog/multiple-timers.html">
+  <meta property="og:image" content="https://metenk.com/resource/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="article:published_time" content="2026-12-30">
+  <meta property="article:modified_time" content="2026-12-30">
+  <meta property="article:section" content="Timers &amp; Productivity">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Run Multiple Timers at Once | MeTenk">
+  <meta name="twitter:description" content="Need a pasta timer, an oven timer, and a break timer running at the same time? Here is how to run multiple timers at once in Chrome with clear labels, staggered starts, and distinct alerts — without mental time math.">
+  <meta name="twitter:image" content="https://metenk.com/resource/og-image.png">
+  <link rel="stylesheet" href="/assets/blog.css">
+  <script defer src="/assets/analytics.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://metenk.com/#organization",
+      "name": "MeTenk",
+      "url": "https://metenk.com/",
+      "logo": "https://metenk.com/resource/icon128.png"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://metenk.com/#website",
+      "url": "https://metenk.com/",
+      "name": "MeTenk",
+      "publisher": {
+        "@id": "https://metenk.com/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://metenk.com/blog/multiple-timers.html#article",
+      "headline": "How to Run Multiple Timers at Once",
+      "description": "Need a pasta timer, an oven timer, and a break timer running at the same time? Here is how to run multiple timers at once in Chrome with clear labels, staggered starts, and distinct alerts — without mental time math.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "author": {
+        "@type": "Organization",
+        "name": "MeTenk Team",
+        "url": "https://metenk.com/about.html"
+      },
+      "publisher": {
+        "@id": "https://metenk.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://metenk.com/blog/multiple-timers.html"
+      },
+      "isPartOf": {
+        "@id": "https://metenk.com/#website"
+      },
+      "image": [
+        "https://metenk.com/resource/og-image.png"
+      ],
+      "articleSection": "Timers & Productivity",
+      "keywords": "how to run multiple timers, multiple timers at once, multi timer chrome extension, timer chrome extension, multiple timers for classroom, countdown timer with labels, kitchen timer extension, Clock Max multi timer",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "External Time Monitoring in Time-Based Prospective Memory: An Integrative Framework",
+          "datePublished": "2022",
+          "url": "https://doi.org/10.1111/cogs.13216"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Functions of External Cues in Prospective Memory",
+          "datePublished": "1995",
+          "url": "https://doi.org/10.1080/09658219508258966"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Effects of delay of prospective memory cues in an ongoing task on prospective memory task performance",
+          "datePublished": "2011",
+          "url": "https://doi.org/10.3758/s13421-011-0105-0"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Implementation intentions: Strong effects of simple plans",
+          "datePublished": "1999",
+          "url": "https://doi.org/10.1037/0003-066x.54.7.493"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Why is it so hard to do my work? The challenge of attention residue when switching between work tasks",
+          "datePublished": "2009",
+          "url": "https://doi.org/10.1016/j.obhdp.2009.04.002"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Chrome Extensions: chrome.alarms API reference",
+          "datePublished": "2026",
+          "url": "https://developer.chrome.com/docs/extensions/reference/api/alarms"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://metenk.com/blog/multiple-timers.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://metenk.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://metenk.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Run Multiple Timers at Once",
+          "item": "https://metenk.com/blog/multiple-timers.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://metenk.com/blog/multiple-timers.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I run multiple countdown timers at the same time in Chrome?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. An extension with a multi-timer list such as Clock Max lets you create several timers, label each one, and start them independently so they run simultaneously in the background."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to keep the timer tab open for the timers to work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You do not need to stare at a timer webpage. Browser extensions schedule background alerts through Chrome’s alarms API. However, your computer must stay awake and not shut down for alerts to sound."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many timers should I run at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For most people, two to five active timers is a practical limit. Beyond that, overlapping sounds create alert fatigue and you are more likely to ignore a timer that matters."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I use multiple timers for multitasking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use multiple timers to track separate external processes (like cooking, laundry, or downloads), not to do several demanding mental tasks at the same time. For focused mental work, still work on one main task at a time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do labels and sound choices matter so much?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A generic label like “Timer 2” forces you to figure out what finished after the bell rings. Labeling by action (“Drain pasta”) and using distinguishable sounds lets you act immediately, which is what implementation-intention research supports."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/">
+          <img src="/resource/icon128.png" alt="" width="26" height="26">
+          <span>MeTenk</span>
+        </a>
+        <nav class="topbar-nav" aria-label="Primary">
+          <a href="/">Product</a>
+          <a href="/blog/" class="is-active" aria-current="page">Articles</a>
+          <a href="/about.html">About</a>
+          <details class="lang-menu">
+            <summary aria-label="Language">English</summary>
+            <div class="lang-options">
+              <a href="/blog/multiple-timers.html" hreflang="en" lang="en" aria-current="page">English</a>
+              <a href="/zh/blog/multiple-timers.html" hreflang="zh-CN" lang="zh-CN">中文</a>
+            </div>
+          </details>
+        </nav>
+      </div>
+    </header>
+
+  <main>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="/blog/">Articles</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">How to Run Multiple Timers at Once</span>
+      </nav>
+
+      <article>
+        <header class="article-header">
+          <div class="eyebrow-row">
+            <span class="eyebrow">Timers &amp; Productivity</span>
+            <span class="eyebrow eyebrow--plain">9 min read</span>
+          </div>
+          <h1 class="article-title">How to Run Multiple Timers at Once</h1>
+          <p class="article-lead">Need a pasta timer, an oven timer, and a break timer running at the same time? Here is how to run multiple timers at once in Chrome with clear labels, staggered starts, and distinct alerts — without mental time math.</p>
+          <p class="article-meta"><a href="/about.html">MeTenk Team</a><span class="dot">&middot;</span>Published December 30, 2026<span class="dot">&middot;</span>9 min read</p>
+        </header>
+
+        <section class="key-points" aria-label="Key points">
+          <p class="key-points-title">Key points</p>
+          <ul>
+            <li>Use countdown timers for relative intervals from now (“in 12 minutes”), alarms for fixed clock times (“at 3:00 PM”), and stopwatches for measuring elapsed time.</li>
+            <li>Run parallel timers for external processes (oven, laundry, downloads), not to think about two mental tasks at once.</li>
+            <li>Name every timer with the action you must take when it rings (“Pasta — drain”, not “Timer 2”), and start each one when its job actually begins.</li>
+            <li>Keep active timers to two to five with clear purpose; let the browser trigger alerts in the background, and keep your computer awake.</li>
+          </ul>
+        </section>
+
+        <div class="prose">
+<p>It is 6:40 PM in the kitchen. The pasta needs another 11 minutes, the vegetables have 6 minutes left in the pan, and the oven bread should come out in 23. In a classroom it looks different: Group A has 4 minutes to finish their discussion, the next rotation starts in 12, and you promised to call time on the warm-up in 90 seconds.</p>
+<p>Both situations have the same problem. None of these durations starts at the same moment, and none of them can be solved by “I will keep an eye on the time.” The moment you try to hold three countdowns in your head, you start doing mental subtraction instead of cooking, teaching, or resting.</p>
+<p>You can solve this by running multiple timers at once — as long as each timer has a clear job, a clear label, and an alert you will actually respond to. Below is a practical guide to doing that in Chrome, including how to set it up in Clock Max and where browser timers have honest limits.</p>
+
+<h2>First, know which tool you are actually reaching for</h2>
+<p>Many timing mistakes happen because people use an alarm clock to do a timer's job, or a timer to measure elapsed time. Before opening an app, separate the three tools:</p>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Tool</th><th>What it answers</th><th>Good example</th><th>Poor example</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Countdown timer</strong></td><td>How long from now?</td><td>Boil eggs for 9 minutes</td><td>“I have to leave at 6:00 PM”</td></tr>
+      <tr><td><strong>Alarm / clock reminder</strong></td><td>What clock time is it?</td><td>Meeting reminder at 3:00 PM</td><td>Setting 18:15 for pasta, then starting cooking 4 minutes late</td></tr>
+      <tr><td><strong>Stopwatch</strong></td><td>How much time has passed?</td><td>Measure how long warm-up really took</td><td>Telling you to stop after 20 minutes by itself</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>A countdown timer starts from <em>now</em>, so it stays tied to reality when you begin late. A wall-clock alarm rings at a fixed hour regardless of when you remembered to start the food. For anything that is already underway and needs a fixed duration — steeping tea, proofing dough, a classroom discussion — use a countdown timer. If you want to understand the difference between structured focus intervals and flexible timing, we cover that in <a href="/blog/pomodoro-guide.html" data-track-placement="body">our practical Pomodoro guide</a>.</p>
+
+<h2>Why external timers beat mental countdowns</h2>
+<p>Psychologists call the ability to remember to do something at a future moment <em>prospective memory</em>. Time-based prospective memory — remembering to do something after 12 minutes — is harder than event-based cues because time has no natural shape. There is no door you walk through, no knock on the table. A 2022 integrative review of time-based prospective memory by Munaretto and colleagues emphasizes how much people rely on <strong>external time monitoring</strong> — clocks, calendars, and reminders — to bridge that gap <a href="#ref-1">[1]</a>.</p>
+<p>External cues do two jobs. First, they reduce the mental effort of repeatedly checking yourself (“how long has it been?”). Research by Vortac, Edwards, and Manning on external cues found that cues help retrieve an intended action at the moment it is needed, instead of relying on self-initiated recall <a href="#ref-2">[2]</a>. Second, they must arrive on time: McBride, Beckner, and Abney showed that delaying a prospective memory cue during an ongoing task affects performance <a href="#ref-3">[3]</a>. A timer you discover five minutes after it silently finished has already failed at its main job.</p>
+<p>There is also a decision cost. Gollwitzer's classic research on <em>implementation intentions</em> — plans in the form “when cue X happens, I will do Y” — shows that linking an action to a specific trigger works far better than vague resolve <a href="#ref-4">[4]</a>. That is why naming a timer “Drain pasta” works better than naming it “Timer 2”: the label pre-decides what you do when it rings. And because switching your attention back and forth leaves “attention residue” on your main task <a href="#ref-5">[5]</a>, you want to check <strong>one list of timers</strong>, not five browser tabs or three apps.</p>
+
+<h2>Parallel processes are fine. Parallel thinking is not.</h2>
+<p>Running multiple timers at once does not contradict single-task focus. They solve different problems.</p>
+<ul>
+  <li><strong>Parallel processes (good for multiple timers):</strong> the oven heats while rice boils and laundry finishes; a slide deck renders while a practice timer runs. These processes happen on their own. Timers watch them for you so you can work on one thing.</li>
+  <li><strong>Parallel thinking (bad even with timers):</strong> trying to write a report, answer chat messages, and plan dinner at the same time. Three timers will not make your brain able to focus on three cognitive tasks simultaneously.</li>
+</ul>
+<p>A useful rule: give a timer to things that are happening <em>outside</em> your attention. Keep your own attention on one task — we explain why in <a href="/blog/multitasking-myth.html" data-track-placement="body">why multitasking feels productive but isn't</a>.</p>
+
+<h2>How to run multiple timers at once with Clock Max</h2>
+<p>We built <strong>Clock Max</strong> with a dedicated Timer tab because switching between separate timer websites is exactly the kind of friction timers are supposed to remove. Clock Max is a free Chrome extension: it runs locally, needs no account, and works offline.</p>
+<figure class="article-figure">
+  <img src="/resource/preview-five.webp" alt="Clock Max Timer view showing Single Timer with a progress ring next to Multiple Timer with a list of labeled countdown timers" width="1024" height="640" loading="lazy" decoding="async">
+  <figcaption>Clock Max Timer view: a single timer with its progress ring on the left, and Multiple Timer mode with a list of labeled timers on the right.</figcaption>
+</figure>
+<p>Here is the workflow, from installation to running your first set:</p>
+<ol>
+  <li><strong>Add Clock Max to Chrome.</strong> Open the <a href="https://chromewebstore.google.com/detail/amicbegakinicbbbjaocchcnphchogmk?utm_source=metenk.com&amp;utm_medium=blog&amp;utm_campaign=multiple-timers&amp;utm_content=body" target="_blank" rel="noopener noreferrer" data-track-placement="body">Clock Max page on the Chrome Web Store</a> and click <strong>Add to Chrome</strong>. After installation, click the Clock Max icon in the browser toolbar.</li>
+  <li><strong>Open the Timer tab.</strong> At the bottom of the popup you will see four tabs: <strong>Alarm</strong>, <strong>World Clock</strong>, <strong>Stopwatch</strong>, and <strong>Timer</strong>. Choose <strong>Timer</strong> — it is separate from Alarm, so countdowns will not clutter your morning wake-up alarms.</li>
+  <li><strong>Use Multiple Timer view to create your set.</strong> The Timer section supports single timers and a multiple-timer list. In Multiple Timer view, each timer appears as a row with its duration, a label underneath, and its own play button on the right. Use the <strong>+</strong> button to add a new timer, or start from one of the quick preset buttons (such as 5, 10, or 30 minutes) and adjust from there.</li>
+  <li><strong>Label each timer with the action, not a number.</strong> Replace default names like <code>New Timer</code> with specific labels: <code>Pasta</code>, <code>Vegetables</code>, <code>Oven</code> — or better, include the action: <code>Pasta — drain</code>, <code>Tea — remove leaves</code>. Custom labels for each timer are supported, and when three timers ring in the same afternoon, the label is the difference between acting immediately and guessing.</li>
+  <li><strong>Start each timer when its real process begins.</strong> Tap the play control on each timer row as its task starts. You do not need to start them all together. If rice goes on at 6:05 and vegetables go into the pan at 6:22, start the rice timer at 6:05 and the vegetable timer at 6:22 — no mental offset math needed. A visual progress ring and remaining-time display let you glance at the list without opening another app.</li>
+  <li><strong>Set notifications so you hear and see the right alert.</strong> Clock Max lets you choose notification sounds and volume, choose between popup or tab notifications, configure ring duration, and snooze alerts. Give timers that guard heat or safety a clear sound, and a gentler sound to soft breaks. In Chrome's background extension system, alerts are scheduled through the browser's alarms infrastructure so they are not tied to keeping one timer webpage open in front of you <a href="#ref-6">[6]</a>.</li>
+  <li><strong>Reset or clean up finished timers.</strong> Once a dish is served or a round is over, stop and clear timers you no longer need. Reusing a clearly labeled list next time is faster than creating a brand-new set from scratch.</li>
+</ol>
+<p>You can read more about Clock Max's schedules and local storage on the <a href="/clockmax.html" data-track-placement="body">Clock Max product page</a>.</p>
+
+<h2>Four setups you can copy today</h2>
+<h3>1. Cooking three things on one stove and oven</h3>
+<p>Create three timers labeled by action: <code>Pasta 11m</code>, <code>Pan 6m</code>, <code>Oven 23m</code>. Start each only when its food goes in. Give the oven timer a sound you can hear over kitchen noise. Stagger the end times by at least a minute where the recipe allows, so you are not asked to drain pasta, flip vegetables, and take out a hot tray in the exact same second.</p>
+<p><strong>Safety note:</strong> timers remind you; they do not supervise heat. Never leave a stove or oven unattended just because a timer is running.</p>
+
+<h3>2. Classroom groups, workshops, and exams</h3>
+<p>Teachers often need overlapping clocks: a 10-minute group task, a 2-minute warning before cleanup, and a 15-minute quiz window. Set a timer for each activity with labels your students understand (<code>Group work</code>, <code>Clean up</code>, <code>Quiz</code>). Keep the timer list visible or pair it with a clear sound cue, and tell students what a warning tone versus a final tone means before starting. Because Clock Max runs in Chrome on a laptop connected to a classroom projector, you do not need to install a separate desktop classroom app.</p>
+
+<h3>3. Workout intervals and rest periods</h3>
+<p>For strength training, set rest timers such as <code>Rest A 90s</code> and <code>Rest B 3m</code> so you do not drift from a 90-second rest into a four-minute phone scroll. For circuits, use short countdowns for work and recovery blocks and start each with one tap. For precision sports timing or officiating, use a dedicated sports timer; browser timers are best for training structure and rest discipline.</p>
+
+<h3>4. Desk work with background processes</h3>
+<p>Keep your main work in one focus block, and give external processes their own timers: <code>Export render</code> (12 minutes), <code>Laundry switch</code> (38 minutes), <code>Stand up</code> (50 minutes). Notice the difference: you are not trying to think about laundry while writing — the timer thinks about time <em>for</em> you, and only interrupts when there is a real action to take. For a daily routine of water, posture, and medication reminders at fixed times, see <a href="/blog/daily-reminders.html" data-track-placement="body">how to handle daily reminders without relying on memory</a>.</p>
+
+<h2>Honest limits: five things that can trip up browser timers</h2>
+<ol>
+  <li><strong>Sleep and shutdown stop timers.</strong> No timer running on a computer can ring while the computer is powered off or fully asleep. Before relying on a long timer, make sure your laptop lid and power settings will not put the machine to sleep mid-countdown. For waking up in the morning, use a dedicated bedside or phone alarm as your primary device.</li>
+  <li><strong>System Do Not Disturb can hide alerts.</strong> Windows Focus, macOS Focus, or browser notification permission settings can suppress notification banners or sounds. If a timer seemed silent, check that Chrome has permission to send notifications and that your system's Focus or Do Not Disturb mode allows them.</li>
+  <li><strong>Too many ringing timers become noise.</strong> Software lets you create many timers, but your attention has a limit. In practice, two to five active countdowns is a comfortable working set for most people. More than that, and you start ignoring the sound — which defeats the cue itself.</li>
+  <li><strong>A label like “Timer 2” is not an instruction.</strong> Ten seconds after a bell rings, you should know the next physical step without re-reading notes. Write the verb: drain, flip, switch, stretch, submit.</li>
+  <li><strong>Medication and medical timing need a backup.</strong> A browser timer can help remind you during the day, but it is not a medical device and cannot replace a clinician's instructions or a dedicated alarm you rely on overnight. Also make sure you know the snooze settings of any tool you use for time-sensitive reminders — for a broader system, read about <a href="/blog/prospective-memory.html" data-track-placement="body">prospective memory and external reminders</a>.</li>
+</ol>
+
+<h2>A simple starting template</h2>
+<p>If you only try one thing today, try this three-timer template the next time you cook or run a workshop:</p>
+<ul>
+  <li><strong>Main timer</strong> — the total duration of the main task (for example, 20 minutes).</li>
+  <li><strong>Prep timer</strong> — the shorter process happening alongside it (for example, 8 minutes).</li>
+  <li><strong>Check timer</strong> — an early look before the deadline (for example, at 15 minutes of a 20-minute task), so you can adjust instead of discovering a problem when time is up.</li>
+</ul>
+<p>Give each an action label, start each when its process starts, and let the timers do the remembering. If you want an overview of how Clock Max pairs timers with alarms and to-dos, visit <a href="/clockmax.html" data-track-placement="body">Clock Max on metenk.com</a>.</p>
+        </div>
+
+        <section class="references-section" aria-labelledby="references-title">
+          <h2 class="section-heading" id="references-title">References &amp; sources</h2>
+          <ol class="references-list">
+            <li class="reference-item" id="ref-1">
+              <p class="reference-citation">Munaretto, G., Stragà, M., Mäntylä, T., Mioni, G., &amp; Del Missier, F. (2022). <cite>External Time Monitoring in Time-Based Prospective Memory: An Integrative Framework</cite>. Cognitive Science, 46(12), e13216.</p>
+              <p class="reference-links"><a href="https://doi.org/10.1111/cogs.13216" target="_blank" rel="noopener noreferrer">https://doi.org/10.1111/cogs.13216</a></p>
+              <p class="reference-note">An integrative framework showing that remembering to act at a future time or after an interval depends heavily on external time monitoring — checking or being cued by clocks and reminders — rather than an internal sense of elapsed time alone.</p>
+            </li>
+            <li class="reference-item" id="ref-2">
+              <p class="reference-citation">Vortac, O. U., Edwards, M. B., &amp; Manning, C. A. (1995). <cite>Functions of External Cues in Prospective Memory</cite>. Memory, 3(2), 201–219.</p>
+              <p class="reference-links"><a href="https://doi.org/10.1080/09658219508258966" target="_blank" rel="noopener noreferrer">https://doi.org/10.1080/09658219508258966</a></p>
+              <p class="reference-note">Examines how external cues support prospective memory by prompting retrieval of an intention at the right moment, reducing the load of self-initiated retrieval.</p>
+            </li>
+            <li class="reference-item" id="ref-3">
+              <p class="reference-citation">McBride, D. M., Beckner, J. K., &amp; Abney, D. H. (2011). <cite>Effects of delay of prospective memory cues in an ongoing task on prospective memory task performance</cite>. Memory &amp; Cognition, 39(7), 1222–1231.</p>
+              <p class="reference-links"><a href="https://doi.org/10.3758/s13421-011-0105-0" target="_blank" rel="noopener noreferrer">https://doi.org/10.3758/s13421-011-0105-0</a></p>
+              <p class="reference-note">Shows that delaying a prospective memory cue during an ongoing task changes and can degrade prospective memory performance — a signal that arrives after the moment of need does less work.</p>
+            </li>
+            <li class="reference-item" id="ref-4">
+              <p class="reference-citation">Gollwitzer, P. M. (1999). <cite>Implementation intentions: Strong effects of simple plans</cite>. American Psychologist, 54(7), 493–503.</p>
+              <p class="reference-links"><a href="https://doi.org/10.1037/0003-066x.54.7.493" target="_blank" rel="noopener noreferrer">https://doi.org/10.1037/0003-066x.54.7.493</a></p>
+              <p class="reference-note">Classic review of implementation intentions (“if situation X occurs, then I will do Y”), which delegate control of an action to a specified cue instead of relying on in-the-moment willpower.</p>
+            </li>
+            <li class="reference-item" id="ref-5">
+              <p class="reference-citation">Leroy, S. (2009). <cite>Why is it so hard to do my work? The challenge of attention residue when switching between work tasks</cite>. Organizational Behavior and Human Decision Processes, 109(2), 168–181.</p>
+              <p class="reference-links"><a href="https://doi.org/10.1016/j.obhdp.2009.04.002" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.obhdp.2009.04.002</a></p>
+              <p class="reference-note">Demonstrates attention residue: switching back and forth between unfinished tasks leaves part of your attention behind on the previous task and lowers performance.</p>
+            </li>
+            <li class="reference-item" id="ref-6">
+              <p class="reference-citation">Chrome for Developers (2026). <cite>Chrome Extensions: chrome.alarms API reference</cite>. Official Chrome Extensions documentation (last updated December 4, 2026).</p>
+              <p class="reference-links"><a href="https://developer.chrome.com/docs/extensions/reference/api/alarms" target="_blank" rel="noopener noreferrer">https://developer.chrome.com/docs/extensions/reference/api/alarms</a></p>
+              <p class="reference-note">Official reference for background alarm scheduling in extensions: alarms deliver events to extension background code so timing does not depend on keeping a webpage open in front of you.</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="faq-section" aria-labelledby="faq-title">
+          <h2 class="section-heading" id="faq-title">Frequently asked questions</h2>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>Can I run multiple countdown timers at the same time in Chrome?</summary>
+              <p class="faq-answer">Yes. An extension with a multi-timer list such as Clock Max lets you create several timers, label each one, and start them independently so they run simultaneously in the background.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Do I need to keep the timer tab open for the timers to work?</summary>
+              <p class="faq-answer">You do not need to stare at a timer webpage. Browser extensions schedule background alerts through Chrome’s alarms API. However, your computer must stay awake and not shut down for alerts to sound.</p>
+            </details>
+            <details class="faq-item">
+              <summary>How many timers should I run at once?</summary>
+              <p class="faq-answer">For most people, two to five active timers is a practical limit. Beyond that, overlapping sounds create alert fatigue and you are more likely to ignore a timer that matters.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Should I use multiple timers for multitasking?</summary>
+              <p class="faq-answer">Use multiple timers to track separate external processes (like cooking, laundry, or downloads), not to do several demanding mental tasks at the same time. For focused mental work, still work on one main task at a time.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Why do labels and sound choices matter so much?</summary>
+              <p class="faq-answer">A generic label like “Timer 2” forces you to figure out what finished after the bell rings. Labeling by action (“Drain pasta”) and using distinguishable sounds lets you act immediately, which is what implementation-intention research supports.</p>
+            </details>
+          </div>
+        </section>
+
+        <aside class="cta-panel" aria-label="Clock Max">
+          <p class="cta-kicker">Clock Max</p>
+          <h2 class="cta-title">Let Clock Max remember the timing</h2>
+          <p class="cta-text">Clock Max is a free Chrome extension with recurring reminders, a world clock, countdown timers, and a to-do list. No account, and your data stays in your browser.</p>
+          <div class="store-row">
+            <a class="store-btn" href="https://chromewebstore.google.com/detail/amicbegakinicbbbjaocchcnphchogmk?utm_source=metenk.com&amp;utm_medium=blog&amp;utm_campaign=multiple-timers&amp;utm_content=bottom_cta" data-track-placement="bottom_cta" target="_blank" rel="noopener noreferrer">
+              <img src="/resource/chromeicon.png" alt="" width="16" height="16">
+              <span>Add to Chrome</span>
+            </a>
+          </div>
+          <a class="cta-more" href="/clockmax.html" data-track-placement="bottom_cta_more">See Clock Max &rarr;</a>
+        </aside>
+      </article>
+
+        <section class="related" aria-label="Read next">
+          <p class="related-label">Read next</p>
+          <div class="related-list">
+            <a class="related-card" href="/blog/pomodoro-break.html">
+              <p class="related-label">Recovery &amp; Rhythm</p>
+              <h2 class="related-title">The Five Minutes After the Bell</h2>
+              <p class="related-desc">Most people focus on the 25 minutes and spend the break answering messages. The five minutes after the bell are what keep the method from turning into another grind.</p>
+            </a>
+            <a class="related-card" href="/blog/daily-reminders.html">
+              <p class="related-label">Daily Rhythm</p>
+              <h2 class="related-title">The Small Daily Things Shouldn't Depend on Remembering</h2>
+              <p class="related-desc">Water, standing up, medicine on time — the things with no deadline and no one chasing you are the easiest to forget. Why they slip, and how a fixed rhythm plus a few well-designed reminders solves it.</p>
+            </a>
+            <a class="related-card" href="/blog/prospective-memory.html">
+              <p class="related-label">Memory &amp; Reminders</p>
+              <h2 class="related-title">You Don't Have a Bad Memory. You're Just Asking Your Brain to Hold Too Much.</h2>
+              <p class="related-desc">Most forgotten tasks are not a memory problem — they are prospective memory left without an external cue. Why your brain is bad at holding future to-dos, and how to set reminders that actually ring at the right moment.</p>
+            </a>
+          </div>
+        </section>
+    </div>
+  </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <span>&copy; 2026 MeTenk</span>
+        <nav class="site-footer-links" aria-label="Footer">
+          <a href="/">Home</a>
+          <a href="/blog/">Articles</a>
+          <a href="/about.html">About</a>
+          <a href="/clockmax.html">Clock Max</a>
+          <a href="/privacy-policy.html">Privacy</a>
+        </nav>
+      </div>
+    </footer>
+</body>
+</html>

@@ -30,7 +30,7 @@ window.METENK_I18N = {
     featureWorldTitle: 'World clock',
     featureWorldDesc: 'Keep an eye on several time zones at once — useful for remote teams, travel, and calls across regions.',
     featureTimerTitle: 'Timers & stopwatch',
-    featureTimerDesc: 'Run countdown timers and a stopwatch with lap records. Ideal for cooking, workouts, and focused work sessions.',
+    featureTimerDesc: 'Run multiple countdown timers at once with custom labels and progress rings, plus a stopwatch with lap records.',
     featureTodoTitle: 'Built-in to-do list',
     featureTodoDesc: 'Capture tasks next to your reminders, check them off as you go, and keep your day in one place.',
 
@@ -116,6 +116,15 @@ window.METENK_I18N = {
     ctaBandDesc: 'Install Clock Max and quickly set your first reminder.',
     ctaBandBtn: "Add to Chrome — it's free",
 
+    guidesTitle: 'Practical timer & reminder guides',
+    guidesSubtitle: 'Step-by-step setups backed by real research and everyday scenarios.',
+    guide1Title: 'How to Run Multiple Timers at Once',
+    guide1Desc: 'Run parallel countdowns for cooking, classes, and workouts with clear labels and alerts.',
+    guide2Title: 'Daily Reminders Without Mental Load',
+    guide2Desc: 'A calm rhythm for water, standing up, and medication on time.',
+    guide3Title: 'Why You Forget Future Tasks',
+    guide3Desc: 'How prospective memory works and how to set reminders that ring at the right moment.',
+
     footerHome: 'Home',
     footerPrivacy: 'Privacy Policy',
     footerProduct: 'Clock Max',
@@ -147,7 +156,7 @@ window.METENK_I18N = {
     featureWorldTitle: '世界时钟',
     featureWorldDesc: '同时查看多个时区，远程协作、出差与跨区域通话都心里有数。',
     featureTimerTitle: '计时器与秒表',
-    featureTimerDesc: '倒计时、秒表与计次记录，适合烹饪、健身和专注工作。',
+    featureTimerDesc: '多个倒计时同时运行（支持自定义标签与进度环），另有带计次记录的秒表，适合烹饪、课堂和健身。',
     featureTodoTitle: '内置待办清单',
     featureTodoDesc: '把任务和提醒放在一起，随时勾选完成，一天的事一处管好。',
 
@@ -233,6 +242,15 @@ window.METENK_I18N = {
     ctaBandDesc: '安装 Clock Max，快速设置第一个提醒。',
     ctaBandBtn: '免费添加到 Chrome',
 
+    guidesTitle: '实用计时与提醒指南',
+    guidesSubtitle: '结合真实研究和生活场景的操作指南。',
+    guide1Title: '如何同时运行多个计时器？实操指南',
+    guide1Desc: '做饭、课堂、健身的多计时器设置方法：命名、错开启动与提醒选择。',
+    guide2Title: '把日常小事交给定时提醒',
+    guide2Desc: '喝水、起身、按时吃药，建立不靠记忆力的固定节奏。',
+    guide3Title: '为什么我们总是忘了未来要做的事',
+    guide3Desc: '了解前瞻记忆，学会把提醒设在真正需要它的时刻。',
+
     footerHome: '首页',
     footerPrivacy: '隐私政策',
     footerProduct: 'Clock Max',
@@ -264,7 +282,7 @@ window.METENK_I18N = {
     featureWorldTitle: 'Reloj mundial',
     featureWorldDesc: 'Consulta varias zonas horarias a la vez: útil para equipos remotos, viajes y llamadas entre regiones.',
     featureTimerTitle: 'Temporizadores y cronómetro',
-    featureTimerDesc: 'Temporizadores de cuenta atrás y un cronómetro con registro de vueltas. Ideal para cocinar, entrenar y para sesiones de trabajo concentrado.',
+    featureTimerDesc: 'Varios temporizadores en marcha a la vez con etiquetas personalizadas y anillos de progreso, además de cronómetro con vueltas.',
     featureTodoTitle: 'Lista de tareas integrada',
     featureTodoDesc: 'Apunta tareas junto a tus recordatorios, márcalas al terminarlas y mantén tu día en un solo lugar.',
 
@@ -350,6 +368,15 @@ window.METENK_I18N = {
     ctaBandDesc: 'Instala Clock Max y configura tu primer recordatorio en segundos.',
     ctaBandBtn: 'Añadir a Chrome — es gratis',
 
+    guidesTitle: 'Guías prácticas de temporizadores y recordatorios',
+    guidesSubtitle: 'Configuraciones paso a paso basadas en investigación real y escenarios cotidianos.',
+    guide1Title: 'Cómo usar varios temporizadores a la vez',
+    guide1Desc: 'Cuenta atrás simultáneas para cocinar, clases y entrenamiento con etiquetas y alertas claras.',
+    guide2Title: 'Recordatorios diarios sin carga mental',
+    guide2Desc: 'Un ritmo tranquilo para beber agua, levantarse y tomar medicación a tiempo.',
+    guide3Title: 'Por qué olvidamos tareas futuras',
+    guide3Desc: 'Cómo funciona la memoria prospectiva y cómo programar avisos en el momento adecuado.',
+
     footerHome: 'Inicio',
     footerPrivacy: 'Política de privacidad',
     footerProduct: 'Clock Max',
@@ -381,7 +408,7 @@ window.METENK_I18N = {
     featureWorldTitle: 'Relógio mundial',
     featureWorldDesc: 'Acompanhe vários fusos horários ao mesmo tempo — útil para equipes remotas, viagens e chamadas entre regiões.',
     featureTimerTitle: 'Timers e cronômetro',
-    featureTimerDesc: 'Timers de contagem regressiva e cronômetro com registro de voltas. Ideal para cozinhar, treinar e fazer sessões de trabalho focado.',
+    featureTimerDesc: 'Vários timers ao mesmo tempo com rótulos personalizados e anéis de progresso, além de cronômetro com voltas.',
     featureTodoTitle: 'Lista de tarefas integrada',
     featureTodoDesc: 'Anote tarefas ao lado dos seus lembretes, marque conforme conclui e mantenha o dia em um só lugar.',
 
@@ -467,6 +494,15 @@ window.METENK_I18N = {
     ctaBandDesc: 'Instale o Clock Max e configure seu primeiro lembrete em segundos.',
     ctaBandBtn: 'Adicionar ao Chrome — é grátis',
 
+    guidesTitle: 'Guias práticos de timers e lembretes',
+    guidesSubtitle: 'Configurações passo a passo baseadas em pesquisas e situações do dia a dia.',
+    guide1Title: 'Como usar vários timers ao mesmo tempo',
+    guide1Desc: 'Contagens regressivas paralelas para cozinhar, aulas e treinos com rótulos e alertas claros.',
+    guide2Title: 'Lembretes diários sem carga mental',
+    guide2Desc: 'Um ritmo tranquilo para água, levantar e tomar remédio na hora.',
+    guide3Title: 'Por que esquecemos tarefas futuras',
+    guide3Desc: 'Como funciona a memória prospectiva e como definir lembretes que tocam na hora certa.',
+
     footerHome: 'Início',
     footerPrivacy: 'Política de privacidade',
     footerProduct: 'Clock Max',
@@ -498,7 +534,7 @@ window.METENK_I18N = {
     featureWorldTitle: '世界時計',
     featureWorldDesc: '複数のタイムゾーンを同時に確認。リモートチーム、出張、海外との通話に便利です。',
     featureTimerTitle: 'タイマーとストップウォッチ',
-    featureTimerDesc: 'カウントダウンタイマーとラップ記録付きストップウォッチ。料理、運動、集中作業に最適です。',
+    featureTimerDesc: 'ラベルとプログレスリング付きの複数タイマーを同時実行。ラップ記録つきストップウォッチも搭載。',
     featureTodoTitle: 'ToDo リスト内蔵',
     featureTodoDesc: 'リマインダーの隣にタスクを書き留め、終わったらチェック。1 日の予定を 1 か所にまとめられます。',
 
@@ -584,6 +620,15 @@ window.METENK_I18N = {
     ctaBandDesc: 'Clock Max をインストールして、最初のリマインダーをすぐに設定しましょう。',
     ctaBandBtn: 'Chrome に追加 — 無料',
 
+    guidesTitle: 'タイマーとリマインダーの実用ガイド',
+    guidesSubtitle: '研究と日常のシーンに基づいた、ステップごとの設定ガイド。',
+    guide1Title: '複数のタイマーを同時に使う方法',
+    guide1Desc: '料理・授業・運動に、名前とアラート付きのカウントダウンを並行して設定。',
+    guide2Title: '頭を使わない日常リマインダー',
+    guide2Desc: '水分補給・立つ・服薬を落ち着いたリズムでこなす。',
+    guide3Title: '未来の用事を忘れてしまう理由',
+    guide3Desc: '前向き記憶の仕組みと、必要な瞬間に鳴るリマインダーの設定法。',
+
     footerHome: 'ホーム',
     footerPrivacy: 'プライバシーポリシー',
     footerProduct: 'Clock Max',
@@ -615,7 +660,7 @@ window.METENK_I18N = {
     featureWorldTitle: '世界時鐘',
     featureWorldDesc: '同時檢視多個時區，遠端協作、出差與跨區域通話都心裡有數。',
     featureTimerTitle: '計時器與碼錶',
-    featureTimerDesc: '倒數計時、碼錶與計次紀錄，適合烹飪、健身和專注工作。',
+    featureTimerDesc: '多個倒數計時同時執行（支援自訂標籤與進度環），另有附計次紀錄的碼錶。',
     featureTodoTitle: '內建待辦清單',
     featureTodoDesc: '把任務和提醒放在一起，隨時勾選完成，一天的事一處管好。',
 
@@ -700,6 +745,15 @@ window.METENK_I18N = {
     ctaBandTitle: '別再錯過重要的時刻',
     ctaBandDesc: '安裝 Clock Max，快速設定第一個提醒。',
     ctaBandBtn: '免費加入 Chrome',
+
+    guidesTitle: '實用計時與提醒指南',
+    guidesSubtitle: '結合真實研究與日常場景的操作指南。',
+    guide1Title: '如何同時運行多個計時器？實操指南',
+    guide1Desc: '做飯、課堂、健身的多計時器設定方法。',
+    guide2Title: '把日常小事交給定時提醒',
+    guide2Desc: '喝水、起身、按時服藥，建立不靠記憶力的固定節奏。',
+    guide3Title: '為什麼我們總是忘了未來要做的事',
+    guide3Desc: '了解前瞻記憶，學會把提醒設在真正需要的時刻。',
 
     footerHome: '首頁',
     footerPrivacy: '隱私權政策',

@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>如何同时运行多个计时器？做饭、课堂、健身与并行任务实操指南 | MeTenk</title>
+  <meta name="description" content="锅里煮着面、烤箱在烤菜、还想卡个起身活动的时间，怎么同时运行多个计时器而不乱？这篇讲清多计时器的设置方法、命名与提醒策略、Chrome 实操步骤和容易踩的坑。">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="canonical" href="https://metenk.com/zh/blog/multiple-timers.html">
+  <link rel="alternate" hreflang="en" href="https://metenk.com/blog/multiple-timers.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/multiple-timers.html">
+  <link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/multiple-timers.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MeTenk">
+  <meta property="og:title" content="如何同时运行多个计时器？做饭、课堂、健身与并行任务实操指南 | MeTenk">
+  <meta property="og:description" content="锅里煮着面、烤箱在烤菜、还想卡个起身活动的时间，怎么同时运行多个计时器而不乱？这篇讲清多计时器的设置方法、命名与提醒策略、Chrome 实操步骤和容易踩的坑。">
+  <meta property="og:url" content="https://metenk.com/zh/blog/multiple-timers.html">
+  <meta property="og:image" content="https://metenk.com/resource/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="article:published_time" content="2026-12-30">
+  <meta property="article:modified_time" content="2026-12-30">
+  <meta property="article:section" content="计时与效率">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="如何同时运行多个计时器？做饭、课堂、健身与并行任务实操指南 | MeTenk">
+  <meta name="twitter:description" content="锅里煮着面、烤箱在烤菜、还想卡个起身活动的时间，怎么同时运行多个计时器而不乱？这篇讲清多计时器的设置方法、命名与提醒策略、Chrome 实操步骤和容易踩的坑。">
+  <meta name="twitter:image" content="https://metenk.com/resource/og-image.png">
+  <link rel="stylesheet" href="/assets/blog.css">
+  <script defer src="/assets/analytics.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://metenk.com/#organization",
+      "name": "MeTenk",
+      "url": "https://metenk.com/",
+      "logo": "https://metenk.com/resource/icon128.png"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://metenk.com/zh/#website",
+      "url": "https://metenk.com/zh/",
+      "name": "MeTenk",
+      "publisher": {
+        "@id": "https://metenk.com/#organization"
+      },
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://metenk.com/zh/blog/multiple-timers.html#article",
+      "headline": "如何同时运行多个计时器？做饭、课堂、健身与并行任务实操指南",
+      "description": "锅里煮着面、烤箱在烤菜、还想卡个起身活动的时间，怎么同时运行多个计时器而不乱？这篇讲清多计时器的设置方法、命名与提醒策略、Chrome 实操步骤和容易踩的坑。",
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "author": {
+        "@type": "Organization",
+        "name": "MeTenk 团队",
+        "url": "https://metenk.com/zh/about.html"
+      },
+      "publisher": {
+        "@id": "https://metenk.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://metenk.com/zh/blog/multiple-timers.html"
+      },
+      "isPartOf": {
+        "@id": "https://metenk.com/zh/#website"
+      },
+      "image": [
+        "https://metenk.com/resource/og-image.png"
+      ],
+      "articleSection": "计时与效率",
+      "keywords": "如何同时运行多个计时器, 多计时器插件, 多个计时器同时计时, chrome计时器插件, 电脑倒计时器, 课堂计时器, 厨房计时器软件, Clock Max 多计时器",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "External Time Monitoring in Time-Based Prospective Memory: An Integrative Framework",
+          "datePublished": "2022",
+          "url": "https://doi.org/10.1111/cogs.13216"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Functions of External Cues in Prospective Memory",
+          "datePublished": "1995",
+          "url": "https://doi.org/10.1080/09658219508258966"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Effects of delay of prospective memory cues in an ongoing task on prospective memory task performance",
+          "datePublished": "2011",
+          "url": "https://doi.org/10.3758/s13421-011-0105-0"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Implementation intentions: Strong effects of simple plans",
+          "datePublished": "1999",
+          "url": "https://doi.org/10.1037/0003-066x.54.7.493"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Why is it so hard to do my work? The challenge of attention residue when switching between work tasks",
+          "datePublished": "2009",
+          "url": "https://doi.org/10.1016/j.obhdp.2009.04.002"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Chrome Extensions: chrome.alarms API reference",
+          "datePublished": "2026",
+          "url": "https://developer.chrome.com/docs/extensions/reference/api/alarms"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://metenk.com/zh/blog/multiple-timers.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://metenk.com/zh/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "文章",
+          "item": "https://metenk.com/zh/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "如何同时运行多个计时器？做饭、课堂、健身与并行任务实操指南",
+          "item": "https://metenk.com/zh/blog/multiple-timers.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://metenk.com/zh/blog/multiple-timers.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Chrome 里可以同时运行多个倒计时器吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。像 Clock Max 这样带多计时器列表的扩展，允许你创建多个计时器、分别命名，并各自独立点启动，让它们同时在后台运行。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "计时器运行时，必须一直停留在计时器页面吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要一直把计时网页放在前台。浏览器扩展通过 Chrome 后台 alarms 调度来触发提醒。但电脑必须保持开机且不能进入睡眠，计时器才能在设定时刻响起。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "同时开几个计时器最合适？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "对大多数人来说，2～5 个正在运行的计时器是比较实用的范围。再多的话，重叠铃声很容易造成提醒疲劳，真正重要的提醒也容易被忽略。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "多计时器适合用来做“多任务并行”吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "适合盯多个并行的外部过程（做饭、洗衣、文件导出），不适合逼自己同时思考多份脑力任务。需要动脑的主工作，还是一次专注做一件效果最好。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么计时器标签和铃声设置很重要？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "“计时器 2”这种标签响了你还得反应一下它代表什么。改成动作标签（如“捞出面条”）并让关键任务有更清楚的提示音，能让你一听一看就知道下一步做什么，减少漏处理。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/zh/">
+          <img src="/resource/icon128.png" alt="" width="26" height="26">
+          <span>MeTenk</span>
+        </a>
+        <nav class="topbar-nav" aria-label="主导航">
+          <a href="/zh/">产品</a>
+          <a href="/zh/blog/" class="is-active" aria-current="page">文章</a>
+          <a href="/zh/about.html">关于</a>
+          <details class="lang-menu">
+            <summary aria-label="语言">中文</summary>
+            <div class="lang-options">
+              <a href="/blog/multiple-timers.html" hreflang="en" lang="en">English</a>
+              <a href="/zh/blog/multiple-timers.html" hreflang="zh-CN" lang="zh-CN" aria-current="page">中文</a>
+            </div>
+          </details>
+        </nav>
+      </div>
+    </header>
+
+  <main>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="面包屑导航">
+        <a href="/zh/">首页</a>
+        <span aria-hidden="true">/</span>
+        <a href="/zh/blog/">文章</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">如何同时运行多个计时器？做饭、课堂、健身与并行任务实操指南</span>
+      </nav>
+
+      <article>
+        <header class="article-header">
+          <div class="eyebrow-row">
+            <span class="eyebrow">计时与效率</span>
+            <span class="eyebrow eyebrow--plain">约 8 分钟读完</span>
+          </div>
+          <h1 class="article-title">如何同时运行多个计时器？做饭、课堂、健身与并行任务实操指南</h1>
+          <p class="article-lead">锅里煮着面、烤箱在烤菜、还想卡个起身活动的时间，怎么同时运行多个计时器而不乱？这篇讲清多计时器的设置方法、命名与提醒策略、Chrome 实操步骤和容易踩的坑。</p>
+          <p class="article-meta"><a href="/zh/about.html">MeTenk 团队</a><span class="dot">&middot;</span>发布于 2026 年 12 月 30 日<span class="dot">&middot;</span>约 8 分钟读完</p>
+        </header>
+
+        <section class="key-points" aria-label="要点">
+          <p class="key-points-title">要点</p>
+          <ul>
+            <li>相对时长用倒计时器（“再过 12 分钟”），固定钟点用闹钟（“下午 3 点”），需要测量实际耗时用秒表。</li>
+            <li>多个计时器适合同时盯“外部过程”（烤箱、洗衣机、下载进度），不适合让你同时思考两件脑力任务。</li>
+            <li>每个计时器都用“响铃后要做的动作”命名（如“捞面”，而不是“计时器 2”），并在事情真正开始时分别启动。</li>
+            <li>同时运行的计时器控制在 2～5 个以内、各司其职；让扩展在后台响铃，并保持电脑不进入睡眠。</li>
+          </ul>
+        </section>
+
+        <div class="prose">
+<p>晚上 6 点 40 分，厨房里正忙得不可开交：锅里的面还要煮 11 分钟，平底锅里的青菜还剩 6 分钟，烤箱里的面包 23 分钟后出炉。换到课堂上也是一样：A 组讨论还剩 4 分钟，再过 12 分钟要轮换下一组，而 90 秒后的热身环节需要叫停。</p>
+<p>这两件事的共同点是：它们的起始时刻不一样、结束时刻也不一样，靠“我盯着点时间”根本盯不住。只要你在脑子里同时装下三个倒计时，你就不再专心做饭或上课了，而是在不停做心算。</p>
+<p>解决办法就是同时运行多个计时器——前提是每个计时器都有明确的任务、清楚的标签，以及响了以后你真会处理的提醒。下面这篇讲清楚：怎么在 Chrome 里用 Clock Max 设置多计时器，怎么用心理学研究里的方法减少漏接提醒，以及浏览器计时器有哪些必须知道的边界。</p>
+
+<h2>第一步：先分清倒计时器、闹钟和秒表</h2>
+<p>很多人计时出错，不是工具不好用，而是拿闹钟干了倒计时器的活。动手设置之前，先把三种工具分清楚：</p>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>工具</th><th>回答的问题</th><th>适合的场景</th><th>容易踩坑的用法</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>倒计时器</strong></td><td>从现在起还有多久？</td><td>鸡蛋煮 9 分钟</td><td>想“下午 6 点必须出门”却开了倒计时</td></tr>
+      <tr><td><strong>闹钟 / 定时提醒</strong></td><td>到几点几分了？</td><td>下午 3 点开会提醒</td><td>设 18:15 煮面，结果晚了 4 分钟才下锅</td></tr>
+      <tr><td><strong>秒表</strong></td><td>实际已经过了多久？</td><td>记录热身实际花了多久</td><td>指望它自己到 20 分钟响铃</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>倒计时器从“现在”往后推，晚开始 3 分钟就晚响 3 分钟，始终跟着现实走。固定闹钟则只认钟点，不会因为你晚下锅而顺延。泡茶、发面、课堂讨论这类“事情一旦开始就持续固定时长”的过程，用倒计时器最准确。至于工作专注本身的节奏怎么定，可以看看我们的<a href="/zh/blog/pomodoro-guide.html" data-track-placement="body">番茄工作法实操指南</a>。</p>
+
+<h2>为什么外部计时比“脑子记着时间”靠谱</h2>
+<p>心理学把“记得在未来某个时刻做一件事”叫<strong>前瞻记忆</strong>。其中，时间触发的前瞻记忆（“过 12 分钟后要关火”）比事件触发更难，因为流逝的时间本身没有形状——它不像推开一扇门那样有明显的提示。Munaretto 等人 2022 年发表的整合框架指出，人们完成这类时间任务，高度依赖<strong>外部时间监控</strong>——也就是时钟、日历和提醒工具，而不是单靠身体内部的时间感 <a href="#ref-1">[1]</a>。</p>
+<p>外部线索帮我们省掉两件事。第一，省掉反复自我追问（“现在过去几分钟了？”）的脑力消耗。Vortac、Edwards 和 Manning 的研究表明，外部线索能在需要行动的时刻帮助提取意图，减轻主动回忆的压力 <a href="#ref-2">[2]</a>。第二，线索必须准时到达。McBride、Beckner 和 Abney 的研究发现，在进行中的任务里延迟出现提醒线索会影响任务表现 <a href="#ref-3">[3]</a>——计时器如果早早响完你没听见，等你发现时面已经坨了，它就没尽到责任。</p>
+<p>还有一个更实际的问题：响了之后做什么。Gollwitzer 关于<strong>执行意图</strong>（“如果 X 情境出现，我就做 Y”）的经典研究表明，把行动绑定到一个具体信号上，远比笼统地下决心有效 <a href="#ref-4">[4]</a>。这就是为什么把计时器命名成“捞面”比命名成“计时器 2”有用得多——标签替你提前做好了决定。同时，Leroy 的研究提醒我们，频繁在不同任务之间切换会产生“注意力残留” <a href="#ref-5">[5]</a>：看时间也尽量集中在同一个列表里看，而不是在五个网页标签之间来回点。</p>
+
+<h2>并行“过程”没问题，并行“思考”才内耗</h2>
+<p>同时运行多个计时器，和“一次只做一件事”并不冲突，因为它们解决的问题不同。</p>
+<ul>
+  <li><strong>适合多计时器的：外部过程并行。</strong>烤箱在烤鸡、锅在煮粥、洗衣机在脱水；电脑在导出视频、你在收拾桌面。这些过程自己往前走，计时器替你盯着，好让你的注意力放在眼前一件事上。</li>
+  <li><strong>不适合多计时器的：脑力任务并行。</strong>一边写方案、一边回消息、一边做计划——开再多计时器，也不能让大脑同时深度处理三件脑力任务。</li>
+</ul>
+<p>记住一个原则：把时间流逝交给计时器，把当前这件事留给自己。关于为什么“同时做几件事”的错觉很骗人也容易累，可以读读<a href="/zh/blog/multitasking-myth.html" data-track-placement="body">多任务处理的误区</a>。</p>
+
+<h2>在 Chrome 里用 Clock Max 同时运行多个计时器</h2>
+<p>我们做 <strong>Clock Max</strong> 的时候专门做了一个独立的 <strong>Timer</strong> 标签页，就是为了解决“切来切去开好几个网页计时器”的麻烦。Clock Max 是免费的 Chrome 扩展，不需要注册账号，数据存在本地，断网也能用。</p>
+<figure class="article-figure">
+  <img src="/resource/preview-five.webp" alt="Clock Max 计时器界面：左侧为带进度圆环的单计时器，右侧为多个带标签计时器的列表" width="1024" height="640" loading="lazy" decoding="async">
+  <figcaption>Clock Max 的 Timer 界面：左侧是单计时器圆环视图，右侧是 Multiple Timer 多计时器列表，每个计时器有独立标签与启动按钮。</figcaption>
+</figure>
+<p>下面按真实界面一步一步说怎么设置：</p>
+<ol>
+  <li><strong>安装并打开 Clock Max。</strong>打开 <a href="https://chromewebstore.google.com/detail/amicbegakinicbbbjaocchcnphchogmk?utm_source=metenk.com&amp;utm_medium=blog&amp;utm_campaign=multiple-timers&amp;utm_content=body" target="_blank" rel="noopener noreferrer" data-track-placement="body">Chrome 应用商店的 Clock Max 页面</a>，点击「添加至 Chrome」。安装完成后，点击浏览器工具栏上的 Clock Max 图标。</li>
+  <li><strong>点底部导航里的 Timer（计时器）。</strong>底部一排有四个标签：Alarm（闹钟）、World Clock（世界时钟）、Stopwatch（秒表）和 Timer。点 <strong>Timer</strong>——它和你的起床闹钟分开存放，临时计时的列表不会把早上的闹钟弄乱。</li>
+  <li><strong>在多计时器视图里创建这一组计时器。</strong>Timer 里可以切单个计时器，也可以用多计时器列表。多计时器列表里，每一行显示剩余时间、下方的计时器名称，右边是这一行自己的播放按钮。点右下角的 <strong>+</strong> 新增计时器，也可以用快捷预设按钮（比如 5 分钟、10 分钟、30 分钟）先建好再微调。</li>
+  <li><strong>把默认名字改成“响铃后要做的事”。</strong>别留着系统默认的 <code>New Timer</code>、<code>New Timer 2</code>，改成具体的标签：比如 <code>煮面</code>、<code>青菜</code>、<code>烤箱</code>，更进一步直接写动作——<code>面好·捞出</code>、<code>茶好·取出茶包</code>。每个计时器都支持自定义标签。一下午同时响三次的时候，看一眼标签就知道该往哪走。</li>
+  <li><strong>每件事什么时候开始，就什么时候点启动。</strong>每一行右侧都有独立的播放按钮，不需要整组一起开。6:05 把米下锅，就 6:05 启动米饭计时器；6:22 青菜进锅，再启动青菜计时器——不用自己算“晚几分钟该设多少”，圆环进度和剩余时间一眼就能看清。</li>
+  <li><strong>把提醒方式调到“听得见、分得清”。</strong>Clock Max 支持选择提示音和音量、选择弹窗提醒或标签页提醒、设置响铃时长和稍后提醒（贪睡）。守灶台、守高温的任务用清楚醒目的铃声，普通休息提醒用轻一点的声音。在 Chrome 的扩展机制里，计时提醒通过浏览器后台的 alarms 调度触发，不需要你一直把计时器页面停在最前面 <a href="#ref-6">[6]</a>。</li>
+  <li><strong>用完的计时器及时停掉。</strong>菜端上桌、这一轮结束后，把不需要的计时器停掉或清掉。下次再用时，一排标好名字、改好时间的计时器就是你的固定模板，不用重新搭一遍。</li>
+</ol>
+<p>想了解更多关于提醒周期和本地存储的细节，可以查看 <a href="/zh/clockmax.html" data-track-placement="body">Clock Max 产品介绍页</a>。</p>
+
+<h2>四套可以直接照搬的实战配置</h2>
+<h3>1. 一灶一炉同时做三道菜</h3>
+<p>建三个按动作命名的计时器：<code>面条 11 分钟</code>、<code>炒菜 6 分钟</code>、<code>烤箱 23 分钟</code>，哪样东西下锅就启动哪一个。给烤箱设一个盖得过抽油烟机声音的铃声。只要菜谱允许，尽量让结束时间错开一两分钟——别安排自己在同一秒里一边捞面、一边颠勺、一边端滚烫烤盘。</p>
+<p><strong>安全提醒：</strong>计时器负责提醒，不负责看管火候。绝对不能因为有了计时器就长时间离开正在开火的厨房。</p>
+
+<h3>2. 课堂分组讨论、工作坊与限时练习</h3>
+<p>老师上课时经常需要几套时间同时跑：小组讨论 10 分钟、收拾教具前 2 分钟提醒、随堂测验 15 分钟。给每项活动建一个标签学生看得懂的计时器（如 <code>小组讨论</code>、<code>收拾整理</code>、<code>限时测验</code>），配合响亮清晰的提示音。开始前先跟学生约好：提示音是“准备收尾”还是“时间到”。因为 Clock Max 直接跑在 Chrome 里，接上投影的笔记本打开就能用，不用额外装课堂软件。</p>
+
+<h3>3. 健身组间休息与循环训练</h3>
+<p>做力量训练时，最怕“休息 90 秒”刷手机刷成 4 分钟。设两个标签计时器：<code>休息 A 90 秒</code>、<code>休息 B 3 分钟</code>，组间一键重启。做循环训练时，给动作和恢复分别设定倒计时，到点响铃就切换。如果是正式比赛裁判或需要严格计时认证的场景，请用专业运动计时设备；浏览器计时器最适合日常训练的节奏管理。</p>
+
+<h3>4. 办公桌上的“后台时间管家”</h3>
+<p>自己的主任务保持在一个专注块里，把外部过程交给单独的计时器：<code>视频导出</code>（12 分钟）、<code>洗衣服晾晒</code>（38 分钟）、<code>起身活动</code>（50 分钟）。注意其中的区别：你不是要边写东西边惦记洗衣机，而是让计时器替你惦记时间，只在真有事情要做时才打断你。如果是每天固定时间的喝水、久坐和吃药提醒，可以接着读<a href="/zh/blog/daily-reminders.html" data-track-placement="body">怎么把日常小事交给定时提醒</a>。</p>
+
+<h2>诚实边界：浏览器计时器这五个坑要知道</h2>
+<ol>
+  <li><strong>电脑睡眠或关机，计时器就不会响。</strong>任何装在电脑上的计时软件，都没法在电脑关机或深度睡眠时发出声音。跑长计时器之前，确认电源设置不会在倒计时中途让电脑睡过去。早上起床这种不能出错的场景，请以床头的实体闹钟或手机闹钟为主。</li>
+  <li><strong>系统“专注模式 / 免打扰”可能拦住提醒。</strong>Windows 专注助手、macOS 专注模式，或者 Chrome 的通知权限设置，都可能把通知横幅或声音拦住。如果感觉计时器“没响”，先检查 Chrome 是否允许发通知，以及系统免打扰是否开启。</li>
+  <li><strong>同时响的计时器太多，等于都没响。</strong>软件允许你建很多计时器，但人的注意力有上限。实际使用中，2～5 个正在跑的倒计时通常是大多数人不乱的上限。再多的结果就是听到铃声直接划掉，提醒也就失效了。</li>
+  <li><strong>“计时器 2”这样的标签不是指令。</strong>铃声响起 10 秒后，你应该不看笔记也知道下一步动作。标签里带上动词：捞出、翻面、切换、拉伸、提交。</li>
+  <li><strong>吃药和医疗计时必须留备份。</strong>浏览器计时器可以在白天帮你搭把手，但它不是医疗器械，不能替代医生或药师交代的用药安排，也不建议单独承担深夜全靠它的关键提醒。对容易忘事的人来说，也可以看看我们写的<a href="/zh/blog/prospective-memory.html" data-track-placement="body">前瞻记忆与外部提醒</a>。</li>
+</ol>
+
+<h2>今天就试的三计时器小模板</h2>
+<p>如果今天只想试一次，下次做饭或者开会带活动时用这三件套就够了：</p>
+<ul>
+  <li><strong>主计时器</strong>——整件事的总时长（比如 20 分钟）。</li>
+  <li><strong>子任务计时器</strong>——同步进行的较短环节（比如 8 分钟）。</li>
+  <li><strong>提前检查计时器</strong>——在截止前留一点余量看一眼（比如 20 分钟的任务设在第 15 分钟看一眼），来得及调整，而不是等时间到了才发现出问题。</li>
+</ul>
+<p>给每一个写好动作标签，事情开始时各自点启动，剩下的交给计时器去记。想看看 Clock Max 怎么把计时器、闹钟和待办放在一起，可以访问 <a href="/zh/clockmax.html" data-track-placement="body">metenk.com 上的 Clock Max 页面</a>。</p>
+        </div>
+
+        <section class="references-section" aria-labelledby="references-title">
+          <h2 class="section-heading" id="references-title">参考资料与原始文献</h2>
+          <ol class="references-list">
+            <li class="reference-item" id="ref-1">
+              <p class="reference-citation">Munaretto, G., Stragà, M., Mäntylä, T., Mioni, G., &amp; Del Missier, F. (2022). <cite>External Time Monitoring in Time-Based Prospective Memory: An Integrative Framework</cite>. Cognitive Science, 46(12), e13216.</p>
+              <p class="reference-links"><a href="https://doi.org/10.1111/cogs.13216" target="_blank" rel="noopener noreferrer">https://doi.org/10.1111/cogs.13216</a></p>
+              <p class="reference-note">提出外部时间监控的整合框架：要在未来某个时刻或经过一段时间后采取行动，高度依赖外部时间监控（时钟、提醒线索），单靠大脑内部的“时间感”并不可靠。</p>
+            </li>
+            <li class="reference-item" id="ref-2">
+              <p class="reference-citation">Vortac, O. U., Edwards, M. B., &amp; Manning, C. A. (1995). <cite>Functions of External Cues in Prospective Memory</cite>. Memory, 3(2), 201–219.</p>
+              <p class="reference-links"><a href="https://doi.org/10.1080/09658219508258966" target="_blank" rel="noopener noreferrer">https://doi.org/10.1080/09658219508258966</a></p>
+              <p class="reference-note">研究外部线索在前瞻记忆中的作用：在正确时刻触发意图提取，减轻大脑主动回忆未来任务的压力。</p>
+            </li>
+            <li class="reference-item" id="ref-3">
+              <p class="reference-citation">McBride, D. M., Beckner, J. K., &amp; Abney, D. H. (2011). <cite>Effects of delay of prospective memory cues in an ongoing task on prospective memory task performance</cite>. Memory &amp; Cognition, 39(7), 1222–1231.</p>
+              <p class="reference-links"><a href="https://doi.org/10.3758/s13421-011-0105-0" target="_blank" rel="noopener noreferrer">https://doi.org/10.3758/s13421-011-0105-0</a></p>
+              <p class="reference-note">研究表明，在进行中的任务里延迟出现前瞻记忆线索会改变并可能损害任务执行表现——错过需要时刻的提醒，作用会打折扣。</p>
+            </li>
+            <li class="reference-item" id="ref-4">
+              <p class="reference-citation">Gollwitzer, P. M. (1999). <cite>Implementation intentions: Strong effects of simple plans</cite>. American Psychologist, 54(7), 493–503.</p>
+              <p class="reference-links"><a href="https://doi.org/10.1037/0003-066x.54.7.493" target="_blank" rel="noopener noreferrer">https://doi.org/10.1037/0003-066x.54.7.493</a></p>
+              <p class="reference-note">关于“执行意图”（如果情境 X 出现，我就做 Y）的经典综述：把行动的控制权交给预先指定的线索，而不是依赖当下的意志力。</p>
+            </li>
+            <li class="reference-item" id="ref-5">
+              <p class="reference-citation">Leroy, S. (2009). <cite>Why is it so hard to do my work? The challenge of attention residue when switching between work tasks</cite>. Organizational Behavior and Human Decision Processes, 109(2), 168–181.</p>
+              <p class="reference-links"><a href="https://doi.org/10.1016/j.obhdp.2009.04.002" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.obhdp.2009.04.002</a></p>
+              <p class="reference-note">提出并验证“注意力残留”：在未完成任务之间来回切换时，一部分注意力会留在上一个任务上，降低当前任务表现。</p>
+            </li>
+            <li class="reference-item" id="ref-6">
+              <p class="reference-citation">Chrome for Developers (2026). <cite>Chrome Extensions: chrome.alarms API reference</cite>. Official Chrome Extensions documentation (last updated December 4, 2026).</p>
+              <p class="reference-links"><a href="https://developer.chrome.com/docs/extensions/reference/api/alarms" target="_blank" rel="noopener noreferrer">https://developer.chrome.com/docs/extensions/reference/api/alarms</a></p>
+              <p class="reference-note">Chrome 官方扩展文档：扩展通过后台 alarms API 调度定时事件，提醒触发不依赖你一直停留在某个网页前台。</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="faq-section" aria-labelledby="faq-title">
+          <h2 class="section-heading" id="faq-title">常见问题</h2>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>Chrome 里可以同时运行多个倒计时器吗？</summary>
+              <p class="faq-answer">可以。像 Clock Max 这样带多计时器列表的扩展，允许你创建多个计时器、分别命名，并各自独立点启动，让它们同时在后台运行。</p>
+            </details>
+            <details class="faq-item">
+              <summary>计时器运行时，必须一直停留在计时器页面吗？</summary>
+              <p class="faq-answer">不需要一直把计时网页放在前台。浏览器扩展通过 Chrome 后台 alarms 调度来触发提醒。但电脑必须保持开机且不能进入睡眠，计时器才能在设定时刻响起。</p>
+            </details>
+            <details class="faq-item">
+              <summary>同时开几个计时器最合适？</summary>
+              <p class="faq-answer">对大多数人来说，2～5 个正在运行的计时器是比较实用的范围。再多的话，重叠铃声很容易造成提醒疲劳，真正重要的提醒也容易被忽略。</p>
+            </details>
+            <details class="faq-item">
+              <summary>多计时器适合用来做“多任务并行”吗？</summary>
+              <p class="faq-answer">适合盯多个并行的外部过程（做饭、洗衣、文件导出），不适合逼自己同时思考多份脑力任务。需要动脑的主工作，还是一次专注做一件效果最好。</p>
+            </details>
+            <details class="faq-item">
+              <summary>为什么计时器标签和铃声设置很重要？</summary>
+              <p class="faq-answer">“计时器 2”这种标签响了你还得反应一下它代表什么。改成动作标签（如“捞出面条”）并让关键任务有更清楚的提示音，能让你一听一看就知道下一步做什么，减少漏处理。</p>
+            </details>
+          </div>
+        </section>
+
+        <aside class="cta-panel" aria-label="Clock Max">
+          <p class="cta-kicker">Clock Max</p>
+          <h2 class="cta-title">把该记住的时间，交给 Clock Max</h2>
+          <p class="cta-text">Clock Max 是免费的 Chrome 扩展：重复提醒、世界时钟、倒计时和待办都在一个地方。不需要账号，数据只保存在你自己的浏览器里。</p>
+          <div class="store-row">
+            <a class="store-btn" href="https://chromewebstore.google.com/detail/amicbegakinicbbbjaocchcnphchogmk?utm_source=metenk.com&amp;utm_medium=blog&amp;utm_campaign=multiple-timers&amp;utm_content=bottom_cta" data-track-placement="bottom_cta" target="_blank" rel="noopener noreferrer">
+              <img src="/resource/chromeicon.png" alt="" width="16" height="16">
+              <span>安装到 Chrome</span>
+            </a>
+          </div>
+          <a class="cta-more" href="/zh/clockmax.html" data-track-placement="bottom_cta_more">了解 Clock Max &rarr;</a>
+        </aside>
+      </article>
+
+        <section class="related" aria-label="接着读">
+          <p class="related-label">接着读</p>
+          <div class="related-list">
+            <a class="related-card" href="/zh/blog/pomodoro-break.html">
+              <p class="related-label">节奏与恢复</p>
+              <h2 class="related-title">铃响之后那 5 分钟，才是番茄钟的分水岭</h2>
+              <p class="related-desc">大多数人用番茄钟只盯着专注的 25 分钟，却把休息的 5 分钟浪费在回消息上。真正决定你能否撑下去的，是铃响之后。</p>
+            </a>
+            <a class="related-card" href="/zh/blog/daily-reminders.html">
+              <p class="related-label">日常节奏</p>
+              <h2 class="related-title">每天该做的小事，别靠「想起来」：喝水、吃药、站起来走两步</h2>
+              <p class="related-desc">一上午没喝水，一坐三小时，药忘了吃——没有截止时间、没人催的小事最容易忘。为什么它们总被漏掉，以及怎么用固定节奏和少量好用的提醒解决。</p>
+            </a>
+            <a class="related-card" href="/zh/blog/prospective-memory.html">
+              <p class="related-label">记忆与提醒</p>
+              <h2 class="related-title">你不是记性差，你只是把重要的小事交给了脑子</h2>
+              <p class="related-desc">你忘掉的大多数事，和记忆力关系不大，而是把「未来要做的事」全交给了脑子。为什么大脑不擅长保管待办，以及怎么让提醒在正确的时刻真的响起来。</p>
+            </a>
+          </div>
+        </section>
+    </div>
+  </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <span>&copy; 2026 MeTenk</span>
+        <nav class="site-footer-links" aria-label="页脚">
+          <a href="/zh/">首页</a>
+          <a href="/zh/blog/">文章</a>
+          <a href="/zh/about.html">关于</a>
+          <a href="/zh/clockmax.html">Clock Max</a>
+          <a href="/zh/privacy-policy.html">隐私政策</a>
+        </nav>
+      </div>
+    </footer>
+</body>
+</html>

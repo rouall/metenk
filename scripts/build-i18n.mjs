@@ -17,7 +17,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import { bake } from './html-baker.mjs';
-import { BLOG_LOCALES, blogIndexUrl, blogSitemapEntries } from '../content/blog/index.mjs';
+import { BLOG_LOCALES, blogIndexUrl, blogArticleUrl, blogSitemapEntries, articleBySlug } from '../content/blog/index.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://metenk.com';
@@ -162,6 +162,8 @@ function headBlock(lang, pageKey) {
  * one; other languages drop the marked block instead of linking to a page in
  * the wrong language. */
 const BLOG_ENTRY_RE = /[ \t]*<!-- blog-entry:start -->[\s\S]*?<!-- blog-entry:end -->[ \t]*\r?\n?/g;
+const BLOG_GUIDES_RE = /[ \t]*<!-- blog-guides:start -->[\s\S]*?<!-- blog-guides:end -->[ \t]*\r?\n?/g;
+const GUIDE_CARD_RE = /[ \t]*<a class="guide-link-card"[\s\S]*?<\/a>[ \t]*\r?\n?/g;
 
 function applyBlogEntry(html, lang) {
   const blogLocale = BLOG_LOCALES.find((item) => item.code === lang.code);
@@ -171,6 +173,20 @@ function applyBlogEntry(html, lang) {
   return html.replace(BLOG_ENTRY_RE, (block) =>
     block.replace(/href="[^"]*"/, `href="${blogIndexUrl(blogLocale)}"`)
   );
+}
+
+/** Keep product guide cards only for locales where the target article exists. */
+function applyBlogGuides(html, lang) {
+  const blogLocale = BLOG_LOCALES.find((item) => item.code === lang.code);
+  return html.replace(BLOG_GUIDES_RE, (block) => {
+    const next = block.replace(GUIDE_CARD_RE, (card) => {
+      const match = card.match(/href="\/blog\/([^"]+)\.html"/);
+      const article = match && articleBySlug(match[1]);
+      if (!blogLocale || !article || !article.title || !article.title[lang.code]) return '';
+      return card.replace(/href="[^"]+"/, `href="${blogArticleUrl(blogLocale, match[1])}"`);
+    });
+    return next.includes('class="guide-link-card"') ? next : '';
+  });
 }
 
 function injectHead(html, lang, pageKey) {
@@ -378,6 +394,7 @@ for (const page of PAGES) {
     });
 
     html = applyBlogEntry(html, lang);
+    html = applyBlogGuides(html, lang);
     html = patchJsonLd(html, lang, dict);
     html = injectHead(html, lang, page.key);
 

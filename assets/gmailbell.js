@@ -10,8 +10,8 @@
   'use strict';
 
   var STORE_LINKS = {
-    chrome: 'https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj?utm_source=item-share-cb',
-    edge: 'https://microsoftedge.microsoft.com/addons/detail/gcipcniihbmlpabjipbfnpapkljkjbfa',
+    chrome: 'https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj?utm_source=metenk.com&utm_medium=product_page&utm_campaign=gmailbell',
+    edge: 'https://microsoftedge.microsoft.com/addons/detail/gcipcniihbmlpabjipbfnpapkljkjbfa?utm_source=metenk.com&utm_medium=product_page&utm_campaign=gmailbell',
     firefox: ''
   };
 
