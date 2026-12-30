@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="pt-BR" dir="ltr" data-i18n-page="videospeedmax" data-default-lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Video Speed Max — Velocidade, volume e download | MeTenK</title>
+  <link rel="icon" type="image/png" href="/resource/videospeedmax-icon.png">
+  <link rel="apple-touch-icon" href="/resource/videospeedmax-icon.png">
+  <meta name="theme-color" content="#070a11">
+  <meta name="description" content="Video Speed Max é uma extensão de navegador gratuita para Chrome, Edge e Firefox: ajuste a velocidade do vídeo de 0,1× a 16×, aumente o volume até 600%, baixe ou grave vídeos e gerencie os downloads em um único pop-up." data-i18n-attr="content:metaDescription">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MeTenk">
+  <meta property="og:title" content="Video Speed Max — Velocidade, volume e download | MeTenK">
+  <meta property="og:description" content="Video Speed Max é uma extensão de navegador gratuita para Chrome, Edge e Firefox: ajuste a velocidade do vídeo de 0,1× a 16×, aumente o volume até 600%, baixe ou grave vídeos e gerencie os downloads em um único pop-up.">
+  <meta property="og:image" content="https://metenk.com/resource/videospeedmax-en-1.webp">
+  <meta property="og:image:alt" content="Video Speed Max running on a YouTube page with its speed and volume popup open">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="800">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Video Speed Max — Velocidade, volume e download | MeTenK">
+  <meta name="twitter:description" content="Video Speed Max é uma extensão de navegador gratuita para Chrome, Edge e Firefox: ajuste a velocidade do vídeo de 0,1× a 16×, aumente o volume até 600%, baixe ou grave vídeos e gerencie os downloads em um único pop-up.">
+  <meta name="twitter:image" content="https://metenk.com/resource/videospeedmax-en-1.webp">
+  <meta name="twitter:image:alt" content="Video Speed Max running on a YouTube page with its speed and volume popup open">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Video Speed Max",
+  "alternateName": "Video Speed Max 视频倍速增强",
+  "applicationCategory": "BrowserApplication",
+  "operatingSystem": "Chrome, Edge, Firefox",
+  "url": "https://metenk.com/pt-br/videospeedmax.html",
+  "description": "A free browser extension that controls video playback speed from 0.1× to 16×, boosts volume up to 600% with pitch lock, downloads or records videos from a detected media list, and adds tools such as Picture-in-Picture, mirror, rotate, and drawing.",
+  "featureList": [
+    "Playback speed from 0.1× to 16× with presets, slider, and custom input",
+    "Volume boost up to 600% with pitch lock",
+    "Media list with direct download and in-browser recording",
+    "Download manager with live progress",
+    "Floating on-video control bar, page lock, and custom hotkeys",
+    "Picture-in-Picture, mirror, rotate 90°, and draw-on-video tools"
+  ],
+  "screenshot": [
+    "https://metenk.com/resource/videospeedmax-en-1.webp",
+    "https://metenk.com/resource/videospeedmax-en-2.webp",
+    "https://metenk.com/resource/videospeedmax-en-3.webp"
+  ],
+  "inLanguage": "pt-BR",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@id": "https://metenk.com/pt-br/#organization"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "MeTenk",
+      "item": "https://metenk.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Video Speed Max",
+      "item": "https://metenk.com/videospeedmax.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://metenk.com/pt-br/videospeedmax.html#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "O Video Speed Max é gratuito?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. O Video Speed Max é gratuito para instalar e usar, sem conta, assinatura ou compras dentro do app."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quais navegadores são compatíveis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Video Speed Max foi feito para Chrome, Microsoft Edge e Firefox, incluindo navegadores baseados em Chromium."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Funciona no YouTube e em outros sites de vídeo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. O Video Speed Max funciona com players de vídeo HTML5 em qualquer site, incluindo o YouTube. Alguns conteúdos protegidos por DRM não podem ser baixados ou gravados no navegador."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como funcionam o download e a gravação?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A lista de mídia detecta os vídeos da página e oferece a cada um botões de download e gravação. O download direto salva o arquivo original quando a fonte permite; caso contrário, o vídeo pode ser gravado no navegador enquanto reproduz. O progresso aparece no Gerenciador de downloads."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Onde minhas configurações ficam salvas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Velocidade, volume e preferências ficam no armazenamento da extensão do seu navegador. Não há conta nem sincronização na nuvem, e nenhum dado de navegação é enviado aos nossos servidores."
+      }
+    }
+  ]
+}
+  </script>
+
+  <script defer src="/assets/analytics.js"></script>
+  <link rel="stylesheet" href="/assets/videospeedmax.css">
+  <link rel="stylesheet" href="/assets/i18n.css">
+  <!-- i18n:head:start -->
+  <link rel="canonical" href="https://metenk.com/pt-br/videospeedmax.html">
+  <link rel="alternate" hreflang="en" href="https://metenk.com/videospeedmax.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/videospeedmax.html">
+  <link rel="alternate" hreflang="zh-TW" href="https://metenk.com/zh-tw/videospeedmax.html">
+  <link rel="alternate" hreflang="es" href="https://metenk.com/es/videospeedmax.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://metenk.com/pt-br/videospeedmax.html">
+  <link rel="alternate" hreflang="ja" href="https://metenk.com/ja/videospeedmax.html">
+  <link rel="alternate" hreflang="x-default" href="https://metenk.com/videospeedmax.html">
+  <meta property="og:url" content="https://metenk.com/pt-br/videospeedmax.html">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="zh_TW">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <!-- i18n:head:end -->
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/pt-br/">
+        <img src="/resource/icon128.png" alt="" width="26" height="26">
+        <span>MeTenk</span>
+        <span class="brand-tag">Video Speed Max</span>
+      </a>
+      <a class="topbar-link" href="/pt-br/" data-i18n="navBack">← Voltar para MeTenK</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="eyebrow">Video Speed Max · Velocidade, volume e download</p>
+          <h1 class="hero-title" id="heroTitle" data-i18n-html="heroTitleHtml"><span class="title-line">Video Speed Max</span><span class="title-line gradient-text">Velocidade, volume e downloads, tudo em um.</span></h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">Ajuste a velocidade de reprodução de 0,1× a 16×, aumente o volume até 600% e baixe ou grave vídeos direto da página.</p>
+          <p class="hero-tagline" data-i18n="heroTagline">Um kit de vídeo gratuito e local-first para Chrome, Edge e Firefox.</p>
+
+          <div class="hero-cta">
+            <div class="store-buttons">
+              <span class="store-btn store-btn--chrome is-coming-soon js-store-btn" data-store="chrome" aria-disabled="true" title="Chegando em breve — fique ligado" data-i18n-attr="title:ctaComingSoonTip">
+                <span class="store-btn-icon" aria-hidden="true"><img src="/resource/chromeicon.png" alt="" width="22" height="22"></span>
+                <span class="store-btn-text">
+                  <span class="store-btn-label" data-i18n="ctaChrome">Adicionar ao Chrome</span>
+                  <span class="store-badge" data-i18n="ctaComingSoon">Em breve</span>
+                </span>
+              </span>
+              <span class="store-btn store-btn--edge is-coming-soon js-store-btn" data-store="edge" aria-disabled="true" title="Chegando em breve — fique ligado" data-i18n-attr="title:ctaComingSoonTip">
+                <span class="store-btn-icon" aria-hidden="true"><img src="/resource/edge_browser_logo_icon_152998.png" alt="" width="22" height="22"></span>
+                <span class="store-btn-text">
+                  <span class="store-btn-label" data-i18n="ctaEdge">Adicionar ao Edge</span>
+                  <span class="store-badge" data-i18n="ctaComingSoon">Em breve</span>
+                </span>
+              </span>
+              <span class="store-btn store-btn--firefox is-coming-soon js-store-btn" data-store="firefox" aria-disabled="true" title="Chegando em breve — fique ligado" data-i18n-attr="title:ctaComingSoonTip">
+                <span class="store-btn-icon" aria-hidden="true"><img src="/resource/firefox_browser_logo_icon_152991.png" alt="" width="22" height="22"></span>
+                <span class="store-btn-text">
+                  <span class="store-btn-label" data-i18n="ctaFirefox">Adicionar ao Firefox</span>
+                  <span class="store-badge" data-i18n="ctaComingSoon">Em breve</span>
+                </span>
+              </span>
+            </div>
+          </div>
+
+          <p class="trust-row">
+            <span data-i18n="trust1">Velocidade 0,1×–16×</span>
+            <span class="dot" aria-hidden="true">·</span>
+            <span data-i18n="trust2">Volume até 600%</span>
+            <span class="dot" aria-hidden="true">·</span>
+            <span data-i18n="trust3">20 idiomas de interface</span>
+          </p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-glow" aria-hidden="true"></div>
+          <div class="hero-shot-shell">
+            <img src="/resource/videospeedmax-hero-en.webp" width="760" height="740" alt="Pop-up do Video Speed Max com a barra flutuante de velocidade sobre o vídeo" data-i18n-attr="src:heroShotSrc,alt:heroShotAlt" fetchpriority="high" decoding="async">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="preview" aria-labelledby="showcaseTitle">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="showcaseTitle" data-i18n="showcaseTitle">Três telas. Tudo coberto.</h2>
+          <p class="section-sub" data-i18n="showcaseSubtitle">Velocidade e volume em um só pop-up, download e gravação pela lista de mídia e ferramentas práticas para qualquer vídeo.</p>
+        </div>
+        <div class="screen-showcase" data-showcase>
+          <div class="screen-frame">
+            <div class="screen-stage">
+              <figure class="screen-slide is-active" data-showcase-slide="0" aria-hidden="false">
+                <img src="/resource/videospeedmax-en-1.webp" width="1280" height="800" alt="Pop-up do Video Speed Max com presets de velocidade e volume em 600% em uma página do YouTube" data-i18n-attr="src:shot1Src,alt:shot1Alt" decoding="async">
+              </figure>
+              <figure class="screen-slide" data-showcase-slide="1" aria-hidden="true">
+                <img src="/resource/videospeedmax-en-2.webp" width="1280" height="800" alt="Lista de mídia com botões de download e gravação e o gerenciador de downloads integrado" data-i18n-attr="src:shot2Src,alt:shot2Alt" loading="lazy" decoding="async">
+              </figure>
+              <figure class="screen-slide" data-showcase-slide="2" aria-hidden="true">
+                <img src="/resource/videospeedmax-en-3.webp" width="1280" height="800" alt="Vídeo com anotação desenhada à mão, barra de ferramentas e mini janela de picture-in-picture" data-i18n-attr="src:shot3Src,alt:shot3Alt" loading="lazy" decoding="async">
+              </figure>
+            </div>
+              <button type="button" class="screen-nav screen-nav--prev" data-showcase-prev aria-label="Captura anterior" title="Captura anterior" data-i18n-attr="aria-label:showcasePrev,title:showcasePrev">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+            <button type="button" class="screen-nav screen-nav--next" data-showcase-next aria-label="Próxima captura" title="Próxima captura" data-i18n-attr="aria-label:showcaseNext,title:showcaseNext">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+          </div>
+          <div class="screen-tabs" role="tablist" aria-label="Capturas do produto" data-i18n-attr="aria-label:showcaseTabsLabel">
+            <button type="button" class="screen-tab is-active" role="tab" aria-selected="true" data-showcase-tab="0">
+              <span class="screen-tab-num" aria-hidden="true">01</span>
+              <span class="screen-tab-label" data-i18n="shot1Caption">Velocidade e volume</span>
+            </button>
+            <button type="button" class="screen-tab" role="tab" aria-selected="false" tabindex="-1" data-showcase-tab="1">
+              <span class="screen-tab-num" aria-hidden="true">02</span>
+              <span class="screen-tab-label" data-i18n="shot2Caption">Download e gravação</span>
+            </button>
+            <button type="button" class="screen-tab" role="tab" aria-selected="false" tabindex="-1" data-showcase-tab="2">
+              <span class="screen-tab-num" aria-hidden="true">03</span>
+              <span class="screen-tab-label" data-i18n="shot3Caption">Ferramentas e anotação</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="featuresTitle">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="featuresTitle" data-i18n="featuresTitle">Tudo o que você precisa para deixar cada vídeo do seu jeito</h2>
+          <p class="section-sub" data-i18n="featuresSubtitle">Uma extensão leve substitui uma gaveta cheia de ferramentas soltas e mantém suas configurações no seu dispositivo.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </span>
+            <div>
+              <h3 class="feature-title" data-i18n="featureSpeedTitle">Velocidade de 0,1× a 16×</h3>
+              <p class="feature-desc" data-i18n="featureSpeedDesc">Use presets rápidos, um controle deslizante suave ou digite um valor exato. Aplique globalmente, salve por site ou altere só o vídeo ou a página atual.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+            </span>
+            <div>
+              <h3 class="feature-title" data-i18n="featureVolumeTitle">Volume até 600%</h3>
+              <p class="feature-desc" data-i18n="featureVolumeDesc">Ouça vídeos baixos sem aumentar o volume de todo o sistema. O travamento de tom mantém a voz natural, e o mudo ou a redefinição estão sempre a um clique.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+            </span>
+            <div>
+              <h3 class="feature-title" data-i18n="featureDownloadTitle">Baixe ou grave vídeos</h3>
+              <p class="feature-desc" data-i18n="featureDownloadDesc">A lista de mídia detecta os vídeos da página e dá a cada um um botão de download e um de gravação — download direto quando a fonte permite e gravação no navegador nos demais casos.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/><path d="m17 16 2 2 3-4"/></svg>
+            </span>
+            <div>
+              <h3 class="feature-title" data-i18n="featureManagerTitle">Gerenciador de downloads integrado</h3>
+              <p class="feature-desc" data-i18n="featureManagerDesc">Acompanhe em tempo real o progresso, o tamanho e o formato de cada download ou gravação. Os arquivos concluídos ficam na lista para você saber sempre o que foi salvo.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><rect x="12" y="12" width="8" height="5" rx="1"/></svg>
+            </span>
+            <div>
+              <h3 class="feature-title" data-i18n="featureOverlayTitle">Barra flutuante e atalhos</h3>
+              <p class="feature-desc" data-i18n="featureOverlayDesc">Uma barra compacta aparece sobre o vídeo para ajustar a velocidade na hora. Bloqueie a página atual para manter as configurações ou crie atalhos de teclado personalizados.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16"/><path d="m8 8-4 4 4 4"/><path d="m16 8 4 4-4 4"/><path d="M4 20h16"/></svg>
+            </span>
+            <div>
+              <h3 class="feature-title" data-i18n="featureToolsTitle">Ferramentas extras de vídeo</h3>
+              <p class="feature-desc" data-i18n="featureToolsDesc">Ative o picture-in-picture, espelhe ou gire 90° e desenhe direto no vídeo com lápis, seta, formas, texto ou mosaico — perfeito para demonstrações e aulas.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="howTitle">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="howTitle" data-i18n="howTitle">Pronto em segundos</h2>
+          <p class="section-sub" data-i18n="howSubtitle">Instale uma vez e todos os vídeos passam a ter os mesmos controles.</p>
+        </div>
+        <div class="how-grid">
+          <article class="how-card">
+            <span class="how-index">01</span>
+            <h3 class="how-title" data-i18n="how1Title">Instale o Video Speed Max</h3>
+            <p class="how-desc" data-i18n="how1Desc">Adicione a extensão ao Chrome, Edge ou Firefox. Sem conta, sem cadastro e com padrões prontos para usar.</p>
+          </article>
+          <article class="how-card">
+            <span class="how-index">02</span>
+            <h3 class="how-title" data-i18n="how2Title">Abra qualquer vídeo</h3>
+            <p class="how-desc" data-i18n="how2Desc">Clique no ícone da barra de ferramentas no YouTube, em plataformas de cursos, vídeos sociais ou qualquer player HTML5 para ajustar velocidade e volume na hora.</p>
+          </article>
+          <article class="how-card">
+            <span class="how-index">03</span>
+            <h3 class="how-title" data-i18n="how3Title">Ajuste, baixe e grave</h3>
+            <p class="how-desc" data-i18n="how3Desc">Vá até a lista de mídia para baixar ou gravar o vídeo que quiser e acompanhe cada tarefa no Gerenciador de downloads.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="privacy" aria-labelledby="privacyTitle">
+      <div class="container">
+        <div class="privacy-card">
+          <div>
+            <p class="privacy-kicker" data-i18n="privacyKicker">Privacidade por padrão</p>
+            <h2 class="privacy-title" id="privacyTitle" data-i18n="privacyTitle">Suas configurações ficam no seu dispositivo</h2>
+            <p class="privacy-desc" data-i18n="privacyDesc">Velocidade, volume e preferências são armazenados localmente no seu navegador. Não há conta nem sincronização na nuvem, e nenhum dado de navegação é enviado aos nossos servidores.</p>
+            <ul class="privacy-points">
+              <li data-i18n="privacyPoint1">Sem conta</li>
+              <li data-i18n="privacyPoint2">Configurações salvas localmente</li>
+              <li data-i18n="privacyPoint3">Sem envio de dados de navegação</li>
+            </ul>
+            <a class="text-link" href="/pt-br/videospeedmax-privacy-policy.html" data-i18n="privacyLink">Ler a Política de Privacidade →</a>
+          </div>
+          <div class="privacy-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 72" fill="none">
+              <path d="M32 4.5L54 13.2V29C54 43.3 45.2 54.1 32 60.1C18.8 54.1 10 43.3 10 29V13.2L32 4.5Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="2"/>
+              <path d="M32 10.8L48.6 17.5V29C48.6 40.2 42.2 48.7 32 53.9C21.8 48.7 15.4 40.2 15.4 29V17.5L32 10.8Z" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.4"/>
+              <path d="M21.5 34.4L28.7 41.6L43.2 26.6" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faqTitle">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="faqTitle" data-i18n="faqTitle">Perguntas frequentes</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary data-i18n="faq1Q">O Video Speed Max é gratuito?</summary>
+            <p class="faq-answer" data-i18n="faq1A">Sim. O Video Speed Max é gratuito para instalar e usar, sem conta, assinatura ou compras dentro do app.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq2Q">Quais navegadores são compatíveis?</summary>
+            <p class="faq-answer" data-i18n="faq2A">O Video Speed Max foi feito para Chrome, Microsoft Edge e Firefox, incluindo navegadores baseados em Chromium.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq3Q">Funciona no YouTube e em outros sites de vídeo?</summary>
+            <p class="faq-answer" data-i18n="faq3A">Sim. O Video Speed Max funciona com players de vídeo HTML5 em qualquer site, incluindo o YouTube. Alguns conteúdos protegidos por DRM não podem ser baixados ou gravados no navegador.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq4Q">Como funcionam o download e a gravação?</summary>
+            <p class="faq-answer" data-i18n="faq4A">A lista de mídia detecta os vídeos da página e oferece a cada um botões de download e gravação. O download direto salva o arquivo original quando a fonte permite; caso contrário, o vídeo pode ser gravado no navegador enquanto reproduz. O progresso aparece no Gerenciador de downloads.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq5Q">Onde minhas configurações ficam salvas?</summary>
+            <p class="faq-answer" data-i18n="faq5A">Velocidade, volume e preferências ficam no armazenamento da extensão do seu navegador. Não há conta nem sincronização na nuvem, e nenhum dado de navegação é enviado aos nossos servidores.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="ctaBandTitle">
+      <div class="container">
+        <div class="cta-band">
+          <h2 class="cta-band-title" id="ctaBandTitle" data-i18n="ctaBandTitle">Velocidade, volume e download em uma só extensão</h2>
+          <p class="cta-band-desc" data-i18n="ctaBandDesc">O Video Speed Max chegará em breve ao Chrome, Edge e Firefox.</p>
+          <div class="store-buttons">
+            <span class="store-btn store-btn--chrome is-coming-soon js-store-btn" data-store="chrome" aria-disabled="true" title="Chegando em breve — fique ligado" data-i18n-attr="title:ctaComingSoonTip">
+              <span class="store-btn-icon" aria-hidden="true"><img src="/resource/chromeicon.png" alt="" width="22" height="22"></span>
+              <span class="store-btn-text">
+                <span class="store-btn-label" data-i18n="ctaChrome">Adicionar ao Chrome</span>
+                <span class="store-badge" data-i18n="ctaComingSoon">Em breve</span>
+              </span>
+            </span>
+            <span class="store-btn store-btn--edge is-coming-soon js-store-btn" data-store="edge" aria-disabled="true" title="Chegando em breve — fique ligado" data-i18n-attr="title:ctaComingSoonTip">
+              <span class="store-btn-icon" aria-hidden="true"><img src="/resource/edge_browser_logo_icon_152998.png" alt="" width="22" height="22"></span>
+              <span class="store-btn-text">
+                <span class="store-btn-label" data-i18n="ctaEdge">Adicionar ao Edge</span>
+                <span class="store-badge" data-i18n="ctaComingSoon">Em breve</span>
+              </span>
+            </span>
+            <span class="store-btn store-btn--firefox is-coming-soon js-store-btn" data-store="firefox" aria-disabled="true" title="Chegando em breve — fique ligado" data-i18n-attr="title:ctaComingSoonTip">
+              <span class="store-btn-icon" aria-hidden="true"><img src="/resource/firefox_browser_logo_icon_152991.png" alt="" width="22" height="22"></span>
+              <span class="store-btn-text">
+                <span class="store-btn-label" data-i18n="ctaFirefox">Adicionar ao Firefox</span>
+                <span class="store-badge" data-i18n="ctaComingSoon">Em breve</span>
+              </span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="/pt-br/" data-i18n="footerHome">Início</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <span data-i18n="footerProduct">Video Speed Max</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="/pt-br/videospeedmax-privacy-policy.html" data-i18n="footerPrivacy">Política de Privacidade</a>
+      </div>
+      <div class="i18n-lang-row" data-i18n-slot></div>
+      <p class="footer-disclaimer" data-i18n="footerDisclaimer">O Video Speed Max é uma extensão independente e não é afiliado, endossado ou patrocinado pelo YouTube, Google ou qualquer outra plataforma mencionada.</p>
+      <p class="footer-copy" data-i18n="footerCopyright">© 2026 MeTenK</p>
+    </div>
+  </footer>
+
+  <script defer src="/assets/locales/videospeedmax.js"></script>
+  <script defer src="/assets/i18n.js"></script>
+  <script defer src="/assets/videospeedmax.js"></script>
+</body>
+</html>

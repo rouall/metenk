@@ -707,6 +707,55 @@
       background-clip: text;
     }
 
+    /* Video Speed Max pairs with GmailBell on the left side of the logo. */
+    .videospeedmax-wrapper {
+      --videospeedmax-rest-offset: 250px;
+      --videospeedmax-enter-x: clamp(64px, calc(50vw - var(--videospeedmax-rest-offset) - 44px), 440px);
+      position: absolute;
+      right: calc(50% + 250px);
+      bottom: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .videospeedmax-icon {
+      width: 80px;
+      height: 80px;
+      transform-origin: 50% 90%;
+      filter: drop-shadow(0 8px 22px rgba(239, 68, 68, 0.32));
+    }
+
+    .videospeedmax-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: transform 0.3s ease, filter 0.3s ease;
+    }
+
+    .videospeedmax-wrapper:hover .videospeedmax-icon img {
+      transform: scale(1.1);
+      filter: drop-shadow(0 12px 30px rgba(239, 68, 68, 0.5));
+    }
+
+    .videospeedmax-label {
+      margin-top: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.9);
+      text-shadow: 0 2px 10px rgba(239, 68, 68, 0.42);
+      opacity: 1;
+      transform: translateY(0);
+      white-space: nowrap;
+      letter-spacing: 1px;
+      background: linear-gradient(135deg, #ffffff 0%, #a8b2d1 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
     @keyframes float {
       0%, 100% { transform: translateY(0px); }
       50% { transform: translateY(-20px); }
@@ -854,6 +903,76 @@
       }
     }
 
+    @keyframes videospeedmaxEnter {
+      0% {
+        transform: translateX(calc(var(--videospeedmax-enter-x) * -1));
+      }
+      25% {
+        transform: translateX(calc(var(--videospeedmax-enter-x) * -0.7143));
+      }
+      50% {
+        transform: translateX(calc(var(--videospeedmax-enter-x) * -0.4286));
+      }
+      75% {
+        transform: translateX(calc(var(--videospeedmax-enter-x) * -0.1429));
+      }
+      81% {
+        transform: translateX(calc(var(--videospeedmax-enter-x) * -0.0825));
+      }
+      89% {
+        transform: translateX(calc(var(--videospeedmax-enter-x) * -0.0277));
+      }
+      96% {
+        transform: translateX(calc(var(--videospeedmax-enter-x) * -0.0037));
+      }
+      100% {
+        transform: translateX(0);
+      }
+    }
+
+    /* A lively little hop as the play-arrow icon walks in and settles. */
+    @keyframes videospeedmaxWalk {
+      0%, 50% {
+        transform: translate3d(-1px, 0, 0) rotate(-6deg) scale(1.02, 0.98);
+      }
+      6.25%, 56.25% {
+        transform: translate3d(-1.5px, -2px, 0) rotate(-7deg) scale(1.035, 0.965);
+      }
+      12.5%, 62.5% {
+        transform: translate3d(0, -5px, 0) rotate(-2deg) scale(0.99, 1.015);
+      }
+      18.75%, 68.75% {
+        transform: translate3d(1px, -3px, 0) rotate(3deg) scale(0.985, 1.02);
+      }
+      25% {
+        transform: translate3d(1px, 0, 0) rotate(6deg) scale(1.02, 0.98);
+      }
+      31.25% {
+        transform: translate3d(1.5px, -2px, 0) rotate(7deg) scale(1.035, 0.965);
+      }
+      37.5% {
+        transform: translate3d(0, -5px, 0) rotate(2deg) scale(0.99, 1.015);
+      }
+      43.75% {
+        transform: translate3d(-1px, -3px, 0) rotate(-3deg) scale(0.985, 1.02);
+      }
+      75% {
+        transform: translate3d(1px, 0, 0) rotate(6deg) scale(1.02, 0.98);
+      }
+      81% {
+        transform: translate3d(1.5px, -2px, 0) rotate(7deg) scale(1.035, 0.965);
+      }
+      87.5% {
+        transform: translate3d(0, -4px, 0) rotate(2deg) scale(0.99, 1.015);
+      }
+      93.75% {
+        transform: translate3d(-0.5px, -1.5px, 0) rotate(-2deg) scale(0.995, 1.005);
+      }
+      100% {
+        transform: translate3d(0, 0, 0) rotate(0deg) scale(1, 1);
+      }
+    }
+
     @media (prefers-reduced-motion: no-preference) {
       .clockmax-wrapper {
         animation: clockmaxEnter 1.6s linear both;
@@ -869,6 +988,14 @@
 
       .gmailbell-icon {
         animation: gmailbellWalk 1.6s ease-in-out both;
+      }
+
+      .videospeedmax-wrapper {
+        animation: videospeedmaxEnter 1.6s linear both;
+      }
+
+      .videospeedmax-icon img {
+        animation: videospeedmaxWalk 1.6s ease-in-out both;
       }
     }
 
@@ -1872,6 +1999,11 @@
         right: calc(50% + 240px);
         --gmailbell-rest-offset: 240px;
       }
+
+      .videospeedmax-wrapper {
+        right: calc(50% + 78px);
+        --videospeedmax-rest-offset: 78px;
+      }
     }
 
     @media (max-width: 768px) {
@@ -1906,7 +2038,8 @@
       }
 
       .clockmax-wrapper,
-      .gmailbell-wrapper {
+      .gmailbell-wrapper,
+      .videospeedmax-wrapper {
         position: static;
       }
 
@@ -1919,14 +2052,21 @@
         --gmailbell-enter-x: calc(50vw - 58px);
       }
 
+      .videospeedmax-wrapper {
+        order: -2;
+        --videospeedmax-enter-x: calc(50vw - 58px);
+      }
+
       .clockmax-icon,
-      .gmailbell-icon {
+      .gmailbell-icon,
+      .videospeedmax-icon {
         width: 60px;
         height: 60px;
       }
 
       .clockmax-label,
-      .gmailbell-label {
+      .gmailbell-label,
+      .videospeedmax-label {
         font-size: 12px;
         margin-top: 8px;
       }

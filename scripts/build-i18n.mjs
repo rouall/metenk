@@ -24,13 +24,15 @@ const SITE = 'https://metenk.com';
 const CHECK = process.argv.includes('--check');
 
 /* Keep deterministic: bump when the page set changes. */
-const LASTMOD = '2026-12-26';
+const LASTMOD = '2026-12-30';
 
 const PAGES = [
   { key: 'index', file: 'index.html' },
   { key: 'about', file: 'about.html' },
   { key: 'clockmax', file: 'clockmax.html' },
   { key: 'gmailbell', file: 'gmailbell.html' },
+  { key: 'videospeedmax', file: 'videospeedmax.html' },
+  { key: 'videospeedmax-privacy-policy', file: 'videospeedmax-privacy-policy.html' },
   { key: 'gmailbell-privacy-policy', file: 'gmailbell-privacy-policy.html' },
   { key: 'sponsor', file: 'sponsor.html' },
   { key: 'vip-redeem-code', file: 'vip-redeem-code.html' },
