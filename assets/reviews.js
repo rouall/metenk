@@ -7,7 +7,9 @@
  * Design rules
  *   - One mixed wall: Chrome / Edge / Firefox reviews are not labelled.
  *   - No modal, no links on cards — stars, quote, nickname only.
- *   - Quotes are shown in the visitor's site language (translated when needed).
+ *   - Quotes are shown verbatim in the reviewer's original language, on every
+ *     site language, so the wall stays authentic. Data files may still carry
+ *     `translation` entries for reference; they are intentionally not rendered.
  *   - Duplicated list keeps the CSS translateX(-50%) loop seamless.
  *   - Hover pauses the motion; prefers-reduced-motion gets a static row (CSS).
  *
@@ -47,10 +49,6 @@
     return assetBase + path;
   }
 
-  function lang() {
-    return (global.MetiI18n && global.MetiI18n.lang) || 'en';
-  }
-
   function t(key, fallback) {
     var value = global.MetiI18n && global.MetiI18n.t(key, fallback);
     return value != null ? value : fallback;
@@ -63,35 +61,11 @@
   }
 
   /**
-   * Quote in the visitor's language. Falls back through the closest
-   * language variant (e.g. zh-TW → zh) and then English (the shared
-   * translation) before the original wording.
+   * Quote verbatim, in the language the reviewer wrote it in. No translation
+   * and no language fallback: real reviews read as real reviews.
    */
-  var LANG_FALLBACKS = {
-    'zh': ['zh-TW'],
-    'zh-TW': ['zh'],
-    'pt': ['pt-BR'],
-    'pt-BR': ['pt']
-  };
-
-  function sameLanguage(a, b) {
-    if (!a || !b) return false;
-    return a === b || a.split('-')[0] === b.split('-')[0];
-  }
-
   function quoteFor(review) {
-    var active = lang();
-    var translations = review.translation || {};
-
-    if (translations[active]) return translations[active];
-    if (sameLanguage(review.lang, active)) return review.body;
-
-    var siblings = LANG_FALLBACKS[active] || [];
-    for (var i = 0; i < siblings.length; i++) {
-      if (translations[siblings[i]]) return translations[siblings[i]];
-    }
-
-    return translations.en || review.body;
+    return review.body;
   }
 
   function el(tag, className, text) {

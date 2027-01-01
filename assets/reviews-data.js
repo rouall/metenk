@@ -6,9 +6,9 @@
  * one wall of feedback, not a platform-by-platform breakdown.
  *
  * Full review text is preserved verbatim; only whitespace is normalised.
- * `translation` holds the localized version shown when the visitor's site
- * language differs from `lang`. Chinese and English are maintained first;
- * other locales fall back to English until their text is translated.
+ * Reviews are shown in their original language on every site locale, exactly
+ * as posted on the store. `translation` entries are kept for reference only
+ * and are not rendered.
  *
  * HOW TO ADD A REVIEW
  *   id           unique string (store + review id)
@@ -18,7 +18,7 @@
  *   lang         language the review was originally written in
  *   date         ISO date (YYYY-MM-DD), provenance only
  *   body         original text (excerpts end with "…")
- *   translation  optional localized versions keyed by site language
+ *   translation  optional reference translations, not rendered (reviews show original text)
  *   avatar       optional local image path, e.g. "assets/reviews/avatars/id.jpg"
  *                (store images are copied into the repo — never hotlinked)
  *                when omitted or failing to load, a subtle silhouette is used

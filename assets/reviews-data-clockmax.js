@@ -7,8 +7,9 @@
  * window.METI_REVIEWS namespace so reviews.js can render either product.
  *
  * Full review text is preserved verbatim; only whitespace is normalised.
- * Chinese and English translations are maintained first; other site
- * languages fall back to English until their text is translated.
+ * Reviews are shown in their original language on every site locale, exactly
+ * as posted on the store. `translation` entries are kept for reference only
+ * and are not rendered.
  */
 window.METI_REVIEWS = {
   updatedAt: '2027-01-02',
