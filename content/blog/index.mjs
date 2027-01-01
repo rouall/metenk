@@ -10,6 +10,7 @@
 
 import aiSourcesFocusVerification from './ai-sources-focus-verification.mjs';
 import howLongToFormAHabit from './how-long-to-form-a-habit/index.mjs';
+import howOftenStandUp from './how-often-stand-up.mjs';
 import multipleTimers from './multiple-timers.mjs';
 import realTimeReminders from './real-time-reminders.mjs';
 import walkFirst from './walk-first.mjs';
@@ -106,6 +107,7 @@ function withTranslations(article) {
 }
 
 const ARTICLES_RAW = [
+  howOftenStandUp,
   aiSourcesFocusVerification,
   multipleTimers,
   realTimeReminders,

@@ -1,7 +1,7 @@
 export default {
   slug: 'daily-reminders',
   datePublished: '2026-12-14',
-  dateModified: '2026-12-23',
+  dateModified: '2027-01-01',
   readingMinutes: { en: 5, zh: 4 },
   category: { en: 'Daily Rhythm', zh: '日常节奏' },
   related: ['prospective-memory', 'how-long-to-form-a-habit', 'pomodoro-break'],
@@ -45,7 +45,7 @@ export default {
 <h2>Three small things worth a reminder</h2>
 <ol>
 <li><strong>Water.</strong> Don't chase an extreme number, and don't wait until you're thirsty. Set one fixed time in the morning and one in the afternoon; small and often feels better than one large glass.</li>
-<li><strong>Standing up.</strong> A common practice is to get up and move for two minutes every 45–60 minutes of work: refill water, look into the distance, roll your shoulders. Don't make the reminder a moral police officer — keep it gentle, snooze it when you're busy, but don't ignore it three times in a row.</li>
+<li><strong>Standing up.</strong> If post-meal glucose is the priority, 2026 trial meta-analyses favour walking breaks closer to every 20–30 minutes, while the 45–60 minute band did not reach statistical significance in pooled subgroups. If half-hour alerts break your concentration, a longer interval you actually follow is a practical compromise — walk for a couple of minutes rather than only standing still. We review the trials in detail in <a href="/blog/how-often-stand-up.html">how often you should get up from your desk</a>. Snooze when you are genuinely busy, and avoid stacking frequent alerts you ignore.</li>
 <li><strong>Medicine on time.</strong> Set a daily or weekday reminder according to your doctor's or pharmacist's instructions, and keep the medicine somewhere you pass (dining table, next to your glass). A reminder only helps you not miss it; how to take it and whether to stop is a question for your clinician — this cannot replace medical advice.</li>
 </ol>
 <h2>Two principles that matter more than the reminder itself</h2>
@@ -71,7 +71,7 @@ export default {
 <h2>三件最值得设提醒的小事</h2>
 <ol>
 <li><strong>喝水。</strong>不用追求夸张的饮水量，也别等口渴才喝。上午和下午各设一个固定时间，小杯多次，比一次灌一大杯舒服。</li>
-<li><strong>久坐后起身。</strong>常见做法是每工作 45–60 分钟起来走两分钟：接杯水、看看远处、活动一下肩膀。提醒不要做成「道德警察」，用轻一点的提示，忙的时候可以稍后提醒，但别连续忽略三次。</li>
+<li><strong>久坐后起身。</strong>如果主要看餐后血糖证据，2026 年的试验汇总更支持每 20～30 分钟走动一次；45～60 分钟档在合并数据里未达到统计学显著。如果半小时提醒太打断工作，选一个你能坚持照做的间隔也可以，关键是提醒响了以后真的走动几分钟，而不是只站起来不动。具体试验数字可以看我们写的<a href="/zh/blog/how-often-stand-up.html">《久坐提醒多久一次》证据核查</a>。忙的时候用稍后提醒顺延，但提醒别密到自己习惯性关掉。</li>
 <li><strong>按时吃药。</strong>按医生或药师的嘱咐设好每天/工作日的提醒，把药放在你会经过的地方（餐桌、水杯旁）。提醒只是帮你别错过，具体怎么吃、能不能停药，一定要听医嘱，它不能替代医疗建议。</li>
 </ol>
 <h2>提醒的两个原则，比提醒本身更重要</h2>
@@ -94,7 +94,7 @@ export default {
       },
       {
         q: 'How often should I get a stand-up reminder?',
-        a: 'There is no universal standard. A common practice is to stand and move for two minutes every 45–60 minutes of work; adjust to your own rhythm. When you are busy you can snooze, but try not to ignore it three times in a row.'
+        a: 'There is no universal minute standard. For post-meal glucose, 2026 trial meta-analyses favour walking breaks every 20–30 minutes; the 45–60-minute band did not reach statistical significance against uninterrupted sitting. If you need longer focus stretches, choose an interval you will actually follow and walk during the break rather than only standing.'
       },
       {
         q: 'Can a medicine reminder replace my doctor’s instructions?',
@@ -112,7 +112,7 @@ export default {
       },
       {
         q: '久坐提醒多久一次合适？',
-        a: '没有统一标准。常见做法是每工作 45–60 分钟起身活动两分钟，按自己的节奏调整。忙的时候可以稍后提醒，但别连续忽略三次。'
+        a: '没有统一的分钟标准。如果看餐后血糖证据，2026 年的试验汇总更支持每 20～30 分钟走动一次，45～60 分钟档相对连续久坐未达统计学显著。如果需要较长的专注时间，选一个你真正会照做的间隔，响铃后走动两分钟而不是只站起来。'
       },
       {
         q: '吃药提醒能代替医嘱吗？',
