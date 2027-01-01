@@ -1,9 +1,9 @@
 /*!
  * GmailBell — product page behaviour
  * ---------------------------------------------------------------------------
- * Store links live in one place. Chrome and Edge are live; once Firefox is
- * published, fill in its URL below and its button switches from "In review"
- * to a real link (and its markup from <span> to <a>).
+ * Store links live in one place. Chrome, Edge, and Firefox are live; an
+ * empty URL here falls back to the "coming soon" state if a store link is
+ * ever removed again.
  */
 
 (function () {
@@ -12,7 +12,7 @@
   var STORE_LINKS = {
     chrome: 'https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj?utm_source=metenk.com&utm_medium=product_page&utm_campaign=gmailbell',
     edge: 'https://microsoftedge.microsoft.com/addons/detail/gcipcniihbmlpabjipbfnpapkljkjbfa?utm_source=metenk.com&utm_medium=product_page&utm_campaign=gmailbell',
-    firefox: ''
+    firefox: 'https://addons.mozilla.org/firefox/addon/gmailbell-real-time-new-mail/?utm_source=metenk.com&utm_medium=product_page&utm_campaign=gmailbell'
   };
 
   function setupStoreButtons() {

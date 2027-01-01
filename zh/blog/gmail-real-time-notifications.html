@@ -321,7 +321,7 @@
 
 <h2>5. 方法四：在浏览器本地检查 Gmail 的扩展</h2>
 <p>这是 GmailBell 针对的场景，下面只讲它实际怎么工作、边界在哪，不做宣传话术。</p>
-<p>在 Chrome、Edge 或 Firefox 版里安装扩展，并让这个浏览器配置文件保持登录 Gmail。扩展不保存密码，也没有自己的服务器。后台 Service Worker 按闹钟唤醒，用浏览器现有的 Gmail 会话读取收件箱和垃圾邮件那两个很小的 Atom 未读 feed，再与上一次检查结果比对 <a href="#ref-5">[5]</a> <a href="#ref-11">[11]</a>。发现新邮件后，它更新工具栏角标、把邮件加进最近列表，并按你选的提醒方式发出提示。</p>
+<p>在 Chrome、Edge 或 Firefox 里安装扩展，并让这个浏览器配置文件保持登录 Gmail。扩展不保存密码，也没有自己的服务器。后台 Service Worker 按闹钟唤醒，用浏览器现有的 Gmail 会话读取收件箱和垃圾邮件那两个很小的 Atom 未读 feed，再与上一次检查结果比对 <a href="#ref-5">[5]</a> <a href="#ref-11">[11]</a>。发现新邮件后，它更新工具栏角标、把邮件加进最近列表，并按你选的提醒方式发出提示。</p>
 <p>权限申请得很窄：Chrome 版只要 storage、alarms、offscreen 音频，以及仅限 <code>https://mail.google.com/*</code> 的站点访问；Firefox 版要 storage、alarms、右键菜单和同一个 Gmail 站点权限。它没有申请 cookies 权限，不读取 cookie 值，也不存储邮件正文 <a href="#ref-6">[6]</a>。它从 feed 里读取的是未读数量，以及每条邮件的发件人、主题和摘要，用来显示最近列表和可选的邮件预览。</p>
 <p>提醒方式可以调，不是固定一个弹窗：可以在图标上显示未读数，选仅声音、新标签页、弹窗或直接打开 Gmail；铃声有多种，包括会念出“你有新邮件”的语音；音量和响铃时长可调；可以开启窗口轻微抖动；投屏时可以关掉邮件详情预览。免打扰时段会把通知和声音静音，但角标照常更新。分类过滤可以让你关掉社交、推广、更新、论坛或垃圾邮件的提醒；分类是根据发件人、主题和摘要在本地估算的，不是 Gmail 官方标签，偶尔会估错。“忽略旧未读”打开后，只提醒开启之后新到的邮件。</p>
 <p>限制同样要说清楚。浏览器必须开着：退出 Chrome 或 Firefox 后，装好的扩展什么也不做；电脑睡眠时所有检查都会暂停 <a href="#ref-11">[11]</a>。它监控的是当前浏览器配置文件默认登录的那个 Gmail 账号，不会把多个 Google 账号合成一个列表。检测靠轮询，默认 30 秒间隔意味着最多大约 30 秒的延迟，而 Gmail 的 feed 本身也可能比网页界面稍慢一点。Gmail 登录过期后，扩展会提示需要重新登录。</p>
@@ -345,7 +345,7 @@
 
 <h2>7. 在 GmailBell 里一步步设置</h2>
 <ol>
-  <li><strong>安装。</strong>从 <a href="/zh/gmailbell.html" data-track-placement="body">GmailBell 产品页</a>上的 Chrome 应用商店或 Microsoft Edge 加载项链接安装。Firefox 版已构建，商店上架状态以产品页为准。</li>
+  <li><strong>安装。</strong>从 <a href="/zh/gmailbell.html" data-track-placement="body">GmailBell 产品页</a>上的 Chrome 应用商店、Microsoft Edge 加载项或 Firefox 附加组件链接安装。</li>
   <li><strong>在这个浏览器配置文件里保持登录 Gmail。</strong>不需要留着 Gmail 标签页，但这个配置文件里要有有效的 Gmail 会话。如果你用多个浏览器配置文件，把它装在你真正关心的那个 Gmail 账号所在的环境。</li>
   <li><strong>固定图标并打开面板。</strong>弹窗里能看到未读数、最近未读邮件、立即检查按钮，以及声音和免打扰的快捷开关。</li>
   <li><strong>设检查间隔。</strong>打开设置，可选每 30 秒、1 分钟、2 分钟、5 分钟，或 30 秒到 86,400 秒之间的自定义值。30 秒是合理的默认值；如果你只需要大致提醒一下，拉长间隔可以减少后台请求。</li>

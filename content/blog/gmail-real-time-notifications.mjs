@@ -214,7 +214,7 @@ export default {
 
 <h2>5. Method 4: A browser extension that checks Gmail locally</h2>
 <p>This is the option GmailBell was built for, so we will describe its actual mechanics and limits rather than market claims.</p>
-<p>You install the extension in Chrome, Edge, or a Firefox build and stay signed in to Gmail in that browser profile. The extension holds no password and runs no server. A background service worker wakes on an alarm, fetches the small Atom unread feeds for Inbox and Spam using the browser’s existing Gmail session, and compares the entries with the previous check <a href="#ref-5">[5]</a> <a href="#ref-11">[11]</a>. When a new message appears, it updates the toolbar badge, adds the message to its recent list, and raises whichever alert style you selected.</p>
+<p>You install the extension in Chrome, Edge, or Firefox and stay signed in to Gmail in that browser profile. The extension holds no password and runs no server. A background service worker wakes on an alarm, fetches the small Atom unread feeds for Inbox and Spam using the browser’s existing Gmail session, and compares the entries with the previous check <a href="#ref-5">[5]</a> <a href="#ref-11">[11]</a>. When a new message appears, it updates the toolbar badge, adds the message to its recent list, and raises whichever alert style you selected.</p>
 <p>Its permissions are narrow: the Chrome build requests storage, alarms, offscreen audio, and host access to <code>https://mail.google.com/*</code> only; the Firefox build requests storage, alarms, context menus, and the same Gmail host. It does not request the cookies permission, does not read cookie values, and does not store message bodies <a href="#ref-6">[6]</a>. What it does read from the feed is the unread count plus each entry’s sender, subject, and snippet, which is what the recent list and optional preview display.</p>
 <p>Alerts are configurable rather than one fixed popup. You can show the unread count on the icon, choose sound only, a new tab, a popup, or opening Gmail directly, pick from several ringtones including a spoken “You have new mail” voice, set volume and ring duration, enable a gentle window shake, and turn off message previews when you share your screen. Do Not Disturb hours mute notifications and sounds while the badge keeps updating. Category filtering lets you silence Social, Promotions, Updates, Forums, or Spam; categories are estimated locally from sender, subject, and snippet, not copied from Gmail’s official labels, so estimates can occasionally be wrong. “Ignore old unread” restricts alerts to mail that arrives after you switch it on.</p>
 <p>The limits are just as important. The browser must be running: an installed extension does nothing after you quit Chrome or Firefox, and computer sleep pauses everything <a href="#ref-11">[11]</a>. It monitors the Gmail account your browser profile is signed in to by default, not several Google accounts at once. Detection is polling, so the default 30-second interval means a delay of up to roughly 30 seconds, and Gmail’s own feed can lag a little behind the web interface. If your Gmail session expires, the extension reports that you need to sign in again.</p>
@@ -238,7 +238,7 @@ export default {
 
 <h2>7. Setting up GmailBell step by step</h2>
 <ol>
-  <li><strong>Install it.</strong> Use the Chrome Web Store or Microsoft Edge Add-ons listing linked from the <a href="/gmailbell.html">GmailBell page</a>. A Firefox build exists; check the product page for its current store status.</li>
+  <li><strong>Install it.</strong> Use the Chrome Web Store, Microsoft Edge Add-ons, or Firefox Add-ons listing linked from the <a href="/gmailbell.html">GmailBell page</a>.</li>
   <li><strong>Stay signed in to Gmail in that browser profile.</strong> You do not need to keep a Gmail tab open, but the profile must have a live Gmail session. If you use several browser profiles, install it in the profile that holds the Gmail account you care about.</li>
   <li><strong>Pin the icon and open the panel.</strong> The popup shows the unread count, recent unread mail, a check-now button, and quick switches for sound and Do Not Disturb.</li>
   <li><strong>Set the check interval.</strong> Open Settings and choose every 30 seconds, 1 minute, 2 minutes, 5 minutes, or a custom value between 30 seconds and 86,400 seconds. Thirty seconds is a sensible default; a longer interval reduces background requests if you only want a rough nudge.</li>
@@ -305,7 +305,7 @@ export default {
 
 <h2>5. 方法四：在浏览器本地检查 Gmail 的扩展</h2>
 <p>这是 GmailBell 针对的场景，下面只讲它实际怎么工作、边界在哪，不做宣传话术。</p>
-<p>在 Chrome、Edge 或 Firefox 版里安装扩展，并让这个浏览器配置文件保持登录 Gmail。扩展不保存密码，也没有自己的服务器。后台 Service Worker 按闹钟唤醒，用浏览器现有的 Gmail 会话读取收件箱和垃圾邮件那两个很小的 Atom 未读 feed，再与上一次检查结果比对 <a href="#ref-5">[5]</a> <a href="#ref-11">[11]</a>。发现新邮件后，它更新工具栏角标、把邮件加进最近列表，并按你选的提醒方式发出提示。</p>
+<p>在 Chrome、Edge 或 Firefox 里安装扩展，并让这个浏览器配置文件保持登录 Gmail。扩展不保存密码，也没有自己的服务器。后台 Service Worker 按闹钟唤醒，用浏览器现有的 Gmail 会话读取收件箱和垃圾邮件那两个很小的 Atom 未读 feed，再与上一次检查结果比对 <a href="#ref-5">[5]</a> <a href="#ref-11">[11]</a>。发现新邮件后，它更新工具栏角标、把邮件加进最近列表，并按你选的提醒方式发出提示。</p>
 <p>权限申请得很窄：Chrome 版只要 storage、alarms、offscreen 音频，以及仅限 <code>https://mail.google.com/*</code> 的站点访问；Firefox 版要 storage、alarms、右键菜单和同一个 Gmail 站点权限。它没有申请 cookies 权限，不读取 cookie 值，也不存储邮件正文 <a href="#ref-6">[6]</a>。它从 feed 里读取的是未读数量，以及每条邮件的发件人、主题和摘要，用来显示最近列表和可选的邮件预览。</p>
 <p>提醒方式可以调，不是固定一个弹窗：可以在图标上显示未读数，选仅声音、新标签页、弹窗或直接打开 Gmail；铃声有多种，包括会念出“你有新邮件”的语音；音量和响铃时长可调；可以开启窗口轻微抖动；投屏时可以关掉邮件详情预览。免打扰时段会把通知和声音静音，但角标照常更新。分类过滤可以让你关掉社交、推广、更新、论坛或垃圾邮件的提醒；分类是根据发件人、主题和摘要在本地估算的，不是 Gmail 官方标签，偶尔会估错。“忽略旧未读”打开后，只提醒开启之后新到的邮件。</p>
 <p>限制同样要说清楚。浏览器必须开着：退出 Chrome 或 Firefox 后，装好的扩展什么也不做；电脑睡眠时所有检查都会暂停 <a href="#ref-11">[11]</a>。它监控的是当前浏览器配置文件默认登录的那个 Gmail 账号，不会把多个 Google 账号合成一个列表。检测靠轮询，默认 30 秒间隔意味着最多大约 30 秒的延迟，而 Gmail 的 feed 本身也可能比网页界面稍慢一点。Gmail 登录过期后，扩展会提示需要重新登录。</p>
@@ -329,7 +329,7 @@ export default {
 
 <h2>7. 在 GmailBell 里一步步设置</h2>
 <ol>
-  <li><strong>安装。</strong>从 <a href="/zh/gmailbell.html">GmailBell 产品页</a>上的 Chrome 应用商店或 Microsoft Edge 加载项链接安装。Firefox 版已构建，商店上架状态以产品页为准。</li>
+  <li><strong>安装。</strong>从 <a href="/zh/gmailbell.html">GmailBell 产品页</a>上的 Chrome 应用商店、Microsoft Edge 加载项或 Firefox 附加组件链接安装。</li>
   <li><strong>在这个浏览器配置文件里保持登录 Gmail。</strong>不需要留着 Gmail 标签页，但这个配置文件里要有有效的 Gmail 会话。如果你用多个浏览器配置文件，把它装在你真正关心的那个 Gmail 账号所在的环境。</li>
   <li><strong>固定图标并打开面板。</strong>弹窗里能看到未读数、最近未读邮件、立即检查按钮，以及声音和免打扰的快捷开关。</li>
   <li><strong>设检查间隔。</strong>打开设置，可选每 30 秒、1 分钟、2 分钟、5 分钟，或 30 秒到 86,400 秒之间的自定义值。30 秒是合理的默认值；如果你只需要大致提醒一下，拉长间隔可以减少后台请求。</li>
