@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>不一直开着 Gmail，怎么实时收到新邮件提醒？4 种方法对比与设置 | MeTenk</title>
+  <meta name="description" content="Gmail 自带的桌面通知只在 Gmail 开着时有效。本文对比 4 种不打开 Gmail 也能收新邮件提醒的方法（本地浏览器扩展、桌面邮件客户端、过滤器转发、继续开着标签页），给出设置步骤、延迟与隐私边界，以及安装任何 Gmail 扩展前的权限核查清单。">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="canonical" href="https://metenk.com/zh/blog/gmail-real-time-notifications.html">
+  <link rel="alternate" hreflang="en" href="https://metenk.com/blog/gmail-real-time-notifications.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/gmail-real-time-notifications.html">
+  <link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/gmail-real-time-notifications.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MeTenk">
+  <meta property="og:title" content="不一直开着 Gmail，怎么实时收到新邮件提醒？4 种方法对比与设置 | MeTenk">
+  <meta property="og:description" content="Gmail 自带的桌面通知只在 Gmail 开着时有效。本文对比 4 种不打开 Gmail 也能收新邮件提醒的方法（本地浏览器扩展、桌面邮件客户端、过滤器转发、继续开着标签页），给出设置步骤、延迟与隐私边界，以及安装任何 Gmail 扩展前的权限核查清单。">
+  <meta property="og:url" content="https://metenk.com/zh/blog/gmail-real-time-notifications.html">
+  <meta property="og:image" content="https://metenk.com/resource/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="article:published_time" content="2027-01-01">
+  <meta property="article:modified_time" content="2027-01-01">
+  <meta property="article:section" content="邮件与工作流">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="不一直开着 Gmail，怎么实时收到新邮件提醒？4 种方法对比与设置 | MeTenk">
+  <meta name="twitter:description" content="Gmail 自带的桌面通知只在 Gmail 开着时有效。本文对比 4 种不打开 Gmail 也能收新邮件提醒的方法（本地浏览器扩展、桌面邮件客户端、过滤器转发、继续开着标签页），给出设置步骤、延迟与隐私边界，以及安装任何 Gmail 扩展前的权限核查清单。">
+  <meta name="twitter:image" content="https://metenk.com/resource/og-image.png">
+  <link rel="stylesheet" href="/assets/blog.css">
+  <script defer src="/assets/analytics.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://metenk.com/#organization",
+      "name": "MeTenk",
+      "url": "https://metenk.com/",
+      "logo": "https://metenk.com/resource/icon128.png"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://metenk.com/zh/#website",
+      "url": "https://metenk.com/zh/",
+      "name": "MeTenk",
+      "publisher": {
+        "@id": "https://metenk.com/#organization"
+      },
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://metenk.com/zh/blog/gmail-real-time-notifications.html#article",
+      "headline": "不一直开着 Gmail，怎么实时收到新邮件提醒？4 种方法对比与设置",
+      "description": "Gmail 自带的桌面通知只在 Gmail 开着时有效。本文对比 4 种不打开 Gmail 也能收新邮件提醒的方法（本地浏览器扩展、桌面邮件客户端、过滤器转发、继续开着标签页），给出设置步骤、延迟与隐私边界，以及安装任何 Gmail 扩展前的权限核查清单。",
+      "inLanguage": "zh-CN",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "author": {
+        "@type": "Organization",
+        "name": "MeTenk 团队",
+        "url": "https://metenk.com/zh/about.html"
+      },
+      "publisher": {
+        "@id": "https://metenk.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://metenk.com/zh/blog/gmail-real-time-notifications.html"
+      },
+      "isPartOf": {
+        "@id": "https://metenk.com/zh/#website"
+      },
+      "image": [
+        "https://metenk.com/resource/og-image.png"
+      ],
+      "articleSection": "邮件与工作流",
+      "keywords": "gmail 新邮件提醒, 不打开 gmail 收邮件提醒, gmail 实时提醒, gmail 桌面通知, gmail 新邮件提醒 扩展, gmail 通知 不打开网页, gmail 邮件提醒 插件, gmail 新邮件声音提醒, gmailbell",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Turn Gmail notifications on or off",
+          "datePublished": "2027",
+          "url": "https://support.google.com/mail/answer/1075549"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Forward mail to another account",
+          "datePublished": "2027",
+          "url": "https://support.google.com/mail/answer/10957"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Check Gmail through other email platforms",
+          "datePublished": "2027",
+          "url": "https://support.google.com/mail/answer/7126229"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Create rules to filter your emails",
+          "datePublished": "2027",
+          "url": "https://support.google.com/mail/answer/6579"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "The Atom Syndication Format (RFC 4287)",
+          "datePublished": "2005",
+          "url": "https://www.rfc-editor.org/rfc/rfc4287"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Declare permissions",
+          "datePublished": "2027",
+          "url": "https://developer.chrome.com/docs/extensions/develop/concepts/declare-permissions"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Change site permissions in Chrome",
+          "datePublished": "2027",
+          "url": "https://support.google.com/chrome/answer/114662"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Push notifications in Firefox",
+          "datePublished": "2027",
+          "url": "https://support.mozilla.org/en-US/kb/push-notifications-firefox"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Notifications and Do Not Disturb in Windows",
+          "datePublished": "2027",
+          "url": "https://support.microsoft.com/en-us/windows/experience/notifications-and-do-not-disturb-in-windows"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Change Notifications settings on Mac",
+          "datePublished": "2027",
+          "url": "https://support.apple.com/guide/mac-help/change-notifications-settings-mh40583/mac"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Extension service worker lifecycle",
+          "datePublished": "2027",
+          "url": "https://developer.chrome.com/docs/extensions/develop/concepts/service-workers/lifecycle"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://metenk.com/zh/blog/gmail-real-time-notifications.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://metenk.com/zh/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "文章",
+          "item": "https://metenk.com/zh/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "不一直开着 Gmail，怎么实时收到新邮件提醒？4 种方法对比与设置",
+          "item": "https://metenk.com/zh/blog/gmail-real-time-notifications.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://metenk.com/zh/blog/gmail-real-time-notifications.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "不打开 Gmail 也能收到新邮件提醒吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。用本地检查 Gmail 的浏览器扩展（例如 GmailBell），只要浏览器在运行、这个浏览器配置文件里已登录 Gmail，即使关掉 Gmail 标签页也会提醒。桌面邮件客户端或 Gmail 转发规则同样不需要开着 Gmail。Gmail 自带的桌面通知做不到。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "浏览器完全关闭时还能收到 Gmail 提醒吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "浏览器扩展不行，扩展只在浏览器运行时工作。浏览器关闭时仍要提醒，可以用手机上的 Gmail App、常驻运行的桌面邮件客户端，或者用 Gmail 过滤器把邮件转发到另一个地址或自动化服务。转发在 Gmail 服务器端执行，但接收方会看到完整邮件内容。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "GmailBell 需要我的 Gmail 密码吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。GmailBell 复用浏览器配置文件里已登录的 Gmail 会话，不会索要 Google 密码，也不读取 cookie 值。如果 Gmail 登录过期或你退出了账号，扩展会提示需要先登录 Gmail，而不是弹出密码框。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "GmailBell 的提醒有多快？为什么不是瞬间到达？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GmailBell 按定时器检查 Gmail 的未读收件箱与垃圾邮件 feed：默认每 30 秒一次，另有 1、2、5 分钟预设，自定义范围是 30 秒到 24 小时。所以新邮件出现在 feed 后，大约在一个检查间隔内会被发现，而不是邮件到达 Gmail 服务器的毫秒级瞬间。打开 Gmail 标签页时，扩展还会从页面读取实时未读数。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "GmailBell 会把邮件标为已读、删除或改动我的邮箱吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。它只读取未读数量和最近条目（发件人、主题、摘要）并显示在面板里，不会修改、删除、归档或标为已读。打开“忽略旧未读”只改变扩展显示和提醒的范围，Gmail 本身不会被改动。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "GmailBell 支持多个 Gmail 账号吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "它监控的是当前浏览器配置文件默认登录的那个 Gmail 账号，不会把多个 Google 账号合并成一个列表。如果你需要同时提醒多个账号，用配置了多个账号的桌面邮件客户端，或者分浏览器配置文件，会更合适。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/zh/">
+          <img src="/resource/icon128.png" alt="" width="26" height="26">
+          <span>MeTenk</span>
+        </a>
+        <nav class="topbar-nav" aria-label="主导航">
+          <a href="/zh/">产品</a>
+          <a href="/zh/blog/" class="is-active" aria-current="page">文章</a>
+          <a href="/zh/about.html">关于</a>
+          <details class="lang-menu">
+            <summary aria-label="语言">中文</summary>
+            <div class="lang-options">
+              <a href="/blog/gmail-real-time-notifications.html" hreflang="en" lang="en">English</a>
+              <a href="/zh/blog/gmail-real-time-notifications.html" hreflang="zh-CN" lang="zh-CN" aria-current="page">中文</a>
+            </div>
+          </details>
+        </nav>
+      </div>
+    </header>
+
+  <main>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="面包屑导航">
+        <a href="/zh/">首页</a>
+        <span aria-hidden="true">/</span>
+        <a href="/zh/blog/">文章</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">不一直开着 Gmail，怎么实时收到新邮件提醒？4 种方法对比与设置</span>
+      </nav>
+
+      <article>
+        <header class="article-header">
+          <div class="eyebrow-row">
+            <span class="eyebrow">邮件与工作流</span>
+            <span class="eyebrow eyebrow--plain">约 10 分钟读完</span>
+          </div>
+          <h1 class="article-title">不一直开着 Gmail，怎么实时收到新邮件提醒？4 种方法对比与设置</h1>
+          <p class="article-lead">Gmail 自带的桌面通知只在 Gmail 开着时有效。本文对比 4 种不打开 Gmail 也能收新邮件提醒的方法（本地浏览器扩展、桌面邮件客户端、过滤器转发、继续开着标签页），给出设置步骤、延迟与隐私边界，以及安装任何 Gmail 扩展前的权限核查清单。</p>
+          <p class="article-meta"><a href="/zh/about.html">MeTenk 团队</a><span class="dot">&middot;</span>发布于 2027 年 1 月 1 日<span class="dot">&middot;</span>约 10 分钟读完</p>
+        </header>
+
+        <section class="key-points" aria-label="要点">
+          <p class="key-points-title">要点</p>
+          <ul>
+            <li>Gmail 自带的桌面通知要求 Gmail 在浏览器标签页或窗口中保持打开；关掉页面，提醒就停止。这是它的设计方式，不是故障。</li>
+            <li>不打开 Gmail 也能收提醒的办法有 4 种：继续开着 Gmail、用桌面邮件客户端通过 IMAP 收信、用过滤器把新邮件转发到另一个地址、装一个在浏览器本地检查 Gmail 的扩展（GmailBell 默认每 30 秒检查一次）。</li>
+            <li>几种方案的关键差别在邮件内容去了哪里：本地扩展在浏览器里读取 Gmail 的未读 feed；转发会把完整邮件发给另一个地址或服务；桌面客户端会把邮件下载到本机。</li>
+            <li>安装任何 Gmail 提醒工具前，先确认它不会索要 Google 密码、申请了哪些站点权限、是否把数据发往自己的服务器。</li>
+          </ul>
+        </section>
+
+        <div class="prose">
+<p>先给结论：Gmail 自带的桌面通知只在 Gmail 打开于浏览器标签页或窗口时才会出现。想在 Gmail 关着的时候也在电脑上收到提醒，实际可选的路只有 4 条：继续开着 Gmail；用桌面邮件客户端通过 IMAP 收信；用 Gmail 过滤器把新邮件转发到另一个地址；或者装一个在浏览器本地检查 Gmail 的扩展。我们自己开发的 GmailBell 走第四条路，默认每 30 秒检查一次。</p>
+<p>这 4 种方式并不等价。差别在三个地方：邮件内容会不会离开 Gmail、有没有程序必须一直运行、提醒最多可能延迟多久。下面按这三点做对比，并给出 Gmail 自带通知和 GmailBell 的具体设置步骤，最后附一份安装任何 Gmail 扩展前都应该过一遍的权限核查清单。</p>
+
+<h2>1. 电脑上的“实时”到底是什么意思</h2>
+<p>手机上，Gmail App 能从 Google 服务器收到推送，App 没开也能弹通知。到了电脑浏览器，Gmail 网页版并没有给扩展开放这样的推送通道。Gmail 自带的桌面通知之所以能工作，是因为打开的 Gmail 页面自己保持着与 Google 的连接，新邮件到达时由页面请求浏览器弹出系统通知 <a href="#ref-1">[1]</a>。把这个页面关掉，就没有东西负责触发提醒了。</p>
+<p>浏览器扩展无法订阅 Gmail 的私有推送源，它能做的是定时检查。GmailBell 默认每 30 秒读取一次 Gmail 收件箱和垃圾邮件的 Atom 未读 feed，与上一次看到的内容比对，只有出现新条目才提醒 <a href="#ref-5">[5]</a>。这是轮询，不是推送。实际效果是：新邮件出现在 feed 后，大约在一个检查间隔内被发现。打开 Gmail 标签页时，GmailBell 的内容脚本还会从页面读取实时未读数，让图标角标与 Gmail 显示的数字一致。</p>
+<p>转发是唯一在 Google 服务器端执行、而不是在你电脑上执行的方案，所以浏览器全关也能工作 <a href="#ref-2">[2]</a>。如果你需要在下班后或电脑关机时也能收到提醒，这个差别很关键。</p>
+
+<h2>2. 方法一：Gmail 自带的桌面通知</h2>
+<p>如果你本来就整天把一个 Gmail 标签页固定在浏览器里，这是最省事的方案：免费，系统通知里能直接看到发件人和主题。</p>
+<ol>
+  <li>在 Chrome、Edge 或 Firefox 里打开 Gmail 并登录。</li>
+  <li>点右上角齿轮图标，选择<strong>查看所有设置</strong>。</li>
+  <li>留在<strong>常规</strong>标签页，向下滚动到<strong>桌面通知</strong>。</li>
+  <li>选择<strong>新邮件通知</strong>或<strong>重要邮件通知</strong>。</li>
+  <li>滚动到页面底部点<strong>保存更改</strong>。浏览器询问是否允许 Gmail 发送通知时，选允许。</li>
+</ol>
+<p>有两个容易踩的坑。第一，如果开启了收件箱分类，<strong>新邮件通知</strong>只会提醒“主要”分类里的邮件，社交、推广、更新、论坛四类不会弹通知 <a href="#ref-1">[1]</a>。第二，<strong>重要邮件通知</strong>只提醒被 Gmail 重要性系统标记为重要的邮件，不等于所有新邮件 <a href="#ref-1">[1]</a>。另外，设置了“跳过收件箱（归档）”的过滤器会让邮件根本不进收件箱，也就不会触发桌面通知 <a href="#ref-4">[4]</a>。</p>
+<p>再往外一层，通知还要经过浏览器和系统两道门：浏览器必须被允许为 mail.google.com 显示通知 <a href="#ref-7">[7]</a> <a href="#ref-8">[8]</a>，操作系统必须允许浏览器弹横幅。Windows 的“请勿打扰”或按应用的通知开关可以让 Chrome、Firefox 静音 <a href="#ref-9">[9]</a>；macOS 的专注模式和按应用通知设置同理 <a href="#ref-10">[10]</a>。这两层怎么逐项排查，放在<a href="/zh/blog/gmail-notifications-not-showing.html" data-track-placement="body">《Gmail 桌面通知不弹出？逐项排查》</a>里。</p>
+
+<h2>3. 方法二：桌面邮件客户端通过 IMAP 收信</h2>
+<p>Thunderbird、Apple Mail、Outlook 这类客户端可以通过 IMAP 连接 Gmail，只要客户端在运行就会持续检查新邮件。不需要开着 Gmail 网页，客户端也能弹系统通知。</p>
+<p>添加账号时走的是 Google 的 OAuth 登录授权，而不是把 Gmail 密码直接填进 IMAP 密码框；应用专用密码只在账号开启了两步验证且 Google 仍提供该选项时可用 <a href="#ref-3">[3]</a>。连接成功后，客户端会把邮件数据同步到本机，具体下载多少取决于客户端的同步设置。</p>
+<p>好处是：Gmail 关着也能提醒，能离线看信，一个客户端可以管理多个账号。代价是：本机多了一份邮件数据，要多开一个常驻程序，配置也比点几下复杂。如果你工作本来就用邮件客户端，这通常是最不折腾的选择。</p>
+
+<h2>4. 方法三：用 Gmail 过滤器把新邮件转发出去</h2>
+<p>Gmail 过滤器在 Google 服务器上执行，可以把符合条件的邮件转发到另一个地址，电脑关机也照样工作 <a href="#ref-2">[2]</a> <a href="#ref-4">[4]</a>。</p>
+<ol>
+  <li>在 Gmail 打开<strong>设置 → 查看所有设置 → 转发和 POP/IMAP</strong>。</li>
+  <li>点<strong>添加转发地址</strong>，填入目标地址，再输入 Google 发到该地址的验证码完成确认。</li>
+  <li>到<strong>过滤器和已封锁的地址</strong>新建过滤器，选择<strong>将其转发给</strong>已验证的地址。</li>
+</ol>
+<p>它的隐私代价是 4 种方法里最大的。转发会把完整邮件连同附件发到另一个邮箱或自动化服务，对方能读到内容。如果目标是一个聊天机器人或 Webhook 服务，等于把邮件内容交给了第三方处理。Google Workspace 管理员也可以限制工作账号对外转发。延迟则取决于接收端：另一个邮箱通常几秒内提醒，某些自动化服务会批量处理或延迟投递。</p>
+
+<h2>5. 方法四：在浏览器本地检查 Gmail 的扩展</h2>
+<p>这是 GmailBell 针对的场景，下面只讲它实际怎么工作、边界在哪，不做宣传话术。</p>
+<p>在 Chrome、Edge 或 Firefox 版里安装扩展，并让这个浏览器配置文件保持登录 Gmail。扩展不保存密码，也没有自己的服务器。后台 Service Worker 按闹钟唤醒，用浏览器现有的 Gmail 会话读取收件箱和垃圾邮件那两个很小的 Atom 未读 feed，再与上一次检查结果比对 <a href="#ref-5">[5]</a> <a href="#ref-11">[11]</a>。发现新邮件后，它更新工具栏角标、把邮件加进最近列表，并按你选的提醒方式发出提示。</p>
+<p>权限申请得很窄：Chrome 版只要 storage、alarms、offscreen 音频，以及仅限 <code>https://mail.google.com/*</code> 的站点访问；Firefox 版要 storage、alarms、右键菜单和同一个 Gmail 站点权限。它没有申请 cookies 权限，不读取 cookie 值，也不存储邮件正文 <a href="#ref-6">[6]</a>。它从 feed 里读取的是未读数量，以及每条邮件的发件人、主题和摘要，用来显示最近列表和可选的邮件预览。</p>
+<p>提醒方式可以调，不是固定一个弹窗：可以在图标上显示未读数，选仅声音、新标签页、弹窗或直接打开 Gmail；铃声有多种，包括会念出“你有新邮件”的语音；音量和响铃时长可调；可以开启窗口轻微抖动；投屏时可以关掉邮件详情预览。免打扰时段会把通知和声音静音，但角标照常更新。分类过滤可以让你关掉社交、推广、更新、论坛或垃圾邮件的提醒；分类是根据发件人、主题和摘要在本地估算的，不是 Gmail 官方标签，偶尔会估错。“忽略旧未读”打开后，只提醒开启之后新到的邮件。</p>
+<p>限制同样要说清楚。浏览器必须开着：退出 Chrome 或 Firefox 后，装好的扩展什么也不做；电脑睡眠时所有检查都会暂停 <a href="#ref-11">[11]</a>。它监控的是当前浏览器配置文件默认登录的那个 Gmail 账号，不会把多个 Google 账号合成一个列表。检测靠轮询，默认 30 秒间隔意味着最多大约 30 秒的延迟，而 Gmail 的 feed 本身也可能比网页界面稍慢一点。Gmail 登录过期后，扩展会提示需要重新登录。</p>
+
+<h2>6. 四种方法放在一起对比</h2>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>方法</th><th>Gmail 标签页要一直开着</th><th>什么必须保持运行</th><th>邮件内容去了哪里</th><th>浏览器关闭时能提醒</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Gmail 自带桌面通知</td><td>是</td><td>开着 Gmail 的浏览器</td><td>留在 Gmail 和浏览器里</td><td>不能</td></tr>
+      <tr><td>桌面邮件客户端（IMAP）</td><td>不用</td><td>邮件客户端</td><td>下载到你的设备</td><td>不能，除非客户端常驻后台</td></tr>
+      <tr><td>Gmail 过滤器转发</td><td>不用</td><td>电脑上什么都不用开</td><td>发到另一个邮箱或服务</td><td>能</td></tr>
+      <tr><td>本地浏览器扩展（GmailBell）</td><td>不用</td><td>浏览器</td><td>在浏览器本地读取，不上传</td><td>不能</td></tr>
+      <tr><td>Gmail 手机 App（作对照）</td><td>不用</td><td>手机与 Google 服务</td><td>手机上的 Google 应用</td><td>能，但只在手机上</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>延迟也不一样。Gmail 自带通知在打开的页面收到邮件时立刻出现。GmailBell 在一个检查间隔内发现新邮件，默认 30 秒。转发通常很快，但取决于接收端服务。邮件客户端按自己的同步策略走，IMAP IDLE 下通常接近即时，也可以配置成较长间隔检查。</p>
+
+<h2>7. 在 GmailBell 里一步步设置</h2>
+<ol>
+  <li><strong>安装。</strong>从 <a href="/zh/gmailbell.html" data-track-placement="body">GmailBell 产品页</a>上的 Chrome 应用商店或 Microsoft Edge 加载项链接安装。Firefox 版已构建，商店上架状态以产品页为准。</li>
+  <li><strong>在这个浏览器配置文件里保持登录 Gmail。</strong>不需要留着 Gmail 标签页，但这个配置文件里要有有效的 Gmail 会话。如果你用多个浏览器配置文件，把它装在你真正关心的那个 Gmail 账号所在的环境。</li>
+  <li><strong>固定图标并打开面板。</strong>弹窗里能看到未读数、最近未读邮件、立即检查按钮，以及声音和免打扰的快捷开关。</li>
+  <li><strong>设检查间隔。</strong>打开设置，可选每 30 秒、1 分钟、2 分钟、5 分钟，或 30 秒到 86,400 秒之间的自定义值。30 秒是合理的默认值；如果你只需要大致提醒一下，拉长间隔可以减少后台请求。</li>
+  <li><strong>选提醒方式。</strong>选仅声音、新标签页、弹窗或直接打开 Gmail，再选铃声（或静音）、音量和响铃时长，决定要不要保留抖动和邮件详情预览。经常投屏演示的话把预览关掉。</li>
+  <li><strong>决定哪些邮件值得打断你。</strong>给晚上和专注时段设免打扰；提醒范围保持“所有新邮件”或按分类过滤；未读数选收件箱或收件箱加垃圾邮件；如果收件箱里已经有不想被播报的旧未读，打开“忽略旧未读”。</li>
+  <li><strong>依赖它之前先测一次。</strong>在设置里点“预览铃声”，然后用另一个账号给自己发封邮件，等一个检查间隔，确认角标变化、所选提醒方式正常出现。</li>
+  <li><strong>保持浏览器运行。</strong>关掉浏览器检查就停了，电脑睡眠则全部暂停。如果机器睡眠或浏览器关闭时也必须收到提醒，请搭配手机 App 或转发方案一起用。</li>
+</ol>
+<p>有两个细节容易被忽略。选“仅声音”但又把铃声设为静音，结果是完全没有可听见的提醒；GmailBell 会拦住最糟的组合，但设置里仍然允许你选择无声。另外，分类过滤只影响响铃和提醒：没勾选的分类仍然会安静地更新角标和最近列表，方便你事后查看而不被打断。</p>
+
+<h2>8. 安装任何 Gmail 提醒工具前的权限核查清单</h2>
+<p>一个能看到收件箱的扩展，值得花一分钟核查。下面这些检查对 GmailBell 和任何同类产品都适用。</p>
+<ul>
+  <li><strong>不应该索要 Google 密码。</strong>正当的浏览器提醒工具要么复用已登录的 Gmail 会话，要么走 Google 的 OAuth 授权页。扩展里或陌生网页上出现密码输入框，就是危险信号。</li>
+  <li><strong>读清楚权限提示。</strong>Gmail 提醒工具申请 <code>https://mail.google.com/*</code> 的站点权限是合理的；申请“读取和更改所有网站上的所有数据”就远远超出需要了 <a href="#ref-6">[6]</a>。同时要明白，拥有 Gmail 站点权限的扩展在 Gmail 页面打开时确实有能力读取或修改页面内容，所以隐私政策和开发者的可信度很重要。</li>
+  <li><strong>确认有没有服务器参与。</strong>本地检查工具在浏览器内读 Gmail，不上传数据；转发和云端自动化服务必然会收到你的邮件。两者都可以是合理选择，问题在于宣传说“本地”而隐私政策里写着上传邮件内容。</li>
+  <li><strong>留意 cookie 权限和远程代码。</strong>GmailBell 没有申请 cookies 权限，不读 cookie 值，不存邮件正文，也没有远程代码或统计脚本。其他扩展未必如此，商店说明和隐私政策应该写清楚。</li>
+  <li><strong>工作或学校账号多查一项。</strong>Google Workspace 管理员可以禁止扩展、转发或 IMAP。如果工作账号上 GmailBell 或其他方法悄无声息地失效，先问 IT 管理员，再继续排查。</li>
+</ul>
+
+<h2>9. 你该选哪种</h2>
+<ul>
+  <li><strong>本来就整天固定着一个 Gmail 标签页：</strong>Gmail 自带桌面通知就够了。打开它，允许浏览器和系统通知，注意“主要分类”和“仅重要邮件”这两条规则。</li>
+  <li><strong>想关掉 Gmail 也收桌面提醒，并且希望邮件留在这台电脑上：</strong>用 GmailBell 这类本地浏览器扩展，保持浏览器运行。</li>
+  <li><strong>本来就在用 Thunderbird、Apple Mail 或 Outlook：</strong>通过 IMAP 把 Gmail 加进去，让客户端提醒。多账号和离线邮件它比浏览器扩展更顺手。</li>
+  <li><strong>电脑或浏览器经常关着，也接受另一个服务看到邮件：</strong>用 Gmail 过滤器转发到你控制的邮箱或自动化服务，这是唯一在服务器端执行的方案。</li>
+  <li><strong>需要在手机上收到提醒：</strong>用 Gmail 手机 App，桌面上的任何方案都替代不了它。</li>
+</ul>
+<p>如果选扩展这条路，下一个实际问题就是：为什么有时候提醒根本没弹出来。我们把 Gmail 通知可能丢失的五层原因，从 Gmail 设置到 Windows、macOS 的专注模式，逐项写在<a href="/zh/blog/gmail-notifications-not-showing.html" data-track-placement="body">《Gmail 桌面通知不弹出？逐项排查》</a>里。关于为什么要把反复查收件箱换成提醒，可以看<a href="/zh/blog/real-time-reminders.html" data-track-placement="body">《省得你一次次去看：实时提醒的聪明用法》</a>。</p>
+
+        </div>
+
+        <section class="references-section" aria-labelledby="references-title">
+          <h2 class="section-heading" id="references-title">参考资料与原始文献</h2>
+          <ol class="references-list">
+            <li class="reference-item" id="ref-1">
+              <p class="reference-citation">Google (2027). <cite>Turn Gmail notifications on or off</cite>. Gmail Help.</p>
+              <p class="reference-links"><a href="https://support.google.com/mail/answer/1075549" target="_blank" rel="noopener noreferrer">https://support.google.com/mail/answer/1075549</a></p>
+              <p class="reference-note">Google 对 Gmail 内置桌面通知的官方说明：设置里只有“新邮件通知”“重要邮件通知”“关闭邮件通知”三档；开启收件箱分类时，“新邮件通知”只覆盖“主要”分类；浏览器也必须被允许发送通知。</p>
+            </li>
+            <li class="reference-item" id="ref-2">
+              <p class="reference-citation">Google (2027). <cite>Forward mail to another account</cite>. Gmail Help.</p>
+              <p class="reference-links"><a href="https://support.google.com/mail/answer/10957" target="_blank" rel="noopener noreferrer">https://support.google.com/mail/answer/10957</a></p>
+              <p class="reference-note">Gmail 自动转发设置说明：先添加转发地址并输入 Google 发到该地址的验证码，再选择是否在 Gmail 保留副本；过滤器也可以把符合条件的邮件自动转发出去。</p>
+            </li>
+            <li class="reference-item" id="ref-3">
+              <p class="reference-citation">Google (2027). <cite>Check Gmail through other email platforms</cite>. Gmail Help.</p>
+              <p class="reference-links"><a href="https://support.google.com/mail/answer/7126229" target="_blank" rel="noopener noreferrer">https://support.google.com/mail/answer/7126229</a></p>
+              <p class="reference-note">第三方邮件客户端通过 IMAP/POP 接入 Gmail 的官方设置说明：需要通过 Google 的 OAuth 登录授权（部分情况可用应用专用密码）；客户端会把邮件数据下载到本机。</p>
+            </li>
+            <li class="reference-item" id="ref-4">
+              <p class="reference-citation">Google (2027). <cite>Create rules to filter your emails</cite>. Gmail Help.</p>
+              <p class="reference-links"><a href="https://support.google.com/mail/answer/6579" target="_blank" rel="noopener noreferrer">https://support.google.com/mail/answer/6579</a></p>
+              <p class="reference-note">Gmail 过滤器官方文档：规则在 Gmail 服务器端执行，可以对匹配邮件加标签、跳过收件箱（归档）、删除或转发；这会改变哪些邮件进入收件箱并触发提醒。</p>
+            </li>
+            <li class="reference-item" id="ref-5">
+              <p class="reference-citation">Nottingham, M. (Ed.) (2005). <cite>The Atom Syndication Format (RFC 4287)</cite>. Internet Engineering Task Force.</p>
+              <p class="reference-links"><a href="https://www.rfc-editor.org/rfc/rfc4287" target="_blank" rel="noopener noreferrer">https://www.rfc-editor.org/rfc/rfc4287</a></p>
+              <p class="reference-note">IETF 的 Atom 聚合格式规范。Gmail 的未读收件箱 feed（mail.google.com/mail/feed/atom/）就是 Atom 文档；本地提醒工具在浏览器内解析其中的条目（发件人、主题、摘要、计数）。</p>
+            </li>
+            <li class="reference-item" id="ref-6">
+              <p class="reference-citation">Google Chrome Developers (2027). <cite>Declare permissions</cite>. Chrome Extensions Documentation.</p>
+              <p class="reference-links"><a href="https://developer.chrome.com/docs/extensions/develop/concepts/declare-permissions" target="_blank" rel="noopener noreferrer">https://developer.chrome.com/docs/extensions/develop/concepts/declare-permissions</a></p>
+              <p class="reference-note">Chrome 扩展权限官方文档：host permissions 让扩展可以访问匹配的站点来源（例如 https://mail.google.com/*），安装前 Chrome 会向用户展示扩展能够访问的内容。</p>
+            </li>
+            <li class="reference-item" id="ref-7">
+              <p class="reference-citation">Google (2027). <cite>Change site permissions in Chrome</cite>. Chrome Help.</p>
+              <p class="reference-links"><a href="https://support.google.com/chrome/answer/114662" target="_blank" rel="noopener noreferrer">https://support.google.com/chrome/answer/114662</a></p>
+              <p class="reference-note">如何在 Chrome 中查看和修改单个网站权限，包括通知权限（允许、询问、阻止）。</p>
+            </li>
+            <li class="reference-item" id="ref-8">
+              <p class="reference-citation">Mozilla (2027). <cite>Push notifications in Firefox</cite>. Mozilla Support.</p>
+              <p class="reference-links"><a href="https://support.mozilla.org/en-US/kb/push-notifications-firefox" target="_blank" rel="noopener noreferrer">https://support.mozilla.org/en-US/kb/push-notifications-firefox</a></p>
+              <p class="reference-note">Mozilla 对 Firefox 网站通知权限的官方说明，包括如何按站点允许或阻止通知，以及权限列表在设置中的位置。</p>
+            </li>
+            <li class="reference-item" id="ref-9">
+              <p class="reference-citation">Microsoft (2027). <cite>Notifications and Do Not Disturb in Windows</cite>. Microsoft Support.</p>
+              <p class="reference-links"><a href="https://support.microsoft.com/en-us/windows/experience/notifications-and-do-not-disturb-in-windows" target="_blank" rel="noopener noreferrer">https://support.microsoft.com/en-us/windows/experience/notifications-and-do-not-disturb-in-windows</a></p>
+              <p class="reference-note">Windows 通知设置官方说明：全局通知开关、按应用控制通知（含横幅），以及会让浏览器通知静音的“请勿打扰”模式。</p>
+            </li>
+            <li class="reference-item" id="ref-10">
+              <p class="reference-citation">Apple (2027). <cite>Change Notifications settings on Mac</cite>. macOS User Guide.</p>
+              <p class="reference-links"><a href="https://support.apple.com/guide/mac-help/change-notifications-settings-mh40583/mac" target="_blank" rel="noopener noreferrer">https://support.apple.com/guide/mac-help/change-notifications-settings-mh40583/mac</a></p>
+              <p class="reference-note">Apple 对 macOS 按应用通知权限、提醒样式的说明，以及可能压制通知横幅的“专注模式”设置。</p>
+            </li>
+            <li class="reference-item" id="ref-11">
+              <p class="reference-citation">Google Chrome Developers (2027). <cite>Extension service worker lifecycle</cite>. Chrome Extensions Documentation.</p>
+              <p class="reference-links"><a href="https://developer.chrome.com/docs/extensions/develop/concepts/service-workers/lifecycle" target="_blank" rel="noopener noreferrer">https://developer.chrome.com/docs/extensions/develop/concepts/service-workers/lifecycle</a></p>
+              <p class="reference-note">说明 Manifest V3 扩展的 Service Worker 如何启动、空闲与终止；定时任务需借助 chrome.alarms 唤醒。浏览器没有运行时，扩展不会执行。</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="faq-section" aria-labelledby="faq-title">
+          <h2 class="section-heading" id="faq-title">常见问题</h2>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>不打开 Gmail 也能收到新邮件提醒吗？</summary>
+              <p class="faq-answer">可以。用本地检查 Gmail 的浏览器扩展（例如 GmailBell），只要浏览器在运行、这个浏览器配置文件里已登录 Gmail，即使关掉 Gmail 标签页也会提醒。桌面邮件客户端或 Gmail 转发规则同样不需要开着 Gmail。Gmail 自带的桌面通知做不到。</p>
+            </details>
+            <details class="faq-item">
+              <summary>浏览器完全关闭时还能收到 Gmail 提醒吗？</summary>
+              <p class="faq-answer">浏览器扩展不行，扩展只在浏览器运行时工作。浏览器关闭时仍要提醒，可以用手机上的 Gmail App、常驻运行的桌面邮件客户端，或者用 Gmail 过滤器把邮件转发到另一个地址或自动化服务。转发在 Gmail 服务器端执行，但接收方会看到完整邮件内容。</p>
+            </details>
+            <details class="faq-item">
+              <summary>GmailBell 需要我的 Gmail 密码吗？</summary>
+              <p class="faq-answer">不需要。GmailBell 复用浏览器配置文件里已登录的 Gmail 会话，不会索要 Google 密码，也不读取 cookie 值。如果 Gmail 登录过期或你退出了账号，扩展会提示需要先登录 Gmail，而不是弹出密码框。</p>
+            </details>
+            <details class="faq-item">
+              <summary>GmailBell 的提醒有多快？为什么不是瞬间到达？</summary>
+              <p class="faq-answer">GmailBell 按定时器检查 Gmail 的未读收件箱与垃圾邮件 feed：默认每 30 秒一次，另有 1、2、5 分钟预设，自定义范围是 30 秒到 24 小时。所以新邮件出现在 feed 后，大约在一个检查间隔内会被发现，而不是邮件到达 Gmail 服务器的毫秒级瞬间。打开 Gmail 标签页时，扩展还会从页面读取实时未读数。</p>
+            </details>
+            <details class="faq-item">
+              <summary>GmailBell 会把邮件标为已读、删除或改动我的邮箱吗？</summary>
+              <p class="faq-answer">不会。它只读取未读数量和最近条目（发件人、主题、摘要）并显示在面板里，不会修改、删除、归档或标为已读。打开“忽略旧未读”只改变扩展显示和提醒的范围，Gmail 本身不会被改动。</p>
+            </details>
+            <details class="faq-item">
+              <summary>GmailBell 支持多个 Gmail 账号吗？</summary>
+              <p class="faq-answer">它监控的是当前浏览器配置文件默认登录的那个 Gmail 账号，不会把多个 Google 账号合并成一个列表。如果你需要同时提醒多个账号，用配置了多个账号的桌面邮件客户端，或者分浏览器配置文件，会更合适。</p>
+            </details>
+          </div>
+        </section>
+
+        <aside class="cta-panel" aria-label="GmailBell">
+          <p class="cta-kicker">GmailBell</p>
+          <h2 class="cta-title">新邮件来了，让 GmailBell 主动告诉你</h2>
+          <p class="cta-text">GmailBell 是免费的浏览器扩展：新邮件一到就提醒你——不用打开 Gmail，也不用反复刷新。本地检测，不需要密码，不上传邮件内容。</p>
+          <div class="store-row">
+            <a class="store-btn" href="https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj?utm_source=metenk.com&amp;utm_medium=blog&amp;utm_campaign=gmail-real-time-notifications&amp;utm_content=bottom_cta" data-track-placement="bottom_cta" target="_blank" rel="noopener noreferrer"><img src="/resource/chromeicon.png" alt="" width="16" height="16"><span>安装到 Chrome</span></a>
+            <a class="store-btn" href="https://microsoftedge.microsoft.com/addons/detail/gcipcniihbmlpabjipbfnpapkljkjbfa?utm_source=metenk.com&amp;utm_medium=blog&amp;utm_campaign=gmail-real-time-notifications&amp;utm_content=bottom_cta" data-track-placement="bottom_cta" target="_blank" rel="noopener noreferrer"><img src="/resource/edge_browser_logo_icon_152998.png" alt="" width="16" height="16"><span>安装到 Edge</span></a>
+          </div>
+          <a class="cta-more" href="/zh/gmailbell.html" data-track-placement="bottom_cta_more">了解 GmailBell &rarr;</a>
+        </aside>
+      </article>
+
+        <section class="related" aria-label="接着读">
+          <p class="related-label">接着读</p>
+          <div class="related-list">
+            <a class="related-card" href="/zh/blog/real-time-reminders.html">
+              <p class="related-label">专注与注意力</p>
+              <h2 class="related-title">省得你一次次去看：实时提醒的聪明用法</h2>
+              <p class="related-desc">“去看一眼有没有新邮件”看着只花两秒，其实每次都在切碎注意力。把“我去查”换成“它来告诉我”：什么值得被提醒、什么该关掉，以及怎样把实时提醒设成帮手而不是干扰。</p>
+            </a>
+            <a class="related-card" href="/zh/blog/gmail-notifications-not-showing.html">
+              <p class="related-label">邮件与工作流</p>
+              <h2 class="related-title">Gmail 桌面通知不弹出？Chrome、Firefox、Windows、macOS 逐项排查</h2>
+              <p class="related-desc">Gmail 桌面通知要经过五层：Gmail 自身设置、Gmail 页面保持打开、浏览器对 mail.google.com 的通知权限、Windows 或 macOS 的系统通知与专注模式、过滤器和收件箱分类。本文按顺序逐项排查，并附 GmailBell 的设置检查清单。</p>
+            </a>
+            <a class="related-card" href="/zh/blog/prospective-memory.html">
+              <p class="related-label">记忆与提醒</p>
+              <h2 class="related-title">你不是记性差，你只是把重要的小事交给了脑子</h2>
+              <p class="related-desc">你忘掉的大多数事，和记忆力关系不大，而是把「未来要做的事」全交给了脑子。为什么大脑不擅长保管待办，以及怎么让提醒在正确的时刻真的响起来。</p>
+            </a>
+          </div>
+        </section>
+    </div>
+  </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <span>&copy; 2026 MeTenk</span>
+        <nav class="site-footer-links" aria-label="页脚">
+          <a href="/zh/">首页</a>
+          <a href="/zh/blog/">文章</a>
+          <a href="/zh/about.html">关于</a>
+          <a href="/zh/clockmax.html">Clock Max</a>
+          <a href="/zh/privacy-policy.html">隐私政策</a>
+        </nav>
+      </div>
+    </footer>
+</body>
+</html>

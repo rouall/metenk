@@ -9,6 +9,8 @@
  */
 
 import aiSourcesFocusVerification from './ai-sources-focus-verification.mjs';
+import gmailRealTimeNotifications from './gmail-real-time-notifications.mjs';
+import gmailNotificationsNotShowing from './gmail-notifications-not-showing.mjs';
 import howLongToFormAHabit from './how-long-to-form-a-habit/index.mjs';
 import howOftenStandUp from './how-often-stand-up.mjs';
 import multipleTimers from './multiple-timers.mjs';
@@ -107,6 +109,8 @@ function withTranslations(article) {
 }
 
 const ARTICLES_RAW = [
+  gmailRealTimeNotifications,
+  gmailNotificationsNotShowing,
   howOftenStandUp,
   aiSourcesFocusVerification,
   multipleTimers,

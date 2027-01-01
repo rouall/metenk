@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Get Real-Time Gmail Notifications Without Keeping Gmail Open | MeTenk</title>
+  <meta name="description" content="Gmail’s own desktop notifications only work while Gmail is open. Compare four ways to get new-mail alerts with Gmail closed — local browser extension, desktop mail client, filter forwarding, or keeping a tab open — with setup steps, limits, and a permission checklist.">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="canonical" href="https://metenk.com/blog/gmail-real-time-notifications.html">
+  <link rel="alternate" hreflang="en" href="https://metenk.com/blog/gmail-real-time-notifications.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/gmail-real-time-notifications.html">
+  <link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/gmail-real-time-notifications.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MeTenk">
+  <meta property="og:title" content="How to Get Real-Time Gmail Notifications Without Keeping Gmail Open | MeTenk">
+  <meta property="og:description" content="Gmail’s own desktop notifications only work while Gmail is open. Compare four ways to get new-mail alerts with Gmail closed — local browser extension, desktop mail client, filter forwarding, or keeping a tab open — with setup steps, limits, and a permission checklist.">
+  <meta property="og:url" content="https://metenk.com/blog/gmail-real-time-notifications.html">
+  <meta property="og:image" content="https://metenk.com/resource/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="article:published_time" content="2027-01-01">
+  <meta property="article:modified_time" content="2027-01-01">
+  <meta property="article:section" content="Gmail &amp; Email Workflow">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Get Real-Time Gmail Notifications Without Keeping Gmail Open | MeTenk">
+  <meta name="twitter:description" content="Gmail’s own desktop notifications only work while Gmail is open. Compare four ways to get new-mail alerts with Gmail closed — local browser extension, desktop mail client, filter forwarding, or keeping a tab open — with setup steps, limits, and a permission checklist.">
+  <meta name="twitter:image" content="https://metenk.com/resource/og-image.png">
+  <link rel="stylesheet" href="/assets/blog.css">
+  <script defer src="/assets/analytics.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://metenk.com/#organization",
+      "name": "MeTenk",
+      "url": "https://metenk.com/",
+      "logo": "https://metenk.com/resource/icon128.png"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://metenk.com/#website",
+      "url": "https://metenk.com/",
+      "name": "MeTenk",
+      "publisher": {
+        "@id": "https://metenk.com/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://metenk.com/blog/gmail-real-time-notifications.html#article",
+      "headline": "How to Get Real-Time Gmail Notifications Without Keeping Gmail Open",
+      "description": "Gmail’s own desktop notifications only work while Gmail is open. Compare four ways to get new-mail alerts with Gmail closed — local browser extension, desktop mail client, filter forwarding, or keeping a tab open — with setup steps, limits, and a permission checklist.",
+      "inLanguage": "en",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "author": {
+        "@type": "Organization",
+        "name": "MeTenk Team",
+        "url": "https://metenk.com/about.html"
+      },
+      "publisher": {
+        "@id": "https://metenk.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://metenk.com/blog/gmail-real-time-notifications.html"
+      },
+      "isPartOf": {
+        "@id": "https://metenk.com/#website"
+      },
+      "image": [
+        "https://metenk.com/resource/og-image.png"
+      ],
+      "articleSection": "Gmail & Email Workflow",
+      "keywords": "gmail notifications without keeping gmail open, gmail new mail alert without tab open, gmail desktop notifications when closed, gmail real time notifications, gmail notifier extension, gmail new mail alert chrome, gmail new mail alert firefox, gmail new mail notification sound, gmailbell",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Turn Gmail notifications on or off",
+          "datePublished": "2027",
+          "url": "https://support.google.com/mail/answer/1075549"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Forward mail to another account",
+          "datePublished": "2027",
+          "url": "https://support.google.com/mail/answer/10957"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Check Gmail through other email platforms",
+          "datePublished": "2027",
+          "url": "https://support.google.com/mail/answer/7126229"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Create rules to filter your emails",
+          "datePublished": "2027",
+          "url": "https://support.google.com/mail/answer/6579"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "The Atom Syndication Format (RFC 4287)",
+          "datePublished": "2005",
+          "url": "https://www.rfc-editor.org/rfc/rfc4287"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Declare permissions",
+          "datePublished": "2027",
+          "url": "https://developer.chrome.com/docs/extensions/develop/concepts/declare-permissions"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Change site permissions in Chrome",
+          "datePublished": "2027",
+          "url": "https://support.google.com/chrome/answer/114662"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Push notifications in Firefox",
+          "datePublished": "2027",
+          "url": "https://support.mozilla.org/en-US/kb/push-notifications-firefox"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Notifications and Do Not Disturb in Windows",
+          "datePublished": "2027",
+          "url": "https://support.microsoft.com/en-us/windows/experience/notifications-and-do-not-disturb-in-windows"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Change Notifications settings on Mac",
+          "datePublished": "2027",
+          "url": "https://support.apple.com/guide/mac-help/change-notifications-settings-mh40583/mac"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Extension service worker lifecycle",
+          "datePublished": "2027",
+          "url": "https://developer.chrome.com/docs/extensions/develop/concepts/service-workers/lifecycle"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://metenk.com/blog/gmail-real-time-notifications.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://metenk.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://metenk.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Get Real-Time Gmail Notifications Without Keeping Gmail Open",
+          "item": "https://metenk.com/blog/gmail-real-time-notifications.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://metenk.com/blog/gmail-real-time-notifications.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I get Gmail notifications without keeping Gmail open?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A browser extension that checks Gmail locally (such as GmailBell) can alert you with Gmail closed, as long as the browser is running and you are signed in to Gmail in that browser profile. A desktop mail client or a Gmail forwarding rule also works without Gmail open. Gmail’s own desktop notifications do not."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get Gmail alerts when the browser is completely closed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not with a browser extension. Extensions only run while their browser is running. For alerts with the browser closed, use the Gmail mobile app, a desktop mail client that stays running, or a Gmail filter that forwards mail to another address or automation service. Forwarding runs on Gmail’s servers, but the receiving service sees the full message."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does GmailBell need my Gmail password?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. GmailBell reuses the Gmail session already signed in inside your browser profile. It never asks for your Google password and does not read cookie values. If that Gmail session expires or you sign out, the extension reports that a sign-in is needed instead of prompting for credentials."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast is a GmailBell alert, and why is it not instant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GmailBell checks Gmail’s unread Inbox and Spam feeds on a timer: every 30 seconds by default, with 1-, 2-, and 5-minute presets and custom intervals from 30 seconds to 24 hours. A new message is therefore noticed within roughly one interval after it appears in the feed, not the millisecond it reaches Gmail’s servers. When a Gmail tab is open, GmailBell also reads the live unread count from the page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will GmailBell mark messages as read, delete them, or change my mailbox?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It reads the unread count and recent entries (sender, subject, snippet) and shows them in its panel. It does not modify, delete, archive, or mark messages as read. Turning on “Ignore old unread” only changes what the extension displays and alerts on; Gmail itself is untouched."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does GmailBell work with several Gmail accounts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It monitors the Gmail account your browser profile is signed in to by default. It does not combine several Google accounts into one list. If you need alerts for multiple accounts, a desktop mail client with several accounts configured, or separate browser profiles, is a better fit."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/">
+          <img src="/resource/icon128.png" alt="" width="26" height="26">
+          <span>MeTenk</span>
+        </a>
+        <nav class="topbar-nav" aria-label="Primary">
+          <a href="/">Product</a>
+          <a href="/blog/" class="is-active" aria-current="page">Articles</a>
+          <a href="/about.html">About</a>
+          <details class="lang-menu">
+            <summary aria-label="Language">English</summary>
+            <div class="lang-options">
+              <a href="/blog/gmail-real-time-notifications.html" hreflang="en" lang="en" aria-current="page">English</a>
+              <a href="/zh/blog/gmail-real-time-notifications.html" hreflang="zh-CN" lang="zh-CN">中文</a>
+            </div>
+          </details>
+        </nav>
+      </div>
+    </header>
+
+  <main>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="/blog/">Articles</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">How to Get Real-Time Gmail Notifications Without Keeping Gmail Open</span>
+      </nav>
+
+      <article>
+        <header class="article-header">
+          <div class="eyebrow-row">
+            <span class="eyebrow">Gmail &amp; Email Workflow</span>
+            <span class="eyebrow eyebrow--plain">12 min read</span>
+          </div>
+          <h1 class="article-title">How to Get Real-Time Gmail Notifications Without Keeping Gmail Open</h1>
+          <p class="article-lead">Gmail’s own desktop notifications only work while Gmail is open. Compare four ways to get new-mail alerts with Gmail closed — local browser extension, desktop mail client, filter forwarding, or keeping a tab open — with setup steps, limits, and a permission checklist.</p>
+          <p class="article-meta"><a href="/about.html">MeTenk Team</a><span class="dot">&middot;</span>Published January 1, 2027<span class="dot">&middot;</span>12 min read</p>
+        </header>
+
+        <section class="key-points" aria-label="Key points">
+          <p class="key-points-title">Key points</p>
+          <ul>
+            <li>Gmail’s built-in desktop notifications require Gmail to be open in a browser tab or window; close it and alerts stop. That is how the feature is designed, not a bug.</li>
+            <li>Four workable options exist: keep Gmail open, use a desktop mail client over IMAP, forward new mail to another address, or install a browser extension that checks Gmail locally (GmailBell polls every 30 seconds by default).</li>
+            <li>The options differ on where mail content goes. A local extension reads Gmail’s unread feed in your browser; forwarding sends full messages to another address or service; a mail client downloads mail to your device.</li>
+            <li>Before installing any Gmail notifier, check that it never asks for your Google password, what site permissions it requests, and whether it sends data to its own servers.</li>
+          </ul>
+        </section>
+
+        <div class="prose">
+<p>Short answer: Gmail’s own desktop notifications only appear while Gmail is open in a browser tab or window. To get an alert on your computer with Gmail closed, you have four realistic choices: keep Gmail open anyway, use a desktop mail client connected over IMAP, forward new mail to another address with a Gmail filter, or install a browser extension that checks Gmail locally. GmailBell, the extension we develop, takes the fourth route and checks every 30 seconds by default.</p>
+<p>The four options are not equivalent. They differ in whether your mail content leaves Gmail, whether anything has to stay running, and how long an alert can be delayed. This guide compares them on those points, gives step-by-step setup for Gmail’s built-in notifications and for GmailBell, and ends with a permission checklist to run before installing any Gmail extension.</p>
+
+<h2>1. What “real-time” means for Gmail on a computer</h2>
+<p>On a phone, the Gmail app receives push notifications from Google’s servers even when the app is closed. On a computer browser, the web version of Gmail has no such channel available to extensions. Gmail’s own desktop notifications work because the open Gmail page keeps a connection to Google and asks the browser to display a system notification when something arrives <a href="#ref-1">[1]</a>. Close that page, and there is nothing left to raise the alert.</p>
+<p>A browser extension cannot subscribe to a private Gmail push feed. What it can do is check on a timer. GmailBell asks Gmail’s Atom unread feed for Inbox and Spam every 30 seconds by default, compares the entries with what it saw last time, and alerts only when something new appears <a href="#ref-5">[5]</a>. That is polling, not push. In practice, a new message is noticed within about one check interval after it shows up in the feed. When a Gmail tab is open, GmailBell’s content script also reads the live unread count from the page, so the badge matches what Gmail displays.</p>
+<p>Forwarding is the one option that runs on Google’s servers rather than on your computer, so it works with every browser closed <a href="#ref-2">[2]</a>. That difference matters if you need alerts outside working hours or while your computer is off.</p>
+
+<h2>2. Method 1: Gmail’s built-in desktop notifications</h2>
+<p>This is the simplest route if Gmail already stays open in a pinned tab all day. It costs nothing and shows the sender and subject in a system notification.</p>
+<ol>
+  <li>Open Gmail in Chrome, Edge, or Firefox and sign in.</li>
+  <li>Click the gear icon, then <strong>See all settings</strong>.</li>
+  <li>Stay on the <strong>General</strong> tab and scroll to <strong>Desktop notifications</strong>.</li>
+  <li>Choose <strong>New mail notifications on</strong> or <strong>Important mail notifications on</strong>.</li>
+  <li>Scroll to the bottom and click <strong>Save Changes</strong>. If the browser asks whether Gmail may show notifications, choose Allow.</li>
+</ol>
+<p>Two limits catch people out. First, if inbox categories are turned on, <strong>New mail notifications on</strong> only alerts you for messages in the <strong>Primary</strong> category; Social, Promotions, Updates, and Forums stay silent <a href="#ref-1">[1]</a>. Second, <strong>Important mail notifications on</strong> alerts only for messages Gmail’s importance system marks as important, which is not the same as all new mail <a href="#ref-1">[1]</a>. Filters that skip the inbox also keep mail out of the Inbox feed, so it will not trigger a desktop notification <a href="#ref-4">[4]</a>.</p>
+<p>Beyond that, the alert depends on two more layers: the browser has to be allowed to notify for mail.google.com <a href="#ref-7">[7]</a> <a href="#ref-8">[8]</a>, and the operating system has to allow the browser to show banners. On Windows, Do Not Disturb or per-app settings can silence Chrome or Firefox <a href="#ref-9">[9]</a>; on macOS, Focus modes and per-app notification settings do the same <a href="#ref-10">[10]</a>. We cover those layers one by one in <a href="/blog/gmail-notifications-not-showing.html" data-track-placement="body">Gmail desktop notifications not showing</a>.</p>
+
+<h2>3. Method 2: A desktop mail client over IMAP</h2>
+<p>Thunderbird, Apple Mail, Outlook, and similar clients can connect to Gmail through IMAP and keep checking while they run. You do not need a Gmail tab open, and the client can show a system notification when new mail arrives.</p>
+<p>Setup goes through Google’s OAuth sign-in rather than typing your Gmail password into the client’s IMAP fields; an app password is an option only where Google still offers it for accounts with 2-Step Verification <a href="#ref-3">[3]</a>. Once connected, the client syncs mailbox data to your device, and how much it downloads depends on its sync settings.</p>
+<p>What you gain: alerts with Gmail closed, access to mail offline, and support for several accounts in one place. What you accept: a second place where mail is stored, a heavier application that has to stay running, and setup that takes more than a few clicks. If you already use a mail client for work, this is often the least disruptive option.</p>
+
+<h2>4. Method 3: Forward new mail with a Gmail filter</h2>
+<p>Gmail filters run on Google’s servers. A filter can forward matching messages to another address, and it keeps working when your computer is off <a href="#ref-2">[2]</a> <a href="#ref-4">[4]</a>.</p>
+<ol>
+  <li>In Gmail, open <strong>Settings → See all settings → Forwarding and POP/IMAP</strong>.</li>
+  <li>Click <strong>Add a forwarding address</strong>, enter the destination, and enter the verification code Google sends to that address.</li>
+  <li>Go to <strong>Filters and Blocked Addresses</strong>, create a filter, and choose <strong>Forward it to</strong> the verified address.</li>
+</ol>
+<p>The privacy trade-off is the largest of the four methods. Forwarding sends the full message, including attachments, to another mailbox or automation service, which can read it. If the destination is a chat bot or a webhook service, a third party now handles your mail content. Google Workspace administrators can also restrict external forwarding for work accounts. Latency depends on the destination: a second mailbox may alert within seconds, while some automation services batch or delay delivery.</p>
+
+<h2>5. Method 4: A browser extension that checks Gmail locally</h2>
+<p>This is the option GmailBell was built for, so we will describe its actual mechanics and limits rather than market claims.</p>
+<p>You install the extension in Chrome, Edge, or a Firefox build and stay signed in to Gmail in that browser profile. The extension holds no password and runs no server. A background service worker wakes on an alarm, fetches the small Atom unread feeds for Inbox and Spam using the browser’s existing Gmail session, and compares the entries with the previous check <a href="#ref-5">[5]</a> <a href="#ref-11">[11]</a>. When a new message appears, it updates the toolbar badge, adds the message to its recent list, and raises whichever alert style you selected.</p>
+<p>Its permissions are narrow: the Chrome build requests storage, alarms, offscreen audio, and host access to <code>https://mail.google.com/*</code> only; the Firefox build requests storage, alarms, context menus, and the same Gmail host. It does not request the cookies permission, does not read cookie values, and does not store message bodies <a href="#ref-6">[6]</a>. What it does read from the feed is the unread count plus each entry’s sender, subject, and snippet, which is what the recent list and optional preview display.</p>
+<p>Alerts are configurable rather than one fixed popup. You can show the unread count on the icon, choose sound only, a new tab, a popup, or opening Gmail directly, pick from several ringtones including a spoken “You have new mail” voice, set volume and ring duration, enable a gentle window shake, and turn off message previews when you share your screen. Do Not Disturb hours mute notifications and sounds while the badge keeps updating. Category filtering lets you silence Social, Promotions, Updates, Forums, or Spam; categories are estimated locally from sender, subject, and snippet, not copied from Gmail’s official labels, so estimates can occasionally be wrong. “Ignore old unread” restricts alerts to mail that arrives after you switch it on.</p>
+<p>The limits are just as important. The browser must be running: an installed extension does nothing after you quit Chrome or Firefox, and computer sleep pauses everything <a href="#ref-11">[11]</a>. It monitors the Gmail account your browser profile is signed in to by default, not several Google accounts at once. Detection is polling, so the default 30-second interval means a delay of up to roughly 30 seconds, and Gmail’s own feed can lag a little behind the web interface. If your Gmail session expires, the extension reports that you need to sign in again.</p>
+
+<h2>6. The four methods side by side</h2>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Method</th><th>Gmail tab must stay open</th><th>What must stay running</th><th>Where mail content goes</th><th>Alert with browser closed</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Gmail built-in desktop notifications</td><td>Yes</td><td>Browser with Gmail open</td><td>Stays in Gmail and the browser</td><td>No</td></tr>
+      <tr><td>Desktop mail client over IMAP</td><td>No</td><td>Mail client</td><td>Downloaded to your device</td><td>No, unless the client keeps running in the background</td></tr>
+      <tr><td>Gmail filter forwarding</td><td>No</td><td>Nothing on your computer</td><td>Sent to another mailbox or service</td><td>Yes</td></tr>
+      <tr><td>Local browser extension (GmailBell)</td><td>No</td><td>Browser</td><td>Read locally in the browser; no upload</td><td>No</td></tr>
+      <tr><td>Gmail mobile app (for comparison)</td><td>No</td><td>Phone with Google services</td><td>Google’s app on your phone</td><td>Yes, on the phone only</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Latency also differs. Gmail’s built-in alerts arrive as soon as the open page receives the message. GmailBell notices new mail within its check interval, 30 seconds by default. Forwarding is usually quick but depends on the receiving service. A mail client follows its own sync schedule, which is typically near-instant over IMAP IDLE but can be configured to check less often.</p>
+
+<h2>7. Setting up GmailBell step by step</h2>
+<ol>
+  <li><strong>Install it.</strong> Use the Chrome Web Store or Microsoft Edge Add-ons listing linked from the <a href="/gmailbell.html" data-track-placement="body">GmailBell page</a>. A Firefox build exists; check the product page for its current store status.</li>
+  <li><strong>Stay signed in to Gmail in that browser profile.</strong> You do not need to keep a Gmail tab open, but the profile must have a live Gmail session. If you use several browser profiles, install it in the profile that holds the Gmail account you care about.</li>
+  <li><strong>Pin the icon and open the panel.</strong> The popup shows the unread count, recent unread mail, a check-now button, and quick switches for sound and Do Not Disturb.</li>
+  <li><strong>Set the check interval.</strong> Open Settings and choose every 30 seconds, 1 minute, 2 minutes, 5 minutes, or a custom value between 30 seconds and 86,400 seconds. Thirty seconds is a sensible default; a longer interval reduces background requests if you only want a rough nudge.</li>
+  <li><strong>Choose the alert style.</strong> Pick sound only, new tab, popup, or open Gmail directly. Then choose a ringtone (or Silent), set volume and ring duration, and decide whether to keep the shake animation and message previews. Turn previews off if you present your screen often.</li>
+  <li><strong>Decide what deserves an interruption.</strong> Set Do Not Disturb hours for evenings and focus blocks, keep “All new mail” or filter by category, choose Inbox or Inbox + Spam for the unread count, and turn on “Ignore old unread” if your inbox already has unread mail you do not want announced.</li>
+  <li><strong>Test it before relying on it.</strong> Click Preview ringtone in Settings, then send a message from another account and wait one interval. Check that the badge changes and the chosen alert appears.</li>
+  <li><strong>Keep the browser running.</strong> Closing the browser stops checks, and computer sleep stops everything. If you need alerts while the machine is asleep or the browser is closed, combine this with the mobile app or forwarding instead.</li>
+</ol>
+<p>Two details are easy to miss. A “sound only” style with the Silent ringtone produces no audible alert; GmailBell guards against the worst combination, but the settings still let you choose silence. And category filtering affects ringing and reminders only: unchecked categories still update the badge and recent list quietly, so you can review them later without being interrupted.</p>
+
+<h2>8. A permission checklist before installing any Gmail notifier</h2>
+<p>An extension that can see your inbox is a serious trust decision. These checks take a minute and apply to GmailBell as much as to any competitor.</p>
+<ul>
+  <li><strong>It should never ask for your Google password.</strong> A legitimate browser notifier reuses the signed-in Gmail session or uses Google’s OAuth consent screen. A password box inside an extension or on a random website is a red flag.</li>
+  <li><strong>Read the permission warning.</strong> Host access to <code>https://mail.google.com/*</code> is expected for a Gmail notifier; “read and change all your data on all websites” is much broader than the job needs <a href="#ref-6">[6]</a>. Be aware that Gmail host access still lets an extension read or modify the Gmail page while it is open, which is why the privacy policy and the developer’s track record matter.</li>
+  <li><strong>Check whether a server is involved.</strong> A local checker reads Gmail inside your browser and uploads nothing. Forwarding and cloud automation services necessarily receive your mail. Both can be reasonable choices; the problem is when a listing claims “local” while its privacy policy describes uploading message contents.</li>
+  <li><strong>Look for cookie access and remote code.</strong> GmailBell does not request the cookies permission, does not read cookie values, stores no message bodies, and runs no remote code or analytics. Other extensions may differ; the store listing and privacy policy should say so plainly.</li>
+  <li><strong>Work or school accounts need one more check.</strong> Google Workspace administrators can block extensions, forwarding, or IMAP. If GmailBell or another method silently fails on a work account, ask your IT administrator before troubleshooting further.</li>
+</ul>
+
+<h2>9. Which method fits your situation</h2>
+<ul>
+  <li><strong>You already keep a Gmail tab pinned all day:</strong> Gmail’s built-in desktop notifications are enough. Turn them on, allow browser and system notifications, and check the Primary-category and important-mail rules.</li>
+  <li><strong>You want desktop alerts with Gmail closed, and you prefer mail to stay on your computer:</strong> a local browser extension such as GmailBell fits, with the browser running.</li>
+  <li><strong>You already use Thunderbird, Apple Mail, or Outlook:</strong> add Gmail over IMAP and let the client notify you. It handles several accounts and offline mail better than a browser extension.</li>
+  <li><strong>Your computer or browser is often off, and you accept that another service sees your mail:</strong> a Gmail filter forwarding to a mailbox or automation you control is the only option that runs server-side.</li>
+  <li><strong>You need alerts on your phone:</strong> use the Gmail mobile app; none of the desktop methods replace it.</li>
+</ul>
+<p>If you choose the extension route, the next practical question is why an alert sometimes fails to appear at all. We cover the five layers where Gmail notifications get lost, from Gmail settings to Windows and macOS Focus modes, in <a href="/blog/gmail-notifications-not-showing.html" data-track-placement="body">Gmail desktop notifications not showing</a>. For the attention argument behind replacing constant inbox checking with alerts, see <a href="/blog/real-time-reminders.html" data-track-placement="body">The smart way to use real-time reminders</a>.</p>
+
+        </div>
+
+        <section class="references-section" aria-labelledby="references-title">
+          <h2 class="section-heading" id="references-title">References &amp; sources</h2>
+          <ol class="references-list">
+            <li class="reference-item" id="ref-1">
+              <p class="reference-citation">Google (2027). <cite>Turn Gmail notifications on or off</cite>. Gmail Help.</p>
+              <p class="reference-links"><a href="https://support.google.com/mail/answer/1075549" target="_blank" rel="noopener noreferrer">https://support.google.com/mail/answer/1075549</a></p>
+              <p class="reference-note">Google’s instructions for Gmail’s built-in desktop notifications: the three settings are New mail notifications on, Important mail notifications on, and Mail notifications off. The page notes that with inbox categories on, “New mail” notifications cover only the Primary category, and that the browser must be allowed to show notifications.</p>
+            </li>
+            <li class="reference-item" id="ref-2">
+              <p class="reference-citation">Google (2027). <cite>Forward mail to another account</cite>. Gmail Help.</p>
+              <p class="reference-links"><a href="https://support.google.com/mail/answer/10957" target="_blank" rel="noopener noreferrer">https://support.google.com/mail/answer/10957</a></p>
+              <p class="reference-note">Explains Gmail forwarding: add a forwarding address, enter the verification code Google sends to that address, then choose whether to keep a copy in Gmail. Filters can forward matching messages automatically.</p>
+            </li>
+            <li class="reference-item" id="ref-3">
+              <p class="reference-citation">Google (2027). <cite>Check Gmail through other email platforms</cite>. Gmail Help.</p>
+              <p class="reference-links"><a href="https://support.google.com/mail/answer/7126229" target="_blank" rel="noopener noreferrer">https://support.google.com/mail/answer/7126229</a></p>
+              <p class="reference-note">Official IMAP/POP setup guide for third-party mail clients. Access goes through Google’s OAuth sign-in (or an app password where available); the client then downloads mailbox data to the device.</p>
+            </li>
+            <li class="reference-item" id="ref-4">
+              <p class="reference-citation">Google (2027). <cite>Create rules to filter your emails</cite>. Gmail Help.</p>
+              <p class="reference-links"><a href="https://support.google.com/mail/answer/6579" target="_blank" rel="noopener noreferrer">https://support.google.com/mail/answer/6579</a></p>
+              <p class="reference-note">Gmail filter documentation: rules run on Gmail’s servers and can apply labels, skip the inbox (archive), delete, or forward matching messages, which changes what reaches the Inbox feed and triggers a notification.</p>
+            </li>
+            <li class="reference-item" id="ref-5">
+              <p class="reference-citation">Nottingham, M. (Ed.) (2005). <cite>The Atom Syndication Format (RFC 4287)</cite>. Internet Engineering Task Force.</p>
+              <p class="reference-links"><a href="https://www.rfc-editor.org/rfc/rfc4287" target="_blank" rel="noopener noreferrer">https://www.rfc-editor.org/rfc/rfc4287</a></p>
+              <p class="reference-note">The IETF specification for Atom feeds. Gmail’s unread-inbox feed at mail.google.com/mail/feed/atom/ is an Atom document; a local notifier parses its entries (sender, subject, snippet, counts) inside the browser.</p>
+            </li>
+            <li class="reference-item" id="ref-6">
+              <p class="reference-citation">Google Chrome Developers (2027). <cite>Declare permissions</cite>. Chrome Extensions Documentation.</p>
+              <p class="reference-links"><a href="https://developer.chrome.com/docs/extensions/develop/concepts/declare-permissions" target="_blank" rel="noopener noreferrer">https://developer.chrome.com/docs/extensions/develop/concepts/declare-permissions</a></p>
+              <p class="reference-note">Chrome’s documentation on extension permissions: host permissions grant access to matching origins such as https://mail.google.com/*, and Chrome lists what an extension can access before installation.</p>
+            </li>
+            <li class="reference-item" id="ref-7">
+              <p class="reference-citation">Google (2027). <cite>Change site permissions in Chrome</cite>. Chrome Help.</p>
+              <p class="reference-links"><a href="https://support.google.com/chrome/answer/114662" target="_blank" rel="noopener noreferrer">https://support.google.com/chrome/answer/114662</a></p>
+              <p class="reference-note">How to view and change per-site permissions in Chrome, including Notifications (Allow, Ask, Block).</p>
+            </li>
+            <li class="reference-item" id="ref-8">
+              <p class="reference-citation">Mozilla (2027). <cite>Push notifications in Firefox</cite>. Mozilla Support.</p>
+              <p class="reference-links"><a href="https://support.mozilla.org/en-US/kb/push-notifications-firefox" target="_blank" rel="noopener noreferrer">https://support.mozilla.org/en-US/kb/push-notifications-firefox</a></p>
+              <p class="reference-note">Mozilla’s guide to website notification permissions in Firefox, including how to allow or block notifications per site and where the permission list lives in Settings.</p>
+            </li>
+            <li class="reference-item" id="ref-9">
+              <p class="reference-citation">Microsoft (2027). <cite>Notifications and Do Not Disturb in Windows</cite>. Microsoft Support.</p>
+              <p class="reference-links"><a href="https://support.microsoft.com/en-us/windows/experience/notifications-and-do-not-disturb-in-windows" target="_blank" rel="noopener noreferrer">https://support.microsoft.com/en-us/windows/experience/notifications-and-do-not-disturb-in-windows</a></p>
+              <p class="reference-note">Official Windows notification settings: the global notification switch, per-app controls including banners, and Do Not Disturb, which can silence browser notifications.</p>
+            </li>
+            <li class="reference-item" id="ref-10">
+              <p class="reference-citation">Apple (2027). <cite>Change Notifications settings on Mac</cite>. macOS User Guide.</p>
+              <p class="reference-links"><a href="https://support.apple.com/guide/mac-help/change-notifications-settings-mh40583/mac" target="_blank" rel="noopener noreferrer">https://support.apple.com/guide/mac-help/change-notifications-settings-mh40583/mac</a></p>
+              <p class="reference-note">Apple’s instructions for per-app notification permissions and alert styles on macOS, plus the Focus settings that can suppress banners.</p>
+            </li>
+            <li class="reference-item" id="ref-11">
+              <p class="reference-citation">Google Chrome Developers (2027). <cite>Extension service worker lifecycle</cite>. Chrome Extensions Documentation.</p>
+              <p class="reference-links"><a href="https://developer.chrome.com/docs/extensions/develop/concepts/service-workers/lifecycle" target="_blank" rel="noopener noreferrer">https://developer.chrome.com/docs/extensions/develop/concepts/service-workers/lifecycle</a></p>
+              <p class="reference-note">Describes how Manifest V3 extension service workers start, idle, and terminate; scheduled work uses chrome.alarms to wake them. An extension runs only while its browser is running.</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="faq-section" aria-labelledby="faq-title">
+          <h2 class="section-heading" id="faq-title">Frequently asked questions</h2>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>Can I get Gmail notifications without keeping Gmail open?</summary>
+              <p class="faq-answer">Yes. A browser extension that checks Gmail locally (such as GmailBell) can alert you with Gmail closed, as long as the browser is running and you are signed in to Gmail in that browser profile. A desktop mail client or a Gmail forwarding rule also works without Gmail open. Gmail’s own desktop notifications do not.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Can I get Gmail alerts when the browser is completely closed?</summary>
+              <p class="faq-answer">Not with a browser extension. Extensions only run while their browser is running. For alerts with the browser closed, use the Gmail mobile app, a desktop mail client that stays running, or a Gmail filter that forwards mail to another address or automation service. Forwarding runs on Gmail’s servers, but the receiving service sees the full message.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Does GmailBell need my Gmail password?</summary>
+              <p class="faq-answer">No. GmailBell reuses the Gmail session already signed in inside your browser profile. It never asks for your Google password and does not read cookie values. If that Gmail session expires or you sign out, the extension reports that a sign-in is needed instead of prompting for credentials.</p>
+            </details>
+            <details class="faq-item">
+              <summary>How fast is a GmailBell alert, and why is it not instant?</summary>
+              <p class="faq-answer">GmailBell checks Gmail’s unread Inbox and Spam feeds on a timer: every 30 seconds by default, with 1-, 2-, and 5-minute presets and custom intervals from 30 seconds to 24 hours. A new message is therefore noticed within roughly one interval after it appears in the feed, not the millisecond it reaches Gmail’s servers. When a Gmail tab is open, GmailBell also reads the live unread count from the page.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Will GmailBell mark messages as read, delete them, or change my mailbox?</summary>
+              <p class="faq-answer">No. It reads the unread count and recent entries (sender, subject, snippet) and shows them in its panel. It does not modify, delete, archive, or mark messages as read. Turning on “Ignore old unread” only changes what the extension displays and alerts on; Gmail itself is untouched.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Does GmailBell work with several Gmail accounts?</summary>
+              <p class="faq-answer">It monitors the Gmail account your browser profile is signed in to by default. It does not combine several Google accounts into one list. If you need alerts for multiple accounts, a desktop mail client with several accounts configured, or separate browser profiles, is a better fit.</p>
+            </details>
+          </div>
+        </section>
+
+        <aside class="cta-panel" aria-label="GmailBell">
+          <p class="cta-kicker">GmailBell</p>
+          <h2 class="cta-title">Let GmailBell tell you when mail arrives</h2>
+          <p class="cta-text">GmailBell is a free browser extension that alerts you the moment new mail arrives — no need to open Gmail or keep refreshing. Local check, no password, no email-content uploads.</p>
+          <div class="store-row">
+            <a class="store-btn" href="https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj?utm_source=metenk.com&amp;utm_medium=blog&amp;utm_campaign=gmail-real-time-notifications&amp;utm_content=bottom_cta" data-track-placement="bottom_cta" target="_blank" rel="noopener noreferrer"><img src="/resource/chromeicon.png" alt="" width="16" height="16"><span>Install for Chrome</span></a>
+            <a class="store-btn" href="https://microsoftedge.microsoft.com/addons/detail/gcipcniihbmlpabjipbfnpapkljkjbfa?utm_source=metenk.com&amp;utm_medium=blog&amp;utm_campaign=gmail-real-time-notifications&amp;utm_content=bottom_cta" data-track-placement="bottom_cta" target="_blank" rel="noopener noreferrer"><img src="/resource/edge_browser_logo_icon_152998.png" alt="" width="16" height="16"><span>Install for Edge</span></a>
+          </div>
+          <a class="cta-more" href="/gmailbell.html" data-track-placement="bottom_cta_more">See GmailBell &rarr;</a>
+        </aside>
+      </article>
+
+        <section class="related" aria-label="Read next">
+          <p class="related-label">Read next</p>
+          <div class="related-list">
+            <a class="related-card" href="/blog/real-time-reminders.html">
+              <p class="related-label">Focus &amp; Attention</p>
+              <h2 class="related-title">So You Don't Have to Look: The Smart Way to Use Real-Time Reminders</h2>
+              <p class="related-desc">Checking your inbox “just in case” looks like two seconds, but each look costs attention. Swap “I’ll go check” for “it will tell me” — what deserves an alert, what to mute, and how to set up real-time reminders that help instead of interrupt.</p>
+            </a>
+            <a class="related-card" href="/blog/gmail-notifications-not-showing.html">
+              <p class="related-label">Gmail &amp; Email Workflow</p>
+              <h2 class="related-title">Gmail Desktop Notifications Not Showing? Fix It Step by Step</h2>
+              <p class="related-desc">Gmail desktop notifications pass through five layers: Gmail’s own setting, an open Gmail tab, browser permission for mail.google.com, Windows or macOS notification settings, and filters or categories. Check them in order with this step-by-step guide, plus a GmailBell checklist.</p>
+            </a>
+            <a class="related-card" href="/blog/prospective-memory.html">
+              <p class="related-label">Memory &amp; Reminders</p>
+              <h2 class="related-title">You Don't Have a Bad Memory. You're Just Asking Your Brain to Hold Too Much.</h2>
+              <p class="related-desc">Most forgotten tasks are not a memory problem — they are prospective memory left without an external cue. Why your brain is bad at holding future to-dos, and how to set reminders that actually ring at the right moment.</p>
+            </a>
+          </div>
+        </section>
+    </div>
+  </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <span>&copy; 2026 MeTenk</span>
+        <nav class="site-footer-links" aria-label="Footer">
+          <a href="/">Home</a>
+          <a href="/blog/">Articles</a>
+          <a href="/about.html">About</a>
+          <a href="/clockmax.html">Clock Max</a>
+          <a href="/privacy-policy.html">Privacy</a>
+        </nav>
+      </div>
+    </footer>
+</body>
+</html>
