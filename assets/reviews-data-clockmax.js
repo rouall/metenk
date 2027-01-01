@@ -11,13 +11,26 @@
  * languages fall back to English until their text is translated.
  */
 window.METI_REVIEWS = {
-  updatedAt: '2026-12-30',
+  updatedAt: '2027-01-02',
 
   summary: {
     rating: 4.9
   },
 
   reviews: [
+    {
+      id: 'clockmax-c111',
+      author: 'Ilias Fakiri',
+      store: 'chrome',
+      rating: 5,
+      lang: 'fr',
+      date: '2027-01-02',
+      body: 'trés utile',
+      translation: {
+        en: 'Very useful',
+        zh: '非常有用'
+      }
+    },
     {
       id: 'clockmax-c109',
       author: 'KingRay',
