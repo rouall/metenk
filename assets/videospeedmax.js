@@ -9,7 +9,7 @@
   'use strict';
 
   var STORE_LINKS = {
-    chrome: '',
+    chrome: 'https://chromewebstore.google.com/detail/video-speed-max-speed-vol/hhlmfppjdpdgjngiijddahfjoelkhghi?utm_source=metenk.com&utm_medium=product_page&utm_campaign=videospeedmax',
     edge: '',
     firefox: ''
   };
@@ -25,6 +25,10 @@
         if (url) {
           btn.classList.remove('is-coming-soon');
           btn.removeAttribute('aria-disabled');
+          btn.removeAttribute('title');
+          btn.removeAttribute('data-i18n-attr');
+          var badge = btn.querySelector('.store-badge');
+          if (badge) badge.remove();
           if (isLink) {
             btn.setAttribute('href', url);
             btn.setAttribute('target', '_blank');
