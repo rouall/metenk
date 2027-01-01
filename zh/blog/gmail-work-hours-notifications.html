@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>上班时间只想在固定时段被邮件打扰：免打扰时段怎么设 | MeTenk</title>
+  <meta name="description" content="Gmail 自带的桌面通知没有定时功能，只有三档开关。本文对比三种做法：手动切 Gmail 设置、用 Windows 或 macOS 的专注/请勿打扰、用带免打扰时段的提醒工具（如 GmailBell），给出设置步骤、每种做法会静音什么，以及各自的限制。">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="canonical" href="https://metenk.com/zh/blog/gmail-work-hours-notifications.html">
+  <link rel="alternate" hreflang="en" href="https://metenk.com/blog/gmail-work-hours-notifications.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/gmail-work-hours-notifications.html">
+  <link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/gmail-work-hours-notifications.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MeTenk">
+  <meta property="og:title" content="上班时间只想在固定时段被邮件打扰：免打扰时段怎么设 | MeTenk">
+  <meta property="og:description" content="Gmail 自带的桌面通知没有定时功能，只有三档开关。本文对比三种做法：手动切 Gmail 设置、用 Windows 或 macOS 的专注/请勿打扰、用带免打扰时段的提醒工具（如 GmailBell），给出设置步骤、每种做法会静音什么，以及各自的限制。">
+  <meta property="og:url" content="https://metenk.com/zh/blog/gmail-work-hours-notifications.html">
+  <meta property="og:image" content="https://metenk.com/resource/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="article:published_time" content="2027-01-01">
+  <meta property="article:modified_time" content="2027-01-01">
+  <meta property="article:section" content="邮件与工作流">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="上班时间只想在固定时段被邮件打扰：免打扰时段怎么设 | MeTenk">
+  <meta name="twitter:description" content="Gmail 自带的桌面通知没有定时功能，只有三档开关。本文对比三种做法：手动切 Gmail 设置、用 Windows 或 macOS 的专注/请勿打扰、用带免打扰时段的提醒工具（如 GmailBell），给出设置步骤、每种做法会静音什么，以及各自的限制。">
+  <meta name="twitter:image" content="https://metenk.com/resource/og-image.png">
+  <link rel="stylesheet" href="/assets/blog.css">
+  <script defer src="/assets/analytics.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://metenk.com/#organization",
+      "name": "MeTenk",
+      "url": "https://metenk.com/",
+      "logo": "https://metenk.com/resource/icon128.png"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://metenk.com/zh/#website",
+      "url": "https://metenk.com/zh/",
+      "name": "MeTenk",
+      "publisher": {
+        "@id": "https://metenk.com/#organization"
+      },
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://metenk.com/zh/blog/gmail-work-hours-notifications.html#article",
+      "headline": "上班时间只想在固定时段被邮件打扰：免打扰时段怎么设",
+      "description": "Gmail 自带的桌面通知没有定时功能，只有三档开关。本文对比三种做法：手动切 Gmail 设置、用 Windows 或 macOS 的专注/请勿打扰、用带免打扰时段的提醒工具（如 GmailBell），给出设置步骤、每种做法会静音什么，以及各自的限制。",
+      "inLanguage": "zh-CN",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "author": {
+        "@type": "Organization",
+        "name": "MeTenk 团队",
+        "url": "https://metenk.com/zh/about.html"
+      },
+      "publisher": {
+        "@id": "https://metenk.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://metenk.com/zh/blog/gmail-work-hours-notifications.html"
+      },
+      "isPartOf": {
+        "@id": "https://metenk.com/zh/#website"
+      },
+      "image": [
+        "https://metenk.com/resource/og-image.png"
+      ],
+      "articleSection": "邮件与工作流",
+      "keywords": "gmail 免打扰时段, gmail 定时静音, gmail 通知 工作时间, 下班后不提醒 gmail, gmail 晚上不提醒, gmail 专注模式, gmail 通知 免打扰, gmail 提醒 静音时段, gmailbell",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Turn Gmail notifications on or off",
+          "datePublished": "2027",
+          "url": "https://support.google.com/mail/answer/1075549"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Create rules to filter your emails",
+          "datePublished": "2027",
+          "url": "https://support.google.com/mail/answer/6579"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Notifications and Do Not Disturb in Windows",
+          "datePublished": "2027",
+          "url": "https://support.microsoft.com/en-us/windows/experience/notifications-and-do-not-disturb-in-windows"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Change Notifications settings on Mac",
+          "datePublished": "2027",
+          "url": "https://support.apple.com/guide/mac-help/change-notifications-settings-mh40583/mac"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Change site permissions in Chrome",
+          "datePublished": "2027",
+          "url": "https://support.google.com/chrome/answer/114662"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Extension service worker lifecycle",
+          "datePublished": "2027",
+          "url": "https://developer.chrome.com/docs/extensions/develop/concepts/service-workers/lifecycle"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://metenk.com/zh/blog/gmail-work-hours-notifications.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://metenk.com/zh/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "文章",
+          "item": "https://metenk.com/zh/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "上班时间只想在固定时段被邮件打扰：免打扰时段怎么设",
+          "item": "https://metenk.com/zh/blog/gmail-work-hours-notifications.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://metenk.com/zh/blog/gmail-work-hours-notifications.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Gmail 能晚上自动静音通知吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。Gmail 的桌面通知只有“新邮件通知”“重要邮件通知”“关闭邮件通知”三档，没有时间或日程设置。想让邮件晚上安静，要么每天手动改 Gmail 设置，要么用 Windows 或 macOS 的专注/请勿打扰，要么用 GmailBell 这类带免打扰时段的提醒工具。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Windows 或 macOS 的专注模式能只静音 Gmail 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。操作系统把 Chrome 或 Firefox 当成一个应用，静音浏览器就等于静音它所有的网站通知，日历、聊天、看板都一起没声；专注模式通常还会静音其他应用。Chrome 的按站点通知权限也没有定时。要把邮件和其他通知分开，需要邮件层面的安静模式，比如 GmailBell 的免打扰。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gmail 过滤器能只在某些时段生效吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。Gmail 过滤器由发件人、主题、关键词、附件、大小等邮件属性触发，没有按时段执行的条件。要按时间控制，只能靠提醒工具的免打扰时段，或者操作系统的专注/请勿打扰。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "GmailBell 的免打扰时段怎么设？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "打开 GmailBell 设置，找到免打扰卡片，打开开关，用 24 小时制设好开始和结束时间。范围可以跨午夜，比如 18:00 到 09:00。弹窗面板里有同一个免打扰开关，可以临时快速切换。期间通知和声音静音，未读角标照常更新。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "用了 GmailBell 的免打扰，还要关掉 Gmail 自带桌面通知吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "如果主要靠 GmailBell 提醒，要关。Gmail 自带桌面通知不知道 GmailBell 的免打扰，两者都开时，只要 Gmail 标签页开着，Gmail 还是会提醒。请在 Gmail 里打开“设置 → 查看所有设置 → 常规 → 桌面通知 → 关闭邮件通知”。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "免打扰期间到达的邮件，结束后会补响吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。GmailBell 只对新发现的到达发出提醒。免打扰生效期间，投递被直接压制而不是排队，所以时段结束时不会补一阵铃声。这些邮件在 Gmail 里仍是未读，会体现在图标角标和最近列表里，便于你回来处理。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/zh/">
+          <img src="/resource/icon128.png" alt="" width="26" height="26">
+          <span>MeTenk</span>
+        </a>
+        <nav class="topbar-nav" aria-label="主导航">
+          <a href="/zh/">产品</a>
+          <a href="/zh/blog/" class="is-active" aria-current="page">文章</a>
+          <a href="/zh/about.html">关于</a>
+          <details class="lang-menu">
+            <summary aria-label="语言">中文</summary>
+            <div class="lang-options">
+              <a href="/blog/gmail-work-hours-notifications.html" hreflang="en" lang="en">English</a>
+              <a href="/zh/blog/gmail-work-hours-notifications.html" hreflang="zh-CN" lang="zh-CN" aria-current="page">中文</a>
+            </div>
+          </details>
+        </nav>
+      </div>
+    </header>
+
+  <main>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="面包屑导航">
+        <a href="/zh/">首页</a>
+        <span aria-hidden="true">/</span>
+        <a href="/zh/blog/">文章</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">上班时间只想在固定时段被邮件打扰：免打扰时段怎么设</span>
+      </nav>
+
+      <article>
+        <header class="article-header">
+          <div class="eyebrow-row">
+            <span class="eyebrow">邮件与工作流</span>
+            <span class="eyebrow eyebrow--plain">约 6 分钟读完</span>
+          </div>
+          <h1 class="article-title">上班时间只想在固定时段被邮件打扰：免打扰时段怎么设</h1>
+          <p class="article-lead">Gmail 自带的桌面通知没有定时功能，只有三档开关。本文对比三种做法：手动切 Gmail 设置、用 Windows 或 macOS 的专注/请勿打扰、用带免打扰时段的提醒工具（如 GmailBell），给出设置步骤、每种做法会静音什么，以及各自的限制。</p>
+          <p class="article-meta"><a href="/zh/about.html">MeTenk 团队</a><span class="dot">&middot;</span>发布于 2027 年 1 月 1 日<span class="dot">&middot;</span>约 6 分钟读完</p>
+        </header>
+
+        <section class="key-points" aria-label="要点">
+          <p class="key-points-title">要点</p>
+          <ul>
+            <li>Gmail 自带的桌面通知不能定时：只有开启、仅重要邮件、关闭三档，而且只在 Gmail 打开时有效。</li>
+            <li>Windows 和 macOS 的专注/请勿打扰可以定时，但它们把 Chrome 或 Firefox 当成一个应用，会静音该浏览器所有网站通知，通常还连带静音其他应用。</li>
+            <li>Gmail 过滤器没有按时段执行的条件，也当不了定时器。</li>
+            <li>GmailBell 的免打扰是一个开始时间加一个结束时间（可跨午夜）：期间通知和声音暂停，未读角标继续更新，期间到达的邮件不会在结束后补响。</li>
+          </ul>
+        </section>
+
+        <div class="prose">
+<p>先给结论：Gmail 自带的桌面通知不能定时。桌面通知设置里只有三档选择，没有起止时间字段 <a href="#ref-1">[1]</a>。想让它上班时提醒、下班后安静，实际只有三条路：每天手动改 Gmail 设置；用 Windows 或 macOS 的专注/请勿打扰；或者用带免打扰时段的提醒工具。GmailBell 走第三条：在免打扰时段内，通知和声音静音，未读角标照常计数。</p>
+<p>这三种做法不能互相替代。一种会静音整台电脑，一种只静音你的邮件而且要求浏览器开着，还有一种取决于你每天晚上记不记得去拨那个开关。下面写清每种实际做了什么，以及具体设置。</p>
+
+<h2>1. Gmail 的通知能做什么、不能做什么</h2>
+<p>在 Gmail 打开<strong>设置 → 查看所有设置 → 常规 → 桌面通知</strong>，可选<strong>新邮件通知</strong>、<strong>重要邮件通知</strong>或<strong>关闭邮件通知</strong> <a href="#ref-1">[1]</a>。没有开始时间，没有结束时间，也没有工作日设置。提醒本身由打开的 Gmail 页面产生，所以只在 Gmail 开在标签页或窗口里时存在。</p>
+<p>手动切换是可行的：晚上把桌面通知设成<strong>关闭邮件通知</strong>并保存，早上改回<strong>新邮件通知</strong>再保存。诚实、免费，代价是第一个忘记的晚上就失效。忘在一边是 23:40 被吵醒，忘在另一边是早上安安静静，新客户的第一封邮件躺在收件箱里。</p>
+
+<h2>2. 过滤器当不了定时器</h2>
+<p>很容易想写一个“只在夜间生效”的 Gmail 过滤器，但过滤器不是这么工作的。它的条件都是邮件本身的属性，比如发件人、主题、关键词、附件、大小，没有钟点 <a href="#ref-2">[2]</a>。过滤器可以加标签、归档、转发，但决定不了“18:00 到 09:00 之间保持安静”。所以定时这件事只能放在别处：操作系统，或者提醒工具本身。</p>
+
+<h2>3. Windows 和 macOS 的专注模式：能定时，但很粗</h2>
+<p>两个系统都能让安静模式按时段自动运行。在 <strong>Windows 11</strong>，打开<strong>设置 → 系统 → 通知</strong>，“请勿打扰”可以用 <strong>Win + N</strong> 手动开关，也能通过自动规则在设定的时段或活动期间自动开启 <a href="#ref-3">[3]</a>。在 <strong>macOS</strong>，专注模式在控制中心里，可以按时段调度；按应用的通知样式在<strong>系统设置 → 通知</strong>里 <a href="#ref-4">[4]</a>。</p>
+<p>局限在两个系统上是一样的：对操作系统来说，Chrome 和 Firefox 各自只是一个应用。静音浏览器，就等于静音它显示的所有网站通知，网页日历、聊天标签页、看板提醒都一起没声；专注模式通常还会连带静音其他应用。如果你想要的是“六点后邮件安静，但日历提醒和聊天照旧”，系统级专注模式分不开。浏览器层的通知权限有同样的毛病，而 Chrome 的按站点设置也没有定时 <a href="#ref-5">[5]</a>。</p>
+
+<h2>4. GmailBell 的免打扰怎么工作</h2>
+<p>GmailBell 的免打扰刻意做得很简单：一个开关加一个时间范围。设置里的<strong>免打扰</strong>卡片有一个总开关和两个时间输入框，分别是开始和结束，24 小时制。默认显示的范围是 22:00–08:00，功能默认关闭，打开开关才生效。</p>
+<ul>
+  <li><strong>时间范围可以跨午夜。</strong>开始 18:00、结束 09:00，一个窗口就覆盖了晚上、夜里和第二天早上。</li>
+  <li><strong>期间通知和声音静音。</strong>没有铃声、没有弹窗、没有新标签页、没有抖动。工具栏图标上的未读数继续更新，面板里的最近列表照常填充。</li>
+  <li><strong>面板会告诉你为什么安静。</strong>范围生效时，弹窗里有提示：免打扰正在生效，通知和声音已静音。</li>
+  <li><strong>可以在弹窗里快速切换。</strong>弹窗里的免打扰开关改的是同一个设置，不用打开完整设置页；白天开会或午休时，临时拨一下就行。</li>
+  <li><strong>只有一个窗口。</strong>没有独立的工作日和周末计划。想让周六安静、周一有声，就手动拨开关或改时间；如果每天需要两个不同的时段，系统级专注模式更合适。</li>
+</ul>
+<p>期间到达的邮件怎么办？结束后不会补响。GmailBell 只对新发现的到达提醒；免打扰生效期间，投递被压住。这些邮件留在 Gmail 里仍是未读，会体现在角标上，也会出现在最近列表里；你回来能看到，但不会在 09:00 被一阵铃声轰炸。</p>
+<p>有一个交互要注意：Gmail 自己的桌面通知不知道 GmailBell 的免打扰。两者都开着时，只要 Gmail 标签页在，Gmail 仍然会提醒。依赖 GmailBell 的免打扰时，请把 Gmail 的桌面通知设为<strong>关闭邮件通知</strong> <a href="#ref-1">[1]</a>。</p>
+
+<h2>5. 三套工作日配置</h2>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>你的一天</th><th>免打扰</th><th>检查间隔</th><th>提醒方式</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>上班处理、晚饭后不看邮箱</td><td>18:00–09:00</td><td>每 30 秒</td><td>白天用弹窗或仅声音，看个人偏好</td></tr>
+      <tr><td>全天对接客户或值班</td><td>关闭</td><td>每 30 秒</td><td>仅声音 + “你有新邮件”语音铃声 + 抖动</td></tr>
+      <tr><td>白天有深度工作时段</td><td>保留晚间时段；专注开始时在弹窗里拨开，结束后拨回</td><td>每 30 秒</td><td>弹窗；投屏演示时关掉邮件详情</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>第三行是针对“只有一个窗口”的变通：专注时段里手动拨弹窗开关，角标仍然计数，邮件到了你还是知道。如果按番茄钟安排工作，<a href="/zh/blog/pomodoro-guide.html" data-track-placement="body">番茄钟指南</a>讲了怎么让一轮专注不被打断，这个安静开关管的就是邮件这一半。</p>
+
+<h2>6. 一步步设置</h2>
+<ol>
+  <li><strong>打开 GmailBell 设置。</strong>Chrome 或 Edge 里右键已固定的工具栏图标，选<strong>选项</strong>。Firefox 里右键图标，打开扩展的选项页。图标没固定，就从扩展菜单里找 GmailBell 的选项。</li>
+  <li><strong>找到免打扰卡片</strong>，把开关打开。</li>
+  <li><strong>设两个时间。</strong>用 24 小时制。普通工作日可以开始设 18:00、结束设 09:00，意思是傍晚一直到第二天早上都保持安静。</li>
+  <li><strong>其余保持默认。</strong>提醒范围<strong>所有新邮件</strong>、检查间隔<strong>每 30 秒</strong>都是合理的默认值；免打扰不依赖它们。</li>
+  <li><strong>关掉 Gmail 自带提醒。</strong>在 Gmail 打开<strong>设置 → 查看所有设置 → 常规 → 桌面通知 → 关闭邮件通知</strong>，免得两套系统各说各话 <a href="#ref-1">[1]</a>。</li>
+  <li><strong>测一次。</strong>把开始时间设到下一分钟，用另一个账号给自己发封邮件，确认角标加了 1，但没有声音也没有弹窗；然后把时间改回真正要用的。</li>
+  <li><strong>保持浏览器运行。</strong>退出 Chrome 或 Firefox 后扩展检查就停了，电脑睡眠也会暂停 <a href="#ref-6">[6]</a>。</li>
+</ol>
+
+<h2>7. 免打扰不做什么</h2>
+<ul>
+  <li><strong>不隐藏未读数。</strong>角标按设计继续更新，你能看到积攒了多少邮件。</li>
+  <li><strong>不是独立的周末计划。</strong>一次只有一个时段，例外情况手动拨。</li>
+  <li><strong>不管手机。</strong>iOS 和 Android 上的 Gmail 有自己的设置；这里的安静时段只作用于运行 GmailBell 的浏览器。</li>
+  <li><strong>不暂停检查。</strong>GmailBell 继续看 Gmail，只是压制投递，所以时段结束时最近列表是最新的。</li>
+  <li><strong>不改动 Gmail。</strong>不加标签、不改过滤器、不碰已读状态；关掉免打扰，正常提醒就回来，不需要收拾现场。</li>
+</ul>
+<p>如果免打扰生效了、白天却收不到提醒，问题在别处：见<a href="/zh/blog/gmail-notifications-not-showing.html" data-track-placement="body">《Gmail 桌面通知不弹出？逐项排查》</a>。想看 Gmail 关着也能收提醒的整体方案，读<a href="/zh/blog/gmail-real-time-notifications.html" data-track-placement="body">《4 种方法对比》</a>；不能漏的发件人怎么处理，见<a href="/zh/blog/never-miss-important-email-gmail.html" data-track-placement="body">《怎么做到一条不漏》</a>。</p>
+
+        </div>
+
+        <section class="references-section" aria-labelledby="references-title">
+          <h2 class="section-heading" id="references-title">参考资料与原始文献</h2>
+          <ol class="references-list">
+            <li class="reference-item" id="ref-1">
+              <p class="reference-citation">Google (2027). <cite>Turn Gmail notifications on or off</cite>. Gmail Help.</p>
+              <p class="reference-links"><a href="https://support.google.com/mail/answer/1075549" target="_blank" rel="noopener noreferrer">https://support.google.com/mail/answer/1075549</a></p>
+              <p class="reference-note">Gmail 的桌面通知设置只有三档：新邮件通知、重要邮件通知、关闭邮件通知，没有定时或时间字段。</p>
+            </li>
+            <li class="reference-item" id="ref-2">
+              <p class="reference-citation">Google (2027). <cite>Create rules to filter your emails</cite>. Gmail Help.</p>
+              <p class="reference-links"><a href="https://support.google.com/mail/answer/6579" target="_blank" rel="noopener noreferrer">https://support.google.com/mail/answer/6579</a></p>
+              <p class="reference-note">Gmail 过滤器官方文档：规则由发件人、主题、关键词等邮件属性触发，没有按一天中时段执行的条件。</p>
+            </li>
+            <li class="reference-item" id="ref-3">
+              <p class="reference-citation">Microsoft (2027). <cite>Notifications and Do Not Disturb in Windows</cite>. Microsoft Support.</p>
+              <p class="reference-links"><a href="https://support.microsoft.com/en-us/windows/experience/notifications-and-do-not-disturb-in-windows" target="_blank" rel="noopener noreferrer">https://support.microsoft.com/en-us/windows/experience/notifications-and-do-not-disturb-in-windows</a></p>
+              <p class="reference-note">Windows 通知设置官方说明：全局通知开关、按应用控制通知（含横幅）、“请勿打扰”（Win + N），以及在设定的时段或活动中自动开启“请勿打扰”的自动规则。</p>
+            </li>
+            <li class="reference-item" id="ref-4">
+              <p class="reference-citation">Apple (2027). <cite>Change Notifications settings on Mac</cite>. macOS User Guide.</p>
+              <p class="reference-links"><a href="https://support.apple.com/guide/mac-help/change-notifications-settings-mh40583/mac" target="_blank" rel="noopener noreferrer">https://support.apple.com/guide/mac-help/change-notifications-settings-mh40583/mac</a></p>
+              <p class="reference-note">Apple 对 macOS 按应用通知权限、提醒样式的说明，以及会延迟或静音通知的专注模式。</p>
+            </li>
+            <li class="reference-item" id="ref-5">
+              <p class="reference-citation">Google (2027). <cite>Change site permissions in Chrome</cite>. Chrome Help.</p>
+              <p class="reference-links"><a href="https://support.google.com/chrome/answer/114662" target="_blank" rel="noopener noreferrer">https://support.google.com/chrome/answer/114662</a></p>
+              <p class="reference-note">Chrome 按站点设置的通知权限（允许、询问、阻止）；浏览器层的通知设置同样没有定时功能。</p>
+            </li>
+            <li class="reference-item" id="ref-6">
+              <p class="reference-citation">Google Chrome Developers (2027). <cite>Extension service worker lifecycle</cite>. Chrome Extensions Documentation.</p>
+              <p class="reference-links"><a href="https://developer.chrome.com/docs/extensions/develop/concepts/service-workers/lifecycle" target="_blank" rel="noopener noreferrer">https://developer.chrome.com/docs/extensions/develop/concepts/service-workers/lifecycle</a></p>
+              <p class="reference-note">说明 Manifest V3 扩展的 Service Worker 如何启动、空闲与终止；定时检查借助 chrome.alarms 唤醒。浏览器没有运行时，扩展不会执行。</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="faq-section" aria-labelledby="faq-title">
+          <h2 class="section-heading" id="faq-title">常见问题</h2>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>Gmail 能晚上自动静音通知吗？</summary>
+              <p class="faq-answer">不能。Gmail 的桌面通知只有“新邮件通知”“重要邮件通知”“关闭邮件通知”三档，没有时间或日程设置。想让邮件晚上安静，要么每天手动改 Gmail 设置，要么用 Windows 或 macOS 的专注/请勿打扰，要么用 GmailBell 这类带免打扰时段的提醒工具。</p>
+            </details>
+            <details class="faq-item">
+              <summary>Windows 或 macOS 的专注模式能只静音 Gmail 吗？</summary>
+              <p class="faq-answer">不能。操作系统把 Chrome 或 Firefox 当成一个应用，静音浏览器就等于静音它所有的网站通知，日历、聊天、看板都一起没声；专注模式通常还会静音其他应用。Chrome 的按站点通知权限也没有定时。要把邮件和其他通知分开，需要邮件层面的安静模式，比如 GmailBell 的免打扰。</p>
+            </details>
+            <details class="faq-item">
+              <summary>Gmail 过滤器能只在某些时段生效吗？</summary>
+              <p class="faq-answer">不能。Gmail 过滤器由发件人、主题、关键词、附件、大小等邮件属性触发，没有按时段执行的条件。要按时间控制，只能靠提醒工具的免打扰时段，或者操作系统的专注/请勿打扰。</p>
+            </details>
+            <details class="faq-item">
+              <summary>GmailBell 的免打扰时段怎么设？</summary>
+              <p class="faq-answer">打开 GmailBell 设置，找到免打扰卡片，打开开关，用 24 小时制设好开始和结束时间。范围可以跨午夜，比如 18:00 到 09:00。弹窗面板里有同一个免打扰开关，可以临时快速切换。期间通知和声音静音，未读角标照常更新。</p>
+            </details>
+            <details class="faq-item">
+              <summary>用了 GmailBell 的免打扰，还要关掉 Gmail 自带桌面通知吗？</summary>
+              <p class="faq-answer">如果主要靠 GmailBell 提醒，要关。Gmail 自带桌面通知不知道 GmailBell 的免打扰，两者都开时，只要 Gmail 标签页开着，Gmail 还是会提醒。请在 Gmail 里打开“设置 → 查看所有设置 → 常规 → 桌面通知 → 关闭邮件通知”。</p>
+            </details>
+            <details class="faq-item">
+              <summary>免打扰期间到达的邮件，结束后会补响吗？</summary>
+              <p class="faq-answer">不会。GmailBell 只对新发现的到达发出提醒。免打扰生效期间，投递被直接压制而不是排队，所以时段结束时不会补一阵铃声。这些邮件在 Gmail 里仍是未读，会体现在图标角标和最近列表里，便于你回来处理。</p>
+            </details>
+          </div>
+        </section>
+
+        <aside class="cta-panel" aria-label="GmailBell">
+          <p class="cta-kicker">GmailBell</p>
+          <h2 class="cta-title">新邮件来了，让 GmailBell 主动告诉你</h2>
+          <p class="cta-text">GmailBell 是免费的浏览器扩展：新邮件一到就提醒你——不用打开 Gmail，也不用反复刷新。本地检测，不需要密码，不上传邮件内容。</p>
+          <div class="store-row">
+            <a class="store-btn" href="https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj?utm_source=metenk.com&amp;utm_medium=blog&amp;utm_campaign=gmail-work-hours-notifications&amp;utm_content=bottom_cta" data-track-placement="bottom_cta" target="_blank" rel="noopener noreferrer"><img src="/resource/chromeicon.png" alt="" width="16" height="16"><span>安装到 Chrome</span></a>
+            <a class="store-btn" href="https://microsoftedge.microsoft.com/addons/detail/gcipcniihbmlpabjipbfnpapkljkjbfa?utm_source=metenk.com&amp;utm_medium=blog&amp;utm_campaign=gmail-work-hours-notifications&amp;utm_content=bottom_cta" data-track-placement="bottom_cta" target="_blank" rel="noopener noreferrer"><img src="/resource/edge_browser_logo_icon_152998.png" alt="" width="16" height="16"><span>安装到 Edge</span></a>
+          </div>
+          <a class="cta-more" href="/zh/gmailbell.html" data-track-placement="bottom_cta_more">了解 GmailBell &rarr;</a>
+        </aside>
+      </article>
+
+        <section class="related" aria-label="接着读">
+          <p class="related-label">接着读</p>
+          <div class="related-list">
+            <a class="related-card" href="/zh/blog/never-miss-important-email-gmail.html">
+              <p class="related-label">邮件与工作流</p>
+              <h2 class="related-title">用 Gmail 收客户询盘、面试通知和账单，怎么做到一条不漏</h2>
+              <p class="related-desc">Gmail 漏提醒有四个安静的原因：收件箱分类把邮件分走、重要性标记没覆盖新发件人、过滤器归档或标为已读、Gmail 没有打开。本文讲怎么让客户询盘、面试通知和账单留在提醒能看见的位置，并给出 Gmail 自带通知与 GmailBell 的具体配置。</p>
+            </a>
+            <a class="related-card" href="/zh/blog/gmail-real-time-notifications.html">
+              <p class="related-label">邮件与工作流</p>
+              <h2 class="related-title">不一直开着 Gmail，怎么实时收到新邮件提醒？4 种方法对比与设置</h2>
+              <p class="related-desc">Gmail 自带的桌面通知只在 Gmail 开着时有效。本文对比 4 种不打开 Gmail 也能收新邮件提醒的方法（本地浏览器扩展、桌面邮件客户端、过滤器转发、继续开着标签页），给出设置步骤、延迟与隐私边界，以及安装任何 Gmail 扩展前的权限核查清单。</p>
+            </a>
+            <a class="related-card" href="/zh/blog/pomodoro-guide.html">
+              <p class="related-label">专注方法</p>
+              <h2 class="related-title">别再照搬 25/5 了：番茄工作法完整实操指南</h2>
+              <p class="related-desc">25 分钟不是魔法数字。从怎么设时长、被打断怎么办，到一天做几轮，一份不靠意志力的番茄工作法实操指南。</p>
+            </a>
+          </div>
+        </section>
+    </div>
+  </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <span>&copy; 2026 MeTenk</span>
+        <nav class="site-footer-links" aria-label="页脚">
+          <a href="/zh/">首页</a>
+          <a href="/zh/blog/">文章</a>
+          <a href="/zh/about.html">关于</a>
+          <a href="/zh/clockmax.html">Clock Max</a>
+          <a href="/zh/privacy-policy.html">隐私政策</a>
+        </nav>
+      </div>
+    </footer>
+</body>
+</html>

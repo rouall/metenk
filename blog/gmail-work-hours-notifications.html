@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Schedule Gmail Notifications for Work Hours (and Silence Them After) | MeTenk</title>
+  <meta name="description" content="Gmail’s built-in notifications have no schedule: three settings and no hours. Compare toggling Gmail by hand, Windows or macOS Focus, and a Do Not Disturb window in an extension such as GmailBell — with steps, what each option actually silences, and the limits.">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="canonical" href="https://metenk.com/blog/gmail-work-hours-notifications.html">
+  <link rel="alternate" hreflang="en" href="https://metenk.com/blog/gmail-work-hours-notifications.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://metenk.com/zh/blog/gmail-work-hours-notifications.html">
+  <link rel="alternate" hreflang="x-default" href="https://metenk.com/blog/gmail-work-hours-notifications.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MeTenk">
+  <meta property="og:title" content="How to Schedule Gmail Notifications for Work Hours (and Silence Them After) | MeTenk">
+  <meta property="og:description" content="Gmail’s built-in notifications have no schedule: three settings and no hours. Compare toggling Gmail by hand, Windows or macOS Focus, and a Do Not Disturb window in an extension such as GmailBell — with steps, what each option actually silences, and the limits.">
+  <meta property="og:url" content="https://metenk.com/blog/gmail-work-hours-notifications.html">
+  <meta property="og:image" content="https://metenk.com/resource/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="article:published_time" content="2027-01-01">
+  <meta property="article:modified_time" content="2027-01-01">
+  <meta property="article:section" content="Gmail &amp; Email Workflow">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Schedule Gmail Notifications for Work Hours (and Silence Them After) | MeTenk">
+  <meta name="twitter:description" content="Gmail’s built-in notifications have no schedule: three settings and no hours. Compare toggling Gmail by hand, Windows or macOS Focus, and a Do Not Disturb window in an extension such as GmailBell — with steps, what each option actually silences, and the limits.">
+  <meta name="twitter:image" content="https://metenk.com/resource/og-image.png">
+  <link rel="stylesheet" href="/assets/blog.css">
+  <script defer src="/assets/analytics.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://metenk.com/#organization",
+      "name": "MeTenk",
+      "url": "https://metenk.com/",
+      "logo": "https://metenk.com/resource/icon128.png"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://metenk.com/#website",
+      "url": "https://metenk.com/",
+      "name": "MeTenk",
+      "publisher": {
+        "@id": "https://metenk.com/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://metenk.com/blog/gmail-work-hours-notifications.html#article",
+      "headline": "How to Schedule Gmail Notifications for Work Hours (and Silence Them After)",
+      "description": "Gmail’s built-in notifications have no schedule: three settings and no hours. Compare toggling Gmail by hand, Windows or macOS Focus, and a Do Not Disturb window in an extension such as GmailBell — with steps, what each option actually silences, and the limits.",
+      "inLanguage": "en",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "author": {
+        "@type": "Organization",
+        "name": "MeTenk Team",
+        "url": "https://metenk.com/about.html"
+      },
+      "publisher": {
+        "@id": "https://metenk.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://metenk.com/blog/gmail-work-hours-notifications.html"
+      },
+      "isPartOf": {
+        "@id": "https://metenk.com/#website"
+      },
+      "image": [
+        "https://metenk.com/resource/og-image.png"
+      ],
+      "articleSection": "Gmail & Email Workflow",
+      "keywords": "gmail do not disturb schedule, schedule gmail notifications, gmail quiet hours, mute gmail notifications after work, silence gmail notifications while working, gmail notifications outside working hours, windows do not disturb schedule, macos focus gmail notifications, gmailbell",
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Turn Gmail notifications on or off",
+          "datePublished": "2027",
+          "url": "https://support.google.com/mail/answer/1075549"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Create rules to filter your emails",
+          "datePublished": "2027",
+          "url": "https://support.google.com/mail/answer/6579"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Notifications and Do Not Disturb in Windows",
+          "datePublished": "2027",
+          "url": "https://support.microsoft.com/en-us/windows/experience/notifications-and-do-not-disturb-in-windows"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Change Notifications settings on Mac",
+          "datePublished": "2027",
+          "url": "https://support.apple.com/guide/mac-help/change-notifications-settings-mh40583/mac"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Change site permissions in Chrome",
+          "datePublished": "2027",
+          "url": "https://support.google.com/chrome/answer/114662"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Extension service worker lifecycle",
+          "datePublished": "2027",
+          "url": "https://developer.chrome.com/docs/extensions/develop/concepts/service-workers/lifecycle"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://metenk.com/blog/gmail-work-hours-notifications.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://metenk.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://metenk.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Schedule Gmail Notifications for Work Hours (and Silence Them After)",
+          "item": "https://metenk.com/blog/gmail-work-hours-notifications.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://metenk.com/blog/gmail-work-hours-notifications.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can Gmail automatically mute notifications at night?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Gmail’s desktop notifications have three settings — New mail notifications on, Important mail notifications on, and Mail notifications off — and no hours or schedule. To keep mail quiet at night you have to switch Gmail’s setting by hand, use Windows or macOS Focus/Do Not Disturb, or use a notifier with a quiet-hours window such as GmailBell."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will Windows or macOS Focus silence only Gmail?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The operating system sees Chrome or Firefox as a single app, so silencing it silences every site notification from that browser — calendar, chat, dashboards — and a Focus mode usually mutes other apps too. Per-site notification permissions in Chrome have no schedule either. Separating mail from everything else needs a mail-level quiet mode, such as GmailBell’s Do Not Disturb."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a Gmail filter run only during certain hours?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Gmail filters are triggered by message properties such as sender, subject, words, attachment, or size; there is no time-of-day condition. If you need time-based behaviour, it has to come from a notifier’s quiet hours or from operating-system Focus/Do Not Disturb."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I set Do Not Disturb hours in GmailBell?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open GmailBell’s settings, find the Do not disturb card, turn the switch on, and set a start and end time in 24-hour format. The range can cross midnight: 18:00 to 09:00 works. The popup panel has the same Do not disturb switch for a quick temporary toggle. During the range notifications and sounds are muted; the unread badge keeps updating."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "If I use GmailBell’s Do Not Disturb, should I turn off Gmail’s own desktop notifications?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if you rely on GmailBell for alerts. Gmail’s desktop notifications do not know about GmailBell’s quiet hours, so with both on, Gmail will still alert while a Gmail tab is open. Set Gmail to Settings → See all settings → General → Desktop notifications → Mail notifications off."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do emails that arrive during quiet hours ring after Do Not Disturb ends?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. GmailBell alerts on newly detected arrivals. While Do Not Disturb is active, delivery is suppressed rather than queued, so mail that arrived during the window does not come back as a burst of sound when the range ends. It stays unread in Gmail and appears in the icon badge and recent list, which is how you catch up."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/">
+          <img src="/resource/icon128.png" alt="" width="26" height="26">
+          <span>MeTenk</span>
+        </a>
+        <nav class="topbar-nav" aria-label="Primary">
+          <a href="/">Product</a>
+          <a href="/blog/" class="is-active" aria-current="page">Articles</a>
+          <a href="/about.html">About</a>
+          <details class="lang-menu">
+            <summary aria-label="Language">English</summary>
+            <div class="lang-options">
+              <a href="/blog/gmail-work-hours-notifications.html" hreflang="en" lang="en" aria-current="page">English</a>
+              <a href="/zh/blog/gmail-work-hours-notifications.html" hreflang="zh-CN" lang="zh-CN">中文</a>
+            </div>
+          </details>
+        </nav>
+      </div>
+    </header>
+
+  <main>
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="/blog/">Articles</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">How to Schedule Gmail Notifications for Work Hours (and Silence Them After)</span>
+      </nav>
+
+      <article>
+        <header class="article-header">
+          <div class="eyebrow-row">
+            <span class="eyebrow">Gmail &amp; Email Workflow</span>
+            <span class="eyebrow eyebrow--plain">7 min read</span>
+          </div>
+          <h1 class="article-title">How to Schedule Gmail Notifications for Work Hours (and Silence Them After)</h1>
+          <p class="article-lead">Gmail’s built-in notifications have no schedule: three settings and no hours. Compare toggling Gmail by hand, Windows or macOS Focus, and a Do Not Disturb window in an extension such as GmailBell — with steps, what each option actually silences, and the limits.</p>
+          <p class="article-meta"><a href="/about.html">MeTenk Team</a><span class="dot">&middot;</span>Published January 1, 2027<span class="dot">&middot;</span>7 min read</p>
+        </header>
+
+        <section class="key-points" aria-label="Key points">
+          <p class="key-points-title">Key points</p>
+          <ul>
+            <li>Gmail’s own desktop notifications cannot be scheduled: the setting is on, important-only, or off, and it works only while Gmail is open.</li>
+            <li>Windows and macOS Focus/Do Not Disturb can follow a schedule, but they treat Chrome or Firefox as one app, so they silence every site notification and usually other apps too.</li>
+            <li>Gmail filters have no time-of-day condition, so they cannot act as a clock either.</li>
+            <li>GmailBell’s Do Not Disturb is one start and end time (it can cross midnight): notifications and sounds pause, the unread badge keeps updating, and mail that arrived during the window is not replayed as an alert afterwards.</li>
+          </ul>
+        </section>
+
+        <div class="prose">
+<p>Short answer: Gmail’s own desktop notifications cannot be scheduled. The Desktop notifications section has three choices and no hours field <a href="#ref-1">[1]</a>. If you want mail to alert during working hours and stay quiet after, you have three practical options: change Gmail’s setting by hand, use Windows or macOS Focus/Do Not Disturb, or use a notifier with a quiet-hours window. GmailBell takes the third route: during its Do Not Disturb range, notifications and sounds are muted while the unread badge keeps counting.</p>
+<p>The options are not interchangeable. One silences the whole computer, one silences only your mail and only while your browser is running, and one depends on you remembering to flip a switch every evening. Below is what each actually does, with the settings written out.</p>
+
+<h2>1. What Gmail’s notifications can and cannot do</h2>
+<p>In Gmail, <strong>Settings → See all settings → General → Desktop notifications</strong> offers <strong>New mail notifications on</strong>, <strong>Important mail notifications on</strong>, or <strong>Mail notifications off</strong> <a href="#ref-1">[1]</a>. There is no start time, no end time, and no weekday setting. The alert is also produced by the open Gmail page, so it exists only while Gmail is open in a tab or window.</p>
+<p>Manual switching works: in the evening set <strong>Mail notifications off</strong> and save, in the morning set <strong>New mail notifications on</strong> and save again. It is honest and free, and it fails the first evening you forget. Forgetting in one direction means a 23:40 alert; forgetting in the other means a silent morning with a new client’s message sitting in the Inbox.</p>
+
+<h2>2. Filters are not a scheduler</h2>
+<p>It is tempting to write a Gmail filter that only applies “at night”, but filters do not work that way. Their conditions are properties of the message — sender, subject, words, attachment, size — not the clock <a href="#ref-2">[2]</a>. A filter can label or archive mail, and it can forward it, but it cannot decide to stay quiet between 18:00 and 09:00. Scheduling therefore has to live somewhere else: in the operating system, or in the alert tool.</p>
+
+<h2>3. Windows and macOS Focus: scheduled, but blunt</h2>
+<p>Both operating systems can run a quiet mode on a schedule. On <strong>Windows 11</strong>, open <strong>Settings → System → Notifications</strong>; Do Not Disturb can be toggled with <strong>Windows key + N</strong> and switched on automatically by rules, including during set times or activities <a href="#ref-3">[3]</a>. On <strong>macOS</strong>, Focus modes live in Control Center and can follow a schedule, and per-app alert styles live in <strong>System Settings → Notifications</strong> <a href="#ref-4">[4]</a>.</p>
+<p>The limitation is the same on both: to the operating system, Chrome and Firefox are one app each. Muting the browser mutes every site notification it shows — a web calendar, a chat tab, a dashboard alert — and a Focus mode usually silences your other apps as well. If what you want is “mail quiet after six, but calendar reminders and chat still allowed”, OS-level Focus cannot separate those. A browser-level notification permission has the same problem, and Chrome’s per-site settings have no schedule either <a href="#ref-5">[5]</a>.</p>
+
+<h2>4. How GmailBell’s Do Not Disturb works</h2>
+<p>GmailBell’s Do Not Disturb is deliberately simple: one switch and one time range. In its settings, the <strong>Do not disturb</strong> card has an on/off switch and two time fields, a start and an end in 24-hour format. The default range shown is 22:00–08:00, and the feature is off until you turn it on.</p>
+<ul>
+  <li><strong>A range can cross midnight.</strong> Setting 18:00 to 09:00 covers the evening, the night, and the next morning in one window.</li>
+  <li><strong>During the window, notifications and sounds are muted.</strong> No ringtone, no popup, no new tab, no shake. The unread count on the toolbar icon keeps updating, and the recent list in the panel still fills in.</li>
+  <li><strong>The panel tells you why it is quiet.</strong> When the range is active, the popup shows a hint that Do Not Disturb is active and notifications and sounds are muted.</li>
+  <li><strong>It can be toggled quickly from the popup.</strong> The Do not disturb switch in the panel flips the same setting without opening the full options page, which is how you handle a meeting or a lunch hour in the middle of the day.</li>
+  <li><strong>One window only.</strong> There is no separate weekday and weekend schedule. If you want Saturday silent and Monday audible, toggle the switch or adjust the range by hand; if you need two different windows every day, the OS-level Focus is the better fit.</li>
+</ul>
+<p>What happens to mail that arrives during the window? It is not replayed as an alert when the window ends. GmailBell alerts on newly detected arrivals; while Do Not Disturb is active, delivery is suppressed. Those messages stay unread in Gmail, count in the badge, and appear in the recent list, so you see them when you return without a burst of sound at 09:00.</p>
+<p>One interaction to watch: Gmail’s own desktop notifications ignore GmailBell’s Do Not Disturb. If both are on, Gmail will still alert while a Gmail tab is open. When you rely on GmailBell’s quiet hours, set Gmail’s Desktop notifications to <strong>Mail notifications off</strong> <a href="#ref-1">[1]</a>.</p>
+
+<h2>5. Three workday setups</h2>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Your day</th><th>Do Not Disturb</th><th>Check interval</th><th>Alert style</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Office hours, inbox off after dinner</td><td>18:00–09:00</td><td>Every 30 seconds</td><td>Popup or sound only, whichever you prefer during the day</td></tr>
+      <tr><td>Client-facing or on call all day</td><td>Off</td><td>Every 30 seconds</td><td>Sound only with the “You have new mail” voice ringtone, plus shake</td></tr>
+      <tr><td>Deep-work blocks in the middle of the day</td><td>Evening range kept; flip the popup switch during a focus block, flip it back after</td><td>Every 30 seconds</td><td>Popup; turn mail details off when you share your screen</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>The third row is a workaround for the single-window design: during a focus session you flip the popup switch, and the badge keeps counting so you still know mail arrived. If you schedule your day in Pomodoro sessions, the <a href="/blog/pomodoro-guide.html" data-track-placement="body">Pomodoro guide</a> covers how to keep a round free of interruptions; the quiet switch is the mail half of that.</p>
+
+<h2>6. Set it up step by step</h2>
+<ol>
+  <li><strong>Open GmailBell’s settings.</strong> In Chrome or Edge, right-click the pinned toolbar icon and choose <strong>Options</strong>. In Firefox, right-click the icon and open the add-on’s options page. If the icon is not pinned, open the extensions puzzle menu and choose Options there.</li>
+  <li><strong>Find the Do not disturb card</strong> and turn its switch on.</li>
+  <li><strong>Set the two times.</strong> Use 24-hour format. For a normal workday, a start of 18:00 and an end of 09:00 means the window runs from the evening until the next morning.</li>
+  <li><strong>Leave the rest as it is.</strong> Reminder scope <strong>All new mail</strong> and interval <strong>Every 30 seconds</strong> are good defaults; the quiet hours do not depend on them.</li>
+  <li><strong>Turn Gmail’s own alerts off</strong> with <strong>Settings → See all settings → General → Desktop notifications → Mail notifications off</strong>, so the two systems do not disagree <a href="#ref-1">[1]</a>.</li>
+  <li><strong>Test it.</strong> Set the start time to the next minute, send yourself a message from another account, and confirm the badge increments with no sound or popup. Then restore your real hours.</li>
+  <li><strong>Keep the browser running.</strong> Extension checks stop when Chrome or Firefox quits; computer sleep pauses them as well <a href="#ref-6">[6]</a>.</li>
+</ol>
+
+<h2>7. What Do Not Disturb does not do</h2>
+<ul>
+  <li><strong>It does not hide unread count.</strong> The badge keeps updating by design, so you can see how much waited for you.</li>
+  <li><strong>It is not a separate weekend schedule.</strong> One range at a time; toggle it for exceptions.</li>
+  <li><strong>It does not cover your phone.</strong> Gmail on iOS and Android has its own settings. Quiet hours here apply to the browser where GmailBell runs.</li>
+  <li><strong>It does not pause checking.</strong> GmailBell continues to look at Gmail and only suppresses delivery, so the recent list is current when the window ends.</li>
+  <li><strong>It does not change Gmail.</strong> No labels, no filters, no read state are touched; turning Do Not Disturb off restores your normal alerts with no cleanup.</li>
+</ul>
+<p>If the quiet hours are working but no alert appears during the day, the problem is elsewhere: see <a href="/blog/gmail-notifications-not-showing.html" data-track-placement="body">Gmail desktop notifications not showing</a>. If you want the bigger picture of alerts with Gmail closed, read <a href="/blog/gmail-real-time-notifications.html" data-track-placement="body">the four-method comparison</a>, and for the senders you cannot miss, <a href="/blog/never-miss-important-email-gmail.html" data-track-placement="body">how to keep client, recruiter, and invoice mail in the alert path</a>.</p>
+
+        </div>
+
+        <section class="references-section" aria-labelledby="references-title">
+          <h2 class="section-heading" id="references-title">References &amp; sources</h2>
+          <ol class="references-list">
+            <li class="reference-item" id="ref-1">
+              <p class="reference-citation">Google (2027). <cite>Turn Gmail notifications on or off</cite>. Gmail Help.</p>
+              <p class="reference-links"><a href="https://support.google.com/mail/answer/1075549" target="_blank" rel="noopener noreferrer">https://support.google.com/mail/answer/1075549</a></p>
+              <p class="reference-note">Gmail’s desktop-notification settings have three choices — New mail notifications on, Important mail notifications on, and Mail notifications off — and no schedule or time fields.</p>
+            </li>
+            <li class="reference-item" id="ref-2">
+              <p class="reference-citation">Google (2027). <cite>Create rules to filter your emails</cite>. Gmail Help.</p>
+              <p class="reference-links"><a href="https://support.google.com/mail/answer/6579" target="_blank" rel="noopener noreferrer">https://support.google.com/mail/answer/6579</a></p>
+              <p class="reference-note">Gmail filter documentation: rules are triggered by message properties such as sender, subject, and words, with no time-of-day condition.</p>
+            </li>
+            <li class="reference-item" id="ref-3">
+              <p class="reference-citation">Microsoft (2027). <cite>Notifications and Do Not Disturb in Windows</cite>. Microsoft Support.</p>
+              <p class="reference-links"><a href="https://support.microsoft.com/en-us/windows/experience/notifications-and-do-not-disturb-in-windows" target="_blank" rel="noopener noreferrer">https://support.microsoft.com/en-us/windows/experience/notifications-and-do-not-disturb-in-windows</a></p>
+              <p class="reference-note">Official Windows notification settings: the global notification switch, per-app controls including banners, Do Not Disturb (Windows key + N), and automatic rules that switch Do Not Disturb on during set times or activities.</p>
+            </li>
+            <li class="reference-item" id="ref-4">
+              <p class="reference-citation">Apple (2027). <cite>Change Notifications settings on Mac</cite>. macOS User Guide.</p>
+              <p class="reference-links"><a href="https://support.apple.com/guide/mac-help/change-notifications-settings-mh40583/mac" target="_blank" rel="noopener noreferrer">https://support.apple.com/guide/mac-help/change-notifications-settings-mh40583/mac</a></p>
+              <p class="reference-note">Apple’s instructions for per-app notification permissions and alert styles on macOS, alongside Focus modes that can hold or silence notifications.</p>
+            </li>
+            <li class="reference-item" id="ref-5">
+              <p class="reference-citation">Google (2027). <cite>Change site permissions in Chrome</cite>. Chrome Help.</p>
+              <p class="reference-links"><a href="https://support.google.com/chrome/answer/114662" target="_blank" rel="noopener noreferrer">https://support.google.com/chrome/answer/114662</a></p>
+              <p class="reference-note">Per-site notification permissions in Chrome (Allow, Ask, Block); browser-level notification settings do not include a schedule either.</p>
+            </li>
+            <li class="reference-item" id="ref-6">
+              <p class="reference-citation">Google Chrome Developers (2027). <cite>Extension service worker lifecycle</cite>. Chrome Extensions Documentation.</p>
+              <p class="reference-links"><a href="https://developer.chrome.com/docs/extensions/develop/concepts/service-workers/lifecycle" target="_blank" rel="noopener noreferrer">https://developer.chrome.com/docs/extensions/develop/concepts/service-workers/lifecycle</a></p>
+              <p class="reference-note">Describes how Manifest V3 extension service workers start, idle, and terminate; scheduled checks use chrome.alarms to wake them. An extension runs only while its browser is running.</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="faq-section" aria-labelledby="faq-title">
+          <h2 class="section-heading" id="faq-title">Frequently asked questions</h2>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>Can Gmail automatically mute notifications at night?</summary>
+              <p class="faq-answer">No. Gmail’s desktop notifications have three settings — New mail notifications on, Important mail notifications on, and Mail notifications off — and no hours or schedule. To keep mail quiet at night you have to switch Gmail’s setting by hand, use Windows or macOS Focus/Do Not Disturb, or use a notifier with a quiet-hours window such as GmailBell.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Will Windows or macOS Focus silence only Gmail?</summary>
+              <p class="faq-answer">No. The operating system sees Chrome or Firefox as a single app, so silencing it silences every site notification from that browser — calendar, chat, dashboards — and a Focus mode usually mutes other apps too. Per-site notification permissions in Chrome have no schedule either. Separating mail from everything else needs a mail-level quiet mode, such as GmailBell’s Do Not Disturb.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Can a Gmail filter run only during certain hours?</summary>
+              <p class="faq-answer">No. Gmail filters are triggered by message properties such as sender, subject, words, attachment, or size; there is no time-of-day condition. If you need time-based behaviour, it has to come from a notifier’s quiet hours or from operating-system Focus/Do Not Disturb.</p>
+            </details>
+            <details class="faq-item">
+              <summary>How do I set Do Not Disturb hours in GmailBell?</summary>
+              <p class="faq-answer">Open GmailBell’s settings, find the Do not disturb card, turn the switch on, and set a start and end time in 24-hour format. The range can cross midnight: 18:00 to 09:00 works. The popup panel has the same Do not disturb switch for a quick temporary toggle. During the range notifications and sounds are muted; the unread badge keeps updating.</p>
+            </details>
+            <details class="faq-item">
+              <summary>If I use GmailBell’s Do Not Disturb, should I turn off Gmail’s own desktop notifications?</summary>
+              <p class="faq-answer">Yes, if you rely on GmailBell for alerts. Gmail’s desktop notifications do not know about GmailBell’s quiet hours, so with both on, Gmail will still alert while a Gmail tab is open. Set Gmail to Settings → See all settings → General → Desktop notifications → Mail notifications off.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Do emails that arrive during quiet hours ring after Do Not Disturb ends?</summary>
+              <p class="faq-answer">No. GmailBell alerts on newly detected arrivals. While Do Not Disturb is active, delivery is suppressed rather than queued, so mail that arrived during the window does not come back as a burst of sound when the range ends. It stays unread in Gmail and appears in the icon badge and recent list, which is how you catch up.</p>
+            </details>
+          </div>
+        </section>
+
+        <aside class="cta-panel" aria-label="GmailBell">
+          <p class="cta-kicker">GmailBell</p>
+          <h2 class="cta-title">Let GmailBell tell you when mail arrives</h2>
+          <p class="cta-text">GmailBell is a free browser extension that alerts you the moment new mail arrives — no need to open Gmail or keep refreshing. Local check, no password, no email-content uploads.</p>
+          <div class="store-row">
+            <a class="store-btn" href="https://chromewebstore.google.com/detail/jheooenhadecokpbhchcpadhflfpanmj?utm_source=metenk.com&amp;utm_medium=blog&amp;utm_campaign=gmail-work-hours-notifications&amp;utm_content=bottom_cta" data-track-placement="bottom_cta" target="_blank" rel="noopener noreferrer"><img src="/resource/chromeicon.png" alt="" width="16" height="16"><span>Install for Chrome</span></a>
+            <a class="store-btn" href="https://microsoftedge.microsoft.com/addons/detail/gcipcniihbmlpabjipbfnpapkljkjbfa?utm_source=metenk.com&amp;utm_medium=blog&amp;utm_campaign=gmail-work-hours-notifications&amp;utm_content=bottom_cta" data-track-placement="bottom_cta" target="_blank" rel="noopener noreferrer"><img src="/resource/edge_browser_logo_icon_152998.png" alt="" width="16" height="16"><span>Install for Edge</span></a>
+          </div>
+          <a class="cta-more" href="/gmailbell.html" data-track-placement="bottom_cta_more">See GmailBell &rarr;</a>
+        </aside>
+      </article>
+
+        <section class="related" aria-label="Read next">
+          <p class="related-label">Read next</p>
+          <div class="related-list">
+            <a class="related-card" href="/blog/never-miss-important-email-gmail.html">
+              <p class="related-label">Gmail &amp; Email Workflow</p>
+              <h2 class="related-title">How to Make Sure You Never Miss an Important Email in Gmail (Clients, Recruiters, Invoices)</h2>
+              <p class="related-desc">Gmail quietly drops alerts for important mail in four ways: category sorting, importance marking, filters that archive or mark as read, and a closed tab. Here is how to keep client, recruiter, and invoice mail where alerts can see it, and how to configure Gmail or GmailBell so it actually rings.</p>
+            </a>
+            <a class="related-card" href="/blog/gmail-real-time-notifications.html">
+              <p class="related-label">Gmail &amp; Email Workflow</p>
+              <h2 class="related-title">How to Get Real-Time Gmail Notifications Without Keeping Gmail Open</h2>
+              <p class="related-desc">Gmail’s own desktop notifications only work while Gmail is open. Compare four ways to get new-mail alerts with Gmail closed — local browser extension, desktop mail client, filter forwarding, or keeping a tab open — with setup steps, limits, and a permission checklist.</p>
+            </a>
+            <a class="related-card" href="/blog/pomodoro-guide.html">
+              <p class="related-label">Focus Methods</p>
+              <h2 class="related-title">Stop Copying 25/5: How to Actually Use the Pomodoro Technique</h2>
+              <p class="related-desc">25 minutes is not a magic number. A practical guide to the Pomodoro Technique: how long to set, what to do when you are interrupted, and how many rounds a day actually make sense.</p>
+            </a>
+          </div>
+        </section>
+    </div>
+  </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <span>&copy; 2026 MeTenk</span>
+        <nav class="site-footer-links" aria-label="Footer">
+          <a href="/">Home</a>
+          <a href="/blog/">Articles</a>
+          <a href="/about.html">About</a>
+          <a href="/clockmax.html">Clock Max</a>
+          <a href="/privacy-policy.html">Privacy</a>
+        </nav>
+      </div>
+    </footer>
+</body>
+</html>
